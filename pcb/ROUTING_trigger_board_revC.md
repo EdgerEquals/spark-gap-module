@@ -1,4 +1,4 @@
-# How the trigger board RevC copper was made (2026-11-29 to 30)
+# How the trigger board RevC copper was made (2026-11-29 to 30; finished 2026-11-30)
 
 RevC is RevB's routed board with the gap-sensing parts added. The routed board file `trigger_board_revC.kicad_pcb` is the source of truth for copper. The steps below reproduce how it was made.
 
@@ -19,7 +19,7 @@ RevC is RevB's routed board with the gap-sensing parts added. The routed board f
 7. Everything else: `MAZE_MODE=negotiate MAZE_LAYERS=F.Cu,In2.Cu,B.Cu MAZE_HALF=51 MAZE_REDGE=50 MAZE_PLANE=ISO_GND:In1.Cu MAZE_HIST_W=1.0 MAZE_PRES_GROWTH=1.4 MAZE_PRES_MAX=3000 MAZE_ITERS=70 MAZE_PLATEAU=16 python3 maze_route.py trigger_board_revC.kicad_pcb <nets>`, with ISO_GND last.
 8. `python3 layout_trigger_board_revC.py finish`:
    - ISO_GND pours on F, In1 and B
-   - reference designators and the RevC silkscreen (J1's 8 pins, X4, SWD pads, GAP SENSE)
+   - reference designators and the RevC silkscreen: J1's pinout line, X4, a label beside each SWD pad (TP9–TP13, whose reference designators are hidden), GAP SENSE
    - fill
    - solid connection on any ground pad left with one thermal spoke
 9. Checks:
@@ -47,5 +47,31 @@ What did not work (kept so it is not tried again):
 - **Router:**
   - `MAZE_6L=1 MAZE_LAYERS=F.Cu,In2.Cu,In3.Cu,In4.Cu,B.Cu`, negotiate mode.
   - `MAZE_OUTER_MIN=0.2032` enforces the 2 oz outer spacing. It boxed in some RevB fine-pitch pins, so the runs so far are without it, and the DRC with `trigger_board_revC.kicad_dru` decides.
-- **Best so far:** 4 nets open and 1 clash after clean-up (CNT_Q5, TB_NRST, TB_SWDIO, TOUCH_LED; TRIG_J). They are round J1 and the U30 cluster.
-- **Next:** free RevB's copper within 6 mm of J1 (`/tmp/unlock_local.py`). That run reached 6 clashes and then stopped.
+- **Best negotiated run:** 4 nets open and 1 clash after clean-up (CNT_Q5, TB_NRST, TB_SWDIO, TOUCH_LED; TRIG_J). They are round J1 and the U30 cluster.
+- Freeing RevB's copper within 6 mm of J1 (`unlock_local.py`) reached 6 clashes and then stopped. Not used.
+
+## 2026-11-30 afternoon: finished
+
+From the best negotiated run (`trigger_revC_work/trigger_board_revC_6L_best_routed_2026-11-30.kicad_pcb`):
+
+1. TB_NRST, TB_SWDIO, TOUCH_LED and CNT_Q5 were routed one at a time in the default mode with forced rounds (`MAZE_ROUNDS`; a forced round may take up other nets' unlocked copper, which are then routed again). All four joined. CNT_Q5 was then locked.
+2. TRIG_J stayed open → `trigger_revC_work/trigger_board_revC_6L_forced_TRIGJ-open_2026-11-30.kicad_pcb`.
+   - Cause: RevB joined TRIG_J's bottom stub at R1.1 to its In2 run with a via at (−27.05, 4.65). Placement had taken that via up, because it is 0.13 mm from the new test pad TP9 on the top face. The forced CNT_Q5 route then put its own via next to the spot.
+   - Fix (`revC_routing_steps/fix_trigj_6L.py`): CNT_Q5's forced via and stubs out; RevB's CNT_Q5 via back at its own junction (−26.48, 3.85); TRIG_J's via at (−27.2, 4.62), 0.24 mm from TP9, with a 0.15 mm In2 link to RevB's run.
+   - The same script takes out one of two stacked ISO_GND vias at (−28.65, 29.85 / 30.15), whose holes were 0.3 mm apart.
+3. `finish`, then dangling copper (`revC_routing_steps/dedangle.py`): each dangling track is taken up only if nothing becomes unconnected, and the pass repeats until it changes nothing. 33 pieces went, among them RevB's old bottom HV_BUS piece at (6.45, 29.75) and a dead CHG_EN_N branch on In2 and In3 (15 tracks and a via).
+4. Seven dangling tracks carry a joint part-way along. They were cut back to the joint (`trim_dangling_ends.py`, five; `trim_by_hand_6L.py`, CHG_EN_J and CHG_DONE_J).
+5. `finish` again, so the pours and the silkscreen are made on the cleaned copper.
+
+`revC_routing_steps/finish_6L.sh` runs steps 2 to 5 and the checks. Run again from the saved board in a copy of `pcb/`, it gave the same copper (1804 tracks and vias, none different).
+
+**Silkscreen (in `finish`):**
+- Text boxes are now measured from the stroke font. RevB's estimate (0.78 × size per character) ran up to 3 mm short, so some labels ran onto pads.
+- J1's eight pin names did not fit beside J1: vias and parts fill both faces there. The pinout is one line, "J1: 15V 0V TRG EN PWM DONE CMD DATA", on the top face at (31.8, 12.2), 37 mm from J1's centre. That is the nearest place it fits.
+- TP9–TP13 have their function beside each pad (3V3, DIO, CLK, RST, 0V) and "SWD" above the column. Their TP reference designators are hidden.
+- All text is 0.8 mm or larger.
+
+**Result:**
+- KiCad DRC with `trigger_board_revC.kicad_dru`: 0 unconnected; no clearance, track, ring, hole or dangling items. It still reports 199 library-path warnings, 13 silkscreen-over-copper and 11 silkscreen-overlap items (reference designators against footprint outlines; RevB had 10 and 9), and the 2 courtyard overlaps RevB had (gas ports P1 and P2 against the seat X1, which are holes). Report: `trigger_board_revC_drc.rpt`.
+- `hv_check_revC.py` (now over all six copper layers, and not counting the plain bolt holes as copper): HV pads 10.03 mm; 300 V nets 1.00 mm; the X4 ring and the divider chain 1.00 mm; bolt keep-outs 5.51 mm with the X4 ring on its own bolt; bank strip as RevB.
+- 320 vias (304 at 0.76/0.4 mm, 16 HV300 at 0.8/0.4 mm), all tented. Track on F 0.99 m, In2 1.28 m, In3 0.20 m, In4 0.45 m, B 0.99 m.

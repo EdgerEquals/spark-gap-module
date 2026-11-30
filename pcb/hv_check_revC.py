@@ -9,11 +9,13 @@ sys.path.insert(0, "/home/claude/sg"); import frame as F
 b = pcbnew.LoadBoard(sys.argv[1] if len(sys.argv) > 1 else "trigger_board_revC.kicad_pcb"); mm = pcbnew.ToMM
 import re
 OX = OY = 100.0
-LAYERS = (pcbnew.F_Cu, pcbnew.In1_Cu, pcbnew.In2_Cu, pcbnew.B_Cu)
+LAYERS = (pcbnew.F_Cu, pcbnew.In1_Cu, pcbnew.In2_Cu, pcbnew.In3_Cu, pcbnew.In4_Cu, pcbnew.B_Cu)   # 6 layers (2026-11-30)
 def plan(x, y): return (mm(x) - OX, OY - mm(y))
 cu = []   # (net, layer, geom)
 for fp in b.GetFootprints():
     for p in fp.Pads():
+        if p.GetAttribute() == pcbnew.PAD_ATTRIB_NPTH:
+            continue                     # a plain hole (the bolt holes): no copper
         o = p.GetEffectivePolygon().Outline(0)
         g = Polygon([plan(o.CPoint(i).x, o.CPoint(i).y) for i in range(o.PointCount())])
         for L in LAYERS:

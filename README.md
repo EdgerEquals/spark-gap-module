@@ -9,16 +9,16 @@ A small triggered spark gap for the LENR electrolyser's drive board (EMMICo, Wes
 
 Status, 2026-11-30:
 - Revision 1 is the spec of record.
-- RevC boards are in progress; the PCBWay order is on hold until both boards are right.
+- Both RevC boards are finished and checked, and their PCBWay order package is built. Nothing has been ordered: the order is on hold until Danny lifts it.
 - Nothing has been built or measured.
 
-The project's documents of record live in Danny's Google Drive (`Current/`). The copies in `docs/` are snapshots taken on 2026-11-30, so the Drive wins where they differ.
+The project's documents of record live in Danny's Google Drive (`Current/`). The copies in `docs/` are snapshots taken on 2026-11-30 (afternoon), so the Drive wins where they differ.
 
 ## What is here
 
 | Folder | Contents |
 |---|---|
-| `docs/` | Snapshots of the build-1 documents: the spec (Revision 1, file revision 15); the base board, trigger board and PCBWay-order notes; the gap-feedback proposal; decisions not yet filed in the spec |
+| `docs/` | Snapshots of the build-1 documents: the spec (Revision 1, file revision 16); the base board, trigger board and PCBWay-order notes; the gap-feedback proposal; the decisions list (now folded into the spec) |
 | `pcb/` | Both boards, in all their revisions. Each has a KiCad 7 board and project, a SKiDL netlist script (`gen_*.py`), a layout script (`layout_*.py`), BOM (with a datasheet link on every line), CPL, DRC reports, fab outputs (`fab_*`) and checks. Also: the project's footprints (`SparkGap.pretty/`), and the grid router written for this project (`maze_route.py`, `maze_astar_nb.py`). |
 | `cad/` | CadQuery models and drawing sheets for every mechanical part: carrier, hubs, differential screw, cone and seat, barrier plate, motor housing, printed base, tab cover, gaskets, and the stack section. Exports are in `cad/out/` (STEP, STL, DXF). |
 | `viewer/` | The 3D exploded-assembly viewer: its build script, part list and model. |
@@ -32,8 +32,8 @@ Board revisions:
 | Base board | RevC (`base_board_revC.*`) | Drawn, routed and checked |
 | Base board | RevB | Superseded for ordering |
 | Base board | RevA | Do not build |
-| Trigger board | RevC (`trigger_board_revC.*`, `trigger_revC_work/`) | Being routed on six layers: see `pcb/ROUTING_trigger_board_revC.md` |
-| Trigger board | RevB | Routed and checked on four layers |
+| Trigger board | RevC (`trigger_board_revC.*`; intermediate boards in `trigger_revC_work/`) | Routed on six layers and checked: see `pcb/ROUTING_trigger_board_revC.md` |
+| Trigger board | RevB | Routed and checked on four layers; superseded for ordering |
 
 ## Running the scripts
 

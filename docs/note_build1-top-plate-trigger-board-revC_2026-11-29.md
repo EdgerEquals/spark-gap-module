@@ -1,13 +1,13 @@
-# Spark Gap Module, build 1: top-plate trigger board RevC (gap sensing): WORK IN PROGRESS
+# Spark Gap Module, build 1: top-plate trigger board RevC (gap sensing)
 
-**Status: routing in progress. Not orderable yet.**
+**Status: finished and checked. Not ordered: the PCBWay order is on hold until Danny lifts it (2026-11-29 20:24).**
 
 - **Recommended:** Claude's design.
 - **Adopted:** 6 layers (Danny, 2026-11-30 11:52).
-- **Not done yet:** routing, DRC, HV spacing check, fab outputs.
+- **Established from the files:** DRC, the HV spacing check and the fab outputs (§5).
 - Nothing measured.
 
-Filed by Claude (Drive-connected room, Spark Gap thread), 2026-11-30, about 12:30 AWST.
+Filed by Claude (Drive-connected room, Spark Gap thread). **File revision 1 (2026-11-30, 14:40 AWST):** routing finished, checks run, fab outputs and the PCBWay package made. File revision 0 (12:30, work in progress) is in Archive as `note_build1-top-plate-trigger-board-revC_2026-11-29_rev0.md`.
 
 RevB's note, `note_build1-top-plate-trigger-board-revB_2026-11-10.md`, stays as the record of RevB. RevC replaces RevB for ordering once it is finished. How the sensing works is in `note_build1-gap-feedback-proposal_2026-11-30.md`.
 
@@ -61,49 +61,54 @@ RevB's note, `note_build1-top-plate-trigger-board-revB_2026-11-10.md`, stays as 
   - VDIV2's via beside R16
   - HV_BUS's via by D2
 
-## 4. Routing so far (`pcb/ROUTING_trigger_board_revC.md`)
+## 4. Routing (`pcb/ROUTING_trigger_board_revC.md`)
 
 - **HV_BUS:** pre-routed on In2 and locked. It runs from D2's via (−10.55, 27.25) west to RevB's In2 run toward D3, and east to RevB's via toward D1. RevB ran this bus on the bottom face, where U32 and the divider now sit.
-- **Locked:** all 300 V copper from RevB.
-- **Kept and locked where the new parts did not touch it:**
-  - RevB's other copper
-  - the ground fan-out vias
-  - the pad escapes at fine-pitch pins
-- **The router:** `maze_route.py` (written for this project), negotiated congestion after McMurchie and Ebeling's PathFinder (1995).
-  - It runs on F, In2, In3, In4 and B.
-  - New options for six-layer boards: `MAZE_6L`, and `MAZE_OUTER_MIN` for the 8 mil outer spacing that 2 oz copper needs.
-- **Result so far:**
-  - The best 6-layer run left 4 nets open and 1 clash: CNT_Q5, TB_NRST, TB_SWDIO, TOUCH_LED, TRIG_J.
-  - The last run, with RevB's copper round J1 freed to move, was down to 6 clashes when it stopped.
-  - On 4 layers, about ten runs never got below 4 open nets; most stalled at 15–30 clashes.
-- **Found along the way:** the router routed at 0.15 mm on every layer, while 2 oz outer copper needs 8 mil. RevB was cleaned up after routing (three vias moved). On RevC the DRC with `trigger_board_revC.kicad_dru` decides.
+- **Locked:** all 300 V copper from RevB, and RevB's other copper wherever the new parts did not take it up.
+- **The router:** `maze_route.py` (written for this project), negotiated congestion after McMurchie and Ebeling's PathFinder (1995), on F, In2, In3, In4 and B.
+  - The best negotiated run left 4 nets open and 1 clash, round J1 and U30.
+  - TB_NRST, TB_SWDIO, TOUCH_LED and CNT_Q5 were then routed one at a time with forced rounds.
+  - TRIG_J was finished by hand: RevB's via for it had been taken up because it sat 0.13 mm from the new test pad TP9. It is now 0.15 mm along the same stub, 0.24 mm from TP9 (8 mil needed).
+- **Clean-up:**
+  - 33 dangling pieces taken up, each only if nothing became unconnected (among them RevB's old bottom HV_BUS piece and a dead CHG_EN_N branch)
+  - 7 tracks cut back to the joint they carry
+  - one of two stacked ground vias removed (holes 0.3 mm apart)
+- **Silkscreen:**
+  - J1's eight pin names do not fit beside J1: vias and parts fill both faces there. The pinout is one line, "J1: 15V 0V TRG EN PWM DONE CMD DATA", on the top face, 37 mm from J1, the nearest place it fits.
+  - TP9–TP13 are labelled 3V3, DIO, CLK, RST, 0V beside each pad, with "SWD" above.
+  - All text 0.8 mm or larger.
+- `pcb/revC_routing_steps/finish_6L.sh` repeats the finishing steps from the saved board. Run again in a copy, it gave the same copper.
 
-## 5. Still to do on this board
+## 5. Checks (Established from the files, 2026-11-30)
 
-1. Finish routing.
-2. Clean up dangling tracks and vias, for example RevB's old bottom-face HV_BUS piece at (6.45, 29.75).
-3. `layout_trigger_board_revC.py finish`:
-   - ISO_GND pours on F, In1 and B
-   - RevC silkscreen: J1's 8 pins, X4, SWD, GAP SENSE
-   - fill
-4. DRC with the 2 oz rules.
-5. `hv_check_revC.py`:
-   - HV pads
-   - every 300 V net, including X4, the divider chain and U32's output
-   - bolt keep-outs, with the X4 ring excepted on its own bolt
-   - the bank strip
-6. Renders, Gerbers and drills for 6 layers (`export_trigger_revC.sh`), CPL, and the PCBWay package (`pcbway_package.py revC`).
-7. The PCBWay quote for 6 layers, 3.2 mm, 2 oz outer and 1 oz inner.
-8. The 3D viewer and the parts list, updated for RevC.
+- **KiCad DRC** with `trigger_board_revC.kicad_dru` (2 oz outer: 8 mil space, 7 mil track and via ring), report `trigger_board_revC_drc.rpt`:
+  - 0 unconnected; no clearance, track, ring, hole or dangling items
+  - still reported: 199 library-path notices, 13 silkscreen-over-copper and 11 silkscreen-overlap items (reference designators against footprint outlines; RevB had 10 and 9), and RevB's 2 courtyard overlaps (gas ports P1 and P2 against the seat, which are holes)
+- **`hv_check_revC.py`** (all six copper layers; plain bolt holes are not counted as copper):
+  - HV pads to other copper: 10.03 mm
+  - 300 V nets: 1.00 mm, the HV300 class clearance
+  - X4 ring and divider chain to other nets: 1.00 mm
+  - copper to bolt centres: 5.51 mm (keep-out 5.5), the X4 ring excepted on its own bolt
+  - bank strip as RevB
+- **Copper:** 320 vias (304 at 0.76/0.4 mm, 16 at 0.8/0.4 mm), all tented. Track lengths: F 0.99 m, In2 1.28 m, In3 0.20 m, In4 0.45 m, B 0.99 m.
+- **Fab outputs** (`pcb/export_trigger_revC.sh`, now with In3 and In4): Gerbers for 6 copper layers, drills, CPL, renders of F, B, In2, In3 and In4.
+- **PCBWay package** (`pcbway_package.py revC trigger_board_revC`): 47 unique lines placed by PCBWay; 180 SMD (79 top, 101 bottom) and 6 through-hole (J1, T1–T5); 3 harness lines for Danny. The form values, remarks and capability checks are in `note_build1-pcbway-order_2026-11-29.md`.
 
-## 6. Files (Drive: `build1_drawings_2026-11-09/SparkGap_build1_trigger-board-revC_2026-11-30_WIP.zip`)
+## 6. Files
 
-- **Boards:**
-  - the placed board
-  - the 6-layer starting board
-  - the best routed state so far
-- **Netlist, BOM and parts JSON.**
-- **The scripts:**
-  - `gen_trigger_board_revC.py`, `make_fp_revC.py`, `eco_apply.py`
-  - `layout_trigger_board_revC.py`, `maze_route.py`, `hv_check_revC.py`, `export_trigger_revC.sh`
-- **`ROUTING_trigger_board_revC.md`.**
+- **Drive, `build1_drawings_2026-11-09/`:**
+  - `SparkGap_build1_trigger-board-revC_2026-11-30.zip`:
+    - the board, project and design rules
+    - netlist, BOM (Datasheet column), parts JSON and CPL
+    - Gerbers and drills (`fab_trigger_revC/`), DRC report, renders
+    - the scripts that made them, the routing record, and the routing steps
+  - `SparkGap_build1_PCBWay-order_2026-11-29.zip`: both boards' order packages and the order note.
+- The work-in-progress zip of 12:30 is in Archive as `SparkGap_build1_trigger-board-revC_2026-11-30_WIP_rev0.zip`.
+- The repo `EdgerEquals/spark-gap-module` has the same files.
+
+## 7. Open
+
+- Danny's go-ahead on the order and the quantities.
+- The lead between the boards: J1 here is PH-8, the base board's J5 is XH-8 (base board note §5).
+- Firmware for U30 (programmed through TP9–TP13).
+- The 3D viewer and the parts list, updated for RevC.

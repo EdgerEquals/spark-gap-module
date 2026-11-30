@@ -10,3 +10,6 @@ Positions record (Claude):
 | 2026-11-30 12:05 | "Y" (answering "Shall I file everything done so far to Drive now, with the trigger board marked 'routing in progress'?") | Filed: spec file revision 15 and the RevC notes and packages. |
 | 2026-11-30 12:26 | "Repo", then "Make it public for now" (answering how to back up the source: split zips or a new GitHub repo) | A public GitHub repo for the Spark Gap. Not created yet: this session cannot create repositories (GitHub refused: "Resource not accessible by integration"; the session may make private repos only). |
 | 2026-11-30 12:27 | "And split it and put in google drive" | Source snapshot filed in three parts: `SparkGap_build1_source_2026-11-30_part1of3.zip` to `part3of3.zip`. Spec §9's row still names the single `SparkGap_build1_source_2026-11-30.zip`: correct it at the next spec revision. |
+| 2026-11-30 12:58 | "It's done. Grok did it" | Danny (through Grok) created the public repo `EdgerEquals/spark-gap-module`. Claude pushed the project to it: commit 79621c2 on `main`, 409 files. Not in the repo: tools/ (the Freerouting jar), Danny's uploads, and the package zips. No licence was chosen, so all rights are reserved. |
+
+**Folded into spec file revision 16 (2026-11-30, 14:50), with the 13:18 "Y".**

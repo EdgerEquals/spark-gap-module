@@ -287,7 +287,7 @@ def finish():
     LT.pour(board, "ISO_GND", "F.Cu"); LT.pour(board, "ISO_GND", "B.Cu"); LT.pour(board, "ISO_GND", "In1.Cu")
     keep = {"J1", "L1", "X3"} | {f"T{k+1}" for k in range(LT.N_CH)} | {f"Q{k+1}" for k in range(LT.N_CH + 1)} | \
            {f"C{k+1}" for k in range(LT.N_CH)} | {f"D{k+1}" for k in range(LT.N_CH + 1)} | \
-           {f"U{i}" for i in range(1, 21)} | {f"TP{i}" for i in range(1, 14)} | {"U30", "U31", "U32", "X4"}
+           {f"U{i}" for i in range(1, 21)} | {f"TP{i}" for i in range(1, 9)} | {"U30", "U31", "U32", "X4"}   # TP9-13 carry function labels instead
     for fp in board.GetFootprints():
         t = fp.Reference()
         fp.Value().SetVisible(False)
@@ -310,30 +310,42 @@ def finish():
                 bb = fp.Reference().GetBoundingBox()
                 blocked[L].append(sbox(pcbnew.ToMM(bb.GetLeft()) - OX, OY - pcbnew.ToMM(bb.GetBottom()),
                                        pcbnew.ToMM(bb.GetRight()) - OX, OY - pcbnew.ToMM(bb.GetTop())).buffer(0.2))
+    via_full, via_hole = [], []          # vias are tented (mask over them); via_ok text may cross a ring but not a hole
     for t in board.GetTracks():
         if t.GetClass() == "PCB_VIA":
-            c = t.GetPosition(); g = Point(pcbnew.ToMM(c.x) - OX, OY - pcbnew.ToMM(c.y)).buffer(pcbnew.ToMM(t.GetWidth()) / 2 + 0.2)
-            blocked[pcbnew.F_SilkS].append(g); blocked[pcbnew.B_SilkS].append(g)
+            c = t.GetPosition(); q = Point(pcbnew.ToMM(c.x) - OX, OY - pcbnew.ToMM(c.y))
+            via_full.append(q.buffer(pcbnew.ToMM(t.GetWidth()) / 2 + 0.2)); via_hole.append(q.buffer(pcbnew.ToMM(t.GetDrillValue()) / 2 + 0.15))
     for g in board.Groups():
         if g.GetName() == 'CHRONICLES_MARK':
             bb = g.GetBoundingBox()
             blocked[pcbnew.F_SilkS].append(sbox(pcbnew.ToMM(bb.GetLeft()) - OX, OY - pcbnew.ToMM(bb.GetBottom()),
                                                 pcbnew.ToMM(bb.GetRight()) - OX, OY - pcbnew.ToMM(bb.GetTop())).buffer(0.3))
     inner = Point(0, 0).buffer(LT.R_BOARD - 1.2, 128)
-    def silk(text, x, y, size=1.0, layer=pcbnew.F_SilkS, angle=0, search=True):
-        w, h = 0.78 * size * len(text) + 0.4, size + 0.4
+    def text_wh(text, size):
+        """The text's real stroke-font box (the RevB estimate, 0.78 x size per character, ran up to 3 mm short)."""
+        tmp = pcbnew.PCB_TEXT(board); tmp.SetText(text)
+        tmp.SetTextSize(pcbnew.VECTOR2I(MM(size), MM(size))); tmp.SetTextThickness(MM(size * 0.15))
+        bb = tmp.GetBoundingBox(); LT._keep_alive.append(tmp)
+        return pcbnew.ToMM(bb.GetWidth()) + 0.2, pcbnew.ToMM(bb.GetHeight()) + 0.2
+    def silk(text, x, y, size=1.0, layer=pcbnew.F_SilkS, angle=0, search=True, quiet=False, via_ok=False, dry=False):
+        w, h = text_wh(text, size)
         best = None
         for k in range(0, 60 if search else 1):
             for a in range(0, 360, 20 if k else 360):
                 cx, cy = x + 0.5 * k * math.cos(math.radians(a)), y + 0.5 * k * math.sin(math.radians(a))
                 g = affinity.rotate(sbox(cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2), angle, origin=(cx, cy))
-                if inner.contains(g) and not any(g.intersects(q) for q in blocked[layer]):
+                if inner.contains(g) and not any(g.intersects(q) for q in blocked[layer]) and \
+                        not any(g.intersects(q) for q in (via_hole if via_ok else via_full)):
                     best = (cx, cy, g); break
             if best:
                 break
         if best is None:
-            print("no room for silk text:", text); return
+            if not quiet:
+                print("no room for silk text:", text)
+            return False
         cx, cy, g = best
+        if dry:
+            return (cx, cy)
         blocked[layer].append(g.buffer(0.2))
         t = pcbnew.PCB_TEXT(board); t.SetText(text); t.SetPosition(P(cx, cy)); t.SetLayer(layer)
         t.SetTextSize(pcbnew.VECTOR2I(MM(size), MM(size))); t.SetTextThickness(MM(size * 0.15))
@@ -341,6 +353,7 @@ def finish():
         if layer == pcbnew.B_SilkS:
             t.SetMirrored(True)
         board.Add(t)
+        return True
     silk("SPARK GAP B1 TOP PLATE RevC", -20.0, 30.0, 1.0, pcbnew.B_SilkS)
     silk("EMMICo 2026-11", -20.0, 27.5, 0.9, pcbnew.B_SilkS)
     silk("LIVE: AT SEAT (BANK+) POTENTIAL", 0, 41.0, 0.9, pcbnew.B_SilkS)
@@ -351,10 +364,34 @@ def finish():
         silk(f"CH{k+1}", *LT.polar(30.0, LT.COL_ANG[k] + 8.0), 0.9, pcbnew.B_SilkS)
     silk("IN BANK+", LT.LUG[0] + 1.0, LT.LUG[1] + 8.0, 0.9)
     silk("GAS", LT.PORTS[0][0] - 3.8, LT.PORTS[0][1], 0.9); silk("GAS", LT.PORTS[1][0] - 3.8, LT.PORTS[1][1], 0.9)
-    j1 = board.FindFootprintByReference("J1").GetPosition()
-    silk("J1: 15V 0V TRG EN PWM DONE CMD DATA", pcbnew.ToMM(j1.x) - OX - 6.0, OY - pcbnew.ToMM(j1.y) + 4.0, 0.7)
+    # J1 (PH-8, vertical): the pin-by-pin labels do not fit among J1's neighbours, so the pinout goes on as two lines
+    # placed by the search, each starting "J1" (2026-11-30)
+    j1 = board.FindFootprintByReference("J1")
+    pin = {p.GetNumber(): (pcbnew.ToMM(p.GetPosition().x) - OX, OY - pcbnew.ToMM(p.GetPosition().y)) for p in j1.Pads()}
+    mx, my = (pin["1"][0] + pin["8"][0]) / 2, (pin["1"][1] + pin["8"][1]) / 2
+    J1TXT = "J1: 15V 0V TRG EN PWM DONE CMD DATA"
+    spots = []
+    for lay in (pcbnew.F_SilkS, pcbnew.B_SilkS):
+        for sx, sy in ((pin["1"][0] - 6.0, pin["1"][1] + 4.0), (mx - 8.0, my + 3.0)):
+            q = silk(J1TXT, sx, sy, 0.8, lay, via_ok=True, quiet=True, dry=True)
+            if q:
+                spots.append((math.hypot(q[0] - mx, q[1] - my) + (0 if lay == pcbnew.F_SilkS else 10), lay, q))
+    lay_name = {pcbnew.F_SilkS: "F", pcbnew.B_SilkS: "B"}
+    print("J1 pinout label candidates:", [(lay_name[l], round(d, 1), tuple(round(v, 1) for v in q)) for d, l, q in spots])
+    d, lay, q = min(spots)                                  # nearest, front preferred
+    silk(J1TXT, q[0], q[1], 0.8, lay, search=False, via_ok=True)
     silk("X4 BUSBAR SENSE", BOLT_X4[0] - 9.0, BOLT_X4[1] - 4.5, 0.8, pcbnew.B_SilkS)
-    silk("SWD 3V3 DIO CLK RST 0V", TP_X + 2.2, 10.5, 0.7, pcbnew.F_SilkS, angle=90)
+    # SWD pads TP9-13: a function label beside each pad, and SWD above the column (2026-11-30)
+    for (ref, y), word in zip(TP_COL, ["3V3", "DIO", "CLK", "RST", "0V"]):
+        w = text_wh(word, 0.8)[0]
+        cands = sorted(((sx * dx, dy) for dx in [0.9 + 0.1 * i for i in range(40)] for dy in [0.1 * k for k in range(-12, 13)]
+                        for sx in (1, -1)), key=lambda q: abs(q[0]) + 2 * abs(q[1]) + (0.5 if q[0] < 0 else 0))
+        for dx, dy in cands:
+            if silk(word, TP_X + dx + math.copysign(w / 2, dx), y + dy, 0.8, search=False, quiet=True, via_ok=True):
+                break
+        else:
+            print("no room for SWD pad label", ref, word)
+    silk("SWD", TP_X, TP_COL[-1][1] + 2.2, 0.8)
     silk("GAP SENSE", -20.0, 46.0, 0.8, pcbnew.B_SilkS)
     silk("RH1", *LT.polar(LT.R_BOARD - 3.5, 13.5), 0.9)
     filler = pcbnew.ZONE_FILLER(board); filler.Fill(board.Zones())

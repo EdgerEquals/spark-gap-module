@@ -51,7 +51,8 @@ def board_parts(fn):
     for fp in b.GetFootprints():
         pads = list(fp.Pads())
         tht = any(p.GetAttribute() == pcbnew.PAD_ATTRIB_PTH for p in pads)
-        smd = any(p.GetAttribute() == pcbnew.PAD_ATTRIB_SMD for p in pads)
+        smd = any(p.GetAttribute() == pcbnew.PAD_ATTRIB_SMD and (p.IsOnLayer(pcbnew.F_Paste) or p.IsOnLayer(pcbnew.B_Paste))
+                  for p in pads)     # a pasted SMD pad; T1-T5's bare HV pad extension is not one (2026-11-30)
         out[fp.GetReference()] = ("SMD+THT" if tht and smd else "THT" if tht else "SMD" if smd else "-", "Bottom" if fp.IsFlipped() else "Top")
     return out
 

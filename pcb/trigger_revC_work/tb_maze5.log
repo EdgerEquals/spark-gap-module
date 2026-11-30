@@ -1,0 +1,50 @@
+pad escapes added: 1
+iter 0: pres 2.0  conflicts 56 ['ARC_PWM', 'ARC_TH', 'ARC_V', 'BOOST_GATE', 'BOOST_IN', 'CHG_DONE', 'CHG_DONE_J', 'CHG_EN_J', 'CHG_EN_N', 'CMD', 'CMD_J', 'CNT_MR', 'CNT_Q5', 'CS_OK', 'CS_SRC', 'DATA', 'DATA_J', 'DUMP_GATE4_DRV', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'GAP_ADC', 'HV_BUS', 'ISO_15V', 'NEED_OK', 'PRE_N', 'PWM_F2', 'Q_WD', 'RUN', 'SEL1', 'SEL2', 'SEL3', 'SEL4', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TB_NRST', 'TB_SWCLK', 'TB_SWDIO', 'TOUCH_ADC', 'TOUCH_EN', 'TOUCH_LED', 'TOUCH_NODE', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VDIV2', 'VDIV5', 'VREF_OVP', 'VSET', 'VTH_CS', 'WD_C', 'WD_EXP', 'WD_RC', 'ZCD_DET']  unroutable ['VDIV2']
+iter 1: pres 2.8  conflicts 51 ['ARC_TH', 'BOOST_GATE', 'BOOST_IN', 'BUSBAR_SENSE', 'CHG_DONE_J', 'CHG_EN', 'CHG_EN_J', 'CHG_EN_N', 'CMD_J', 'CNT_MR', 'CNT_Q5', 'CS_OK', 'DATA', 'DATA_J', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'GAP_DIV', 'HV_BUS', 'ISO_15V', 'NEED_OK', 'PWM_F1', 'PWM_F2', 'Q_WD', 'RUN', 'SEL1', 'SEL2', 'SEL3', 'SEL4', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TB_NRST', 'TB_SWCLK', 'TB_SWDIO', 'TOUCH_ADC', 'TOUCH_EN', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VDIV4', 'VDIV5', 'VREF_OVP', 'VSET', 'VTH_CS', 'WD_C', 'WD_EXP', 'WD_RC', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV2']
+iter 2: pres 3.9  conflicts 43 ['ARC_TH', 'BOOST_IN', 'BUSBAR_SENSE', 'CHG_DONE_J', 'CHG_EN_N', 'CMD_J', 'CNT_Q5', 'CS_OK', 'DATA', 'DATA_J', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'HV_BUS', 'ISO_15V', 'NEED_OK', 'PWM_F1', 'PWM_F2', 'Q_WD', 'RUN', 'SEL1', 'SEL2', 'SEL3', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TB_NRST', 'TB_SWCLK', 'TB_SWDIO', 'TOUCH_ADC', 'TOUCH_EN', 'TOUCH_LED', 'TOUCH_NODE', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VREF_OVP', 'VSET', 'VTH_CS', 'WD_EXP', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV2', 'VDIV4']
+iter 3: pres 5.5  conflicts 47 ['ARC_TH', 'BOOST_IN', 'BUSBAR_SENSE', 'CHG_DONE_J', 'CHG_EN', 'CHG_EN_N', 'CHG_PWM', 'CMD', 'CMD_J', 'CNT_Q5', 'CS_OK', 'DATA', 'DATA_J', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'GAP_ADC', 'HV_BUS', 'ISO_15V', 'NEED_OK', 'PWM_F1', 'PWM_F2', 'Q_WD', 'RUN', 'SEL1', 'SEL2', 'SEL3', 'SEL4', 'SEL5', 'TB_3V3', 'TB_NRST', 'TB_SWCLK', 'TB_SWDIO', 'TOUCH_ADC', 'TOUCH_EN', 'TOUCH_LED', 'TOUCH_NODE', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VREF_OVP', 'VSET', 'VTH_CS', 'WD_EXP', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV2', 'VDIV4']
+iter 4: pres 7.7  conflicts 44 ['ARC_TH', 'CHG_DONE_J', 'CHG_EN', 'CHG_EN_N', 'CHG_PWM', 'CMD', 'CMD_J', 'CNT_Q5', 'CS_OK', 'DATA', 'DATA_J', 'DUMP_GATE3_DRV', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'GAP_ADC', 'HV_BUS', 'ISO_15V', 'NEED_OK', 'PRE_N', 'PWM_F1', 'PWM_F2', 'Q_WD', 'RUN', 'SEL1', 'SEL2', 'SEL5', 'TB_3V3', 'TB_NRST', 'TB_SWCLK', 'TB_SWDIO', 'TOUCH_ADC', 'TOUCH_EN', 'TOUCH_LED', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VREF_OVP', 'VSET', 'VTH_CS', 'WD_EXP', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV2', 'VDIV4']
+iter 5: pres 10.8  conflicts 36 ['BOOST_IN', 'CHG_DONE_J', 'CHG_EN', 'CHG_EN_N', 'CHG_PWM_J', 'CMD', 'CMD_J', 'CNT_Q5', 'CS_OK', 'DATA', 'DUMP_GATE3_DRV', 'DUMP_GATE5_DRV', 'FULL', 'HV_BUS', 'ISO_15V', 'NEED_OK', 'PRE_N', 'PWM_F2', 'RUN', 'SEL1', 'SEL2', 'SEL4', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TB_NRST', 'TB_SWCLK', 'TB_SWDIO', 'TRIG', 'TRIG_J', 'TRIG_N', 'VSET', 'VTH_CS', 'WD_EXP', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV2', 'VDIV4']
+iter 6: pres 15.1  conflicts 27 ['BOOST_IN', 'CHG_EN_N', 'CMD', 'CNT_MR', 'CS_OK', 'DATA', 'DATA_J', 'DUMP_GATE3_DRV', 'DUMP_GATE5_DRV', 'ISO_15V', 'NEED_OK', 'PWM_F2', 'RUN', 'SEL1', 'SEL2', 'SEL3', 'SEL5', 'TB_3V3', 'TB_NRST', 'TB_SWCLK', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VTH_CS', 'WD_EXP', 'ZCD_REF']  unroutable ['VDIV2', 'VDIV4']
+iter 7: pres 21.1  conflicts 24 ['BOOST_IN', 'CHG_EN_N', 'CHG_PWM', 'CMD', 'CS_OK', 'DATA', 'DATA_J', 'DUMP_GATE5_DRV', 'ISO_15V', 'NEED_OK', 'RUN', 'SEL1', 'SEL2', 'SEL3', 'SEL5', 'TB_3V3', 'TB_NRST', 'TB_SWCLK', 'TOUCH_ADC', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'ZCD_REF']  unroutable ['VDIV2', 'VDIV4']
+iter 8: pres 29.5  conflicts 26 ['BOOST_IN', 'CHG_DONE_J', 'CHG_EN_N', 'CHG_PWM', 'CMD', 'CNT_Q5', 'CS_OK', 'DATA_J', 'DUMP_GATE5_DRV', 'GAP_DIV', 'ISO_15V', 'NEED_OK', 'RUN', 'SEL2', 'SEL3', 'SEL5', 'TB_3V3', 'TB_NRST', 'TB_SWCLK', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VSET', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV2', 'VDIV4']
+iter 9: pres 41.3  conflicts 17 ['BOOST_IN', 'CMD', 'CMD_J', 'CNT_Q5', 'DATA_J', 'DUMP_GATE3_DRV', 'DUMP_GATE5_DRV', 'ISO_15V', 'SEL2', 'SW_SENSE', 'TB_3V3', 'TB_NRST', 'TB_SWCLK', 'TRIG', 'TRIG_J', 'TRIG_N', 'ZCD_REF']  unroutable ['VDIV2', 'VDIV4']
+iter 10: pres 57.9  conflicts 14 ['BOOST_IN', 'CMD', 'CMD_J', 'CNT_Q5', 'DATA_J', 'DUMP_GATE5_DRV', 'ISO_15V', 'SEL1', 'SEL2', 'TB_3V3', 'TB_NRST', 'TB_SWCLK', 'TOUCH_ADC', 'ZCD_REF']  unroutable ['VDIV2', 'VDIV4']
+iter 11: pres 81.0  conflicts 15 ['BOOST_IN', 'CHG_EN_N', 'CMD', 'CNT_Q5', 'DUMP_GATE3_DRV', 'DUMP_GATE5_DRV', 'ISO_15V', 'PWM_F2', 'RUN', 'SEL2', 'SEL3', 'TB_3V3', 'TB_NRST', 'VTH_CS', 'ZCD_REF']  unroutable ['VDIV2', 'VDIV4']
+iter 12: pres 113.4  conflicts 16 ['BOOST_IN', 'CHG_EN_N', 'CMD', 'DUMP_GATE3_DRV', 'DUMP_GATE5_DRV', 'ISO_15V', 'PWM_F2', 'RUN', 'SEL2', 'SEL3', 'SEL5', 'TB_3V3', 'TB_NRST', 'TRIG_N', 'VDIV5', 'ZCD_REF']  unroutable ['VDIV2', 'VDIV4']
+iter 13: pres 158.7  conflicts 21 ['BOOST_IN', 'CHG_EN_N', 'CMD', 'DUMP_GATE1_DRV', 'DUMP_GATE3_DRV', 'DUMP_GATE5_DRV', 'FULL', 'ISO_15V', 'NEED_OK', 'RUN', 'SEL1', 'SEL2', 'SEL3', 'SEL5', 'TB_3V3', 'TB_NRST', 'TRIG_J', 'TRIG_N', 'VTH_CS', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV2', 'VDIV4']
+iter 14: pres 222.2  conflicts 16 ['BOOST_IN', 'CMD', 'CS_OK', 'DUMP_GATE3_DRV', 'DUMP_GATE5_DRV', 'ISO_15V', 'PWM_F2', 'RUN', 'SEL2', 'SEL3', 'TB_3V3', 'TB_NRST', 'TRIG_J', 'TRIG_N', 'VTH_CS', 'ZCD_REF']  unroutable ['VDIV2', 'VDIV4']
+iter 15: pres 311.1  conflicts 16 ['BOOST_IN', 'CMD', 'CS_OK', 'DUMP_GATE5_DRV', 'ISO_15V', 'RUN', 'SEL1', 'SEL2', 'SEL3', 'TB_3V3', 'TB_NRST', 'TRIG_J', 'TRIG_N', 'VTH_CS', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV2', 'VDIV4']
+iter 16: pres 435.6  conflicts 18 ['BOOST_IN', 'CHG_PWM_J', 'CMD', 'CS_OK', 'DUMP_GATE5_DRV', 'ISO_15V', 'RUN', 'SEL2', 'SEL3', 'TB_3V3', 'TB_NRST', 'TRIG_J', 'TRIG_N', 'VCS', 'VSET', 'VTH_CS', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV2', 'VDIV4']
+iter 17: pres 609.8  conflicts 16 ['BOOST_IN', 'CMD', 'CS_OK', 'DUMP_GATE3_DRV', 'DUMP_GATE5_DRV', 'ISO_15V', 'NEED_OK', 'RUN', 'SEL2', 'TB_3V3', 'TB_NRST', 'TRIG_J', 'TRIG_N', 'VTH_CS', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV2', 'VDIV4']
+iter 18: pres 853.8  conflicts 22 ['BOOST_IN', 'CHG_DONE', 'CHG_DONE_J', 'CHG_EN_J', 'CMD', 'DUMP_GATE3', 'DUMP_GATE3_DRV', 'DUMP_GATE5_DRV', 'ISO_15V', 'RUN', 'SEL1', 'SEL2', 'SEL3', 'SEL4', 'SW_SENSE', 'TB_3V3', 'TB_NRST', 'TRIG', 'TRIG_N', 'VTH_CS', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV2', 'VDIV4']
+iter 19: pres 1195.3  conflicts 21 ['ARC_V', 'CHG_EN_N', 'CHG_PWM', 'CHG_PWM_J', 'CMD', 'DATA_J', 'DUMP_GATE3', 'DUMP_GATE3_DRV', 'DUMP_GATE5_DRV', 'ISO_15V', 'SEL3', 'SEL4', 'SW_SENSE', 'TB_3V3', 'TB_NRST', 'TRIG', 'TRIG_N', 'VTH_CS', 'WD_EXP', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV2', 'VDIV4']
+iter 20: pres 1673.4  conflicts 24 ['ARC_TH', 'ARC_V', 'BOOST_IN', 'CHG_EN_N', 'CHG_PWM', 'CHG_PWM_J', 'CMD', 'DUMP_GATE3', 'DUMP_GATE3_DRV', 'DUMP_GATE5_DRV', 'ISO_15V', 'NEED_OK', 'PWM_F2', 'SEL4', 'SW_SENSE', 'TB_3V3', 'TB_NRST', 'TRIG', 'TRIG_N', 'VSET', 'VTH_CS', 'WD_EXP', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV2', 'VDIV4']
+iter 21: pres 2342.7  conflicts 22 ['BOOST_IN', 'CHG_PWM_J', 'CMD', 'CMD_J', 'CS_OK', 'DUMP_GATE3', 'DUMP_GATE3_DRV', 'DUMP_GATE5_DRV', 'FULL', 'HV_BUS', 'ISO_15V', 'PWM_F2', 'RUN', 'SW_SENSE', 'TB_3V3', 'TB_SWCLK', 'TB_SWDIO', 'VSET', 'VTH_CS', 'WD_EXP', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV2', 'VDIV4']
+iter 22: pres 3000.0  conflicts 25 ['CHG_PWM_J', 'CMD', 'CS_OK', 'DUMP_GATE3', 'DUMP_GATE3_DRV', 'DUMP_GATE5_DRV', 'FULL', 'HV_BUS', 'ISO_15V', 'PWM_F2', 'RUN', 'SEL2', 'SEL3', 'SW_SENSE', 'TB_3V3', 'TB_SWCLK', 'TB_SWDIO', 'TOUCH_ADC', 'TRIG', 'TRIG_N', 'VDIV5', 'VTH_CS', 'WD_EXP', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV2', 'VDIV4']
+iter 23: pres 3000.0  conflicts 24 ['CHG_EN_N', 'CHG_PWM', 'CHG_PWM_J', 'CMD', 'CMD_J', 'DUMP_GATE3', 'DUMP_GATE5_DRV', 'FULL', 'ISO_15V', 'NEED_OK', 'RUN', 'SEL2', 'SEL3', 'SW_SENSE', 'TB_3V3', 'TB_NRST', 'TB_SWDIO', 'TRIG', 'TRIG_N', 'VSET', 'VTH_CS', 'WD_EXP', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV2', 'VDIV4']
+iter 24: pres 3000.0  conflicts 24 ['BOOST_IN', 'CHG_DONE_J', 'CHG_EN_J', 'CHG_EN_N', 'CHG_PWM', 'CMD', 'CMD_J', 'CS_OK', 'DUMP_GATE3_DRV', 'DUMP_GATE5_DRV', 'HV_BUS', 'ISO_15V', 'RUN', 'SEL3', 'SW_SENSE', 'TB_3V3', 'TB_SWCLK', 'TB_SWDIO', 'TRIG', 'TRIG_J', 'TRIG_N', 'WD_EXP', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV2', 'VDIV4']
+iter 25: pres 3000.0  conflicts 25 ['BUSBAR_SENSE', 'CHG_DONE_J', 'CHG_EN_N', 'CHG_PWM', 'CMD', 'CS_OK', 'DUMP_GATE3', 'DUMP_GATE3_DRV', 'DUMP_GATE5_DRV', 'FULL', 'HV_BUS', 'ISO_15V', 'RUN', 'SEL1', 'SEL2', 'SW_SENSE', 'TB_3V3', 'TB_SWCLK', 'TB_SWDIO', 'TOUCH_ADC', 'TRIG', 'TRIG_J', 'TRIG_N', 'VSET', 'ZCD_DET']  unroutable ['VDIV2', 'VDIV4']
+iter 26: pres 3000.0  conflicts 27 ['BUSBAR_SENSE', 'CHG_DONE_J', 'CHG_PWM', 'CMD', 'CMD_J', 'CS_OK', 'DATA', 'DUMP_GATE1_DRV', 'DUMP_GATE3', 'DUMP_GATE3_DRV', 'DUMP_GATE5_DRV', 'FULL', 'HV_BUS', 'ISO_15V', 'RUN', 'SEL2', 'TB_3V3', 'TB_SWCLK', 'TOUCH_ADC', 'TOUCH_NODE', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VSET', 'VTH_CS', 'ZCD_DET']  unroutable ['VDIV2', 'VDIV4']
+plateau: stopping
+  clean-up TOUCH_NODE left open
+  clean-up DUMP_GATE1_DRV left open
+  clean-up BUSBAR_SENSE left open
+  clean-up DUMP_GATE3 left open
+  clean-up TB_SWCLK ok
+  clean-up CHG_PWM left open
+  clean-up VTH_CS left open
+  clean-up DATA ok
+  clean-up CS_OK left open
+  clean-up DUMP_GATE5_DRV left open
+  clean-up CMD left open
+  clean-up TOUCH_ADC left open
+  clean-up RUN ok
+  clean-up TRIG_J left open
+  clean-up CHG_DONE_J ok
+  clean-up CMD_J left open
+  clean-up TRIG_N ok
+  clean-up SEL2 left open
+  clean-up HV_BUS ok
+  clean-up FULL ok
+still open: ['BUSBAR_SENSE', 'CMD', 'CMD_J', 'TOUCH_ADC', 'TOUCH_NODE', 'TRIG_J', 'VDIV2']  conflicts: []

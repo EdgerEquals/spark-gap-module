@@ -1,0 +1,12 @@
+# Decisions and position changes to file in the spec decision log / positions record (Spark Gap build 1)
+
+| When (AWST) | Danny's words | Decision recorded |
+|---|---|---|
+| 2026-11-30 11:52 | "6 layers (Recommended)" (answer to: "Trigger board RevC (the Ø100 top plate): the gap-sensing parts don't route on 4 layers. On 6 layers it's nearly done. Same 3.2 mm thickness and 2 oz outer copper; two extra inner layers, so PCBWay's price goes up for this board. Go to 6 layers?") | Trigger board RevC becomes 6 layers: F, In1 (solid ISO_GND plane), In2, In3, In4, B; 3.2 mm; 2 oz outer, 1 oz inner. |
+
+Positions record (Claude):
+- 2026-11-30 ~11:45 AWST. Before: trigger board RevC would route on 4 layers like RevB ("It's routing now", 2026-11-29). Now: it does not fit on 4 layers. What moved me: about ten routing runs on 4 layers (incremental and full re-route) never got below 4 open nets, most stalled at 15-30 clashes; on 6 layers the same placement reaches 4-7 clashes.
+- 2026-11-30. The router had not been enforcing PCBWay's 8 mil outer-layer space for 2 oz copper (it routed at 0.15 mm everywhere; RevB was cleaned up after routing). maze_route.py now has MAZE_OUTER_MIN; the DRC with trigger_board_revC.kicad_dru is the check.
+| 2026-11-30 12:05 | "Y" (answering "Shall I file everything done so far to Drive now, with the trigger board marked 'routing in progress'?") | Filed: spec file revision 15 and the RevC notes and packages. |
+| 2026-11-30 12:26 | "Repo", then "Make it public for now" (answering how to back up the source: split zips or a new GitHub repo) | A public GitHub repo for the Spark Gap. Not created yet: this session cannot create repositories (GitHub refused: "Resource not accessible by integration"; the session may make private repos only). |
+| 2026-11-30 12:27 | "And split it and put in google drive" | Source snapshot filed in three parts: `SparkGap_build1_source_2026-11-30_part1of3.zip` to `part3of3.zip`. Spec §9's row still names the single `SparkGap_build1_source_2026-11-30.zip`: correct it at the next spec revision. |

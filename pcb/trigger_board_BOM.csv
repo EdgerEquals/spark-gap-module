@@ -1,0 +1,32 @@
+Refs,Qty,Value,Footprint,MPN / description,Datasheet
+C1,1,47nF 630V C0G,Capacitor_SMD:C_1812_4532Metric,TDK C4532C0G2J473J320KA,https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_midvoltage_en.pdf
+C2 C3 C4,3,10uF,Capacitor_SMD:C_1206_3216Metric,Samsung CL31B106KAHNNNE,https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL31B106KAHNNN
+C5 C8 C9 C12 C13 C16 C17 C18 C20 C22,10,100nF,Capacitor_SMD:C_0603_1608Metric,Samsung CL10B104KB8NNNC,https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL10B104KB8NNN
+C6 C19 C21,3,1uF,Capacitor_SMD:C_0805_2012Metric,Samsung CL21B105KAFNNNE,https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL21B105KAFNNN
+C7,1,4.7uF,Capacitor_SMD:C_0805_2012Metric,Samsung CL21B475KAFNNNE,https://product.samsungsem.com/mlcc/CL21B475KAFNNN.do
+C10 C11,2,220pF,Capacitor_SMD:C_0603_1608Metric,Samsung CL10C221JB8NNNC (C0G),https://product.samsungsem.com/mlcc/CL10C221JB8NNN.do
+C14,1,1nF,Capacitor_SMD:C_0603_1608Metric,Samsung CL10C102JB8NNNC (C0G 5 %),https://www.lcsc.com/datasheet/C163508.pdf
+C15,1,10nF,Capacitor_SMD:C_0603_1608Metric,Samsung CL10B103KB8NNNC,https://www.lcsc.com/datasheet/C1589.pdf
+D1,1,US1M,Diode_SMD:D_SMA,"Diodes US1M-13-F (1000 V, 1 A, 75 ns)",https://www.diodes.com/assets/Datasheets/ds16008.pdf
+J1,1,FROM_BASE_J5,Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical,JST B6B-XH-A,https://www.jst-mfg.com/product/pdf/eng/eXH.pdf
+L1,1,100uH,Inductor_SMD:L_Bourns-SRN8040_8x8.15mm,"Bourns SRN8040-101M (100 uH +-20 %, Isat 1.0 A, 0.40 ohm, 8x8x4)",https://www.bourns.com/docs/Product-Datasheets/SRN8040.pdf
+Q1 Q2,2,STD10N60M2,Package_TO_SOT_SMD:TO-252-2,ST STD10N60M2,https://www.st.com/resource/en/datasheet/std10n60m2.pdf
+R1,1,1.8k,Resistor_SMD:R_1206_3216Metric,Yageo RC1206FR-071K8L,https://www.yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R2 R3 R4 R5,4,100R,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-07100RL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R6 R7 R8,3,100k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-07100KL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R9 R10 R11 R19 R21 R25 R27,7,10k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-0710KL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R12,1,46.4k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-0746K4L,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R13 R14 R16 R17,4,10M,Resistor_SMD:R_1206_3216Metric,Yageo RC1206FR-0710ML,https://www.yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R15 R18,2,121k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-07121KL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R20,1,16.2k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-0716K2L,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R22,1,59k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-0759KL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R23,1,6.81k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-076K81L,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R24 R26,2,4.7R,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-074R7L,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+T1,1,ZS1052_AC(H),SparkGap:ZS1052_AC_HVPAD,Excelitas ZS1052 AC(H),https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/29/ZS1052-AC%28H%29_DwgSpec.pdf
+U1,1,MCP1792x-3302xCB,Package_TO_SOT_SMD:SOT-23,MCP1792T-3302H/CB,https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP1792-Family-Data-Sheet-DS20006229D.pdf
+U2,1,LMV393,Package_SO:VSSOP-8_3.0x3.0mm_P0.65mm,TI LMV393IDGKR,https://www.ti.com/lit/gpn/LMV393
+U3,1,74LVC1G11,Package_TO_SOT_SMD:SOT-23-6,TI SN74LVC1G11DBVR,https://www.ti.com/document-viewer/SN74LVC1G11/datasheet
+U4,1,TLC555xD,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,TI TLC555CDR,https://www.ti.com/document-viewer/TLC555/datasheet
+U5,1,74LVC2G14,Package_TO_SOT_SMD:SOT-23-6,TI SN74LVC2G14DBVR,https://www.ti.com/document-viewer/SN74LVC2G14/datasheet
+U6 U7,2,UCC27517A,Package_TO_SOT_SMD:SOT-23-5,TI UCC27517ADBVR,https://www.ti.com/document-viewer/UCC27517A/datasheet
+X2,1,LUG_IN_M5,SparkGap:LUG_M5,"M5 ring lug, BANK+ (drive board IN)",n/a (mechanical; see the parts sheet)

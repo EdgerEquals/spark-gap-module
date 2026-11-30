@@ -1,0 +1,33 @@
+Refs,Qty,Value,Footprint,MPN / description,Datasheet
+C1 C2 C13,3,10uF,Capacitor_SMD:C_1206_3216Metric,Samsung CL31B106KAHNNNE,https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL31B106KAHNNN
+C11,1,470pF,Capacitor_SMD:C_0603_1608Metric,Samsung CL10C471JB8NNNC,https://product.samsungsem.com/mlcc/CL10C471JB8NNN.do
+C14,1,4.7uF,Capacitor_SMD:C_1206_3216Metric,Samsung CL31B475KAHNNNE,https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL31B475KAHNNN
+C3 C15 C16 C19 C21,5,1uF,Capacitor_SMD:C_0805_2012Metric,Samsung CL21B105KAFNNNE,https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL21B105KAFNNN
+C4 C6 C17,3,4.7uF,Capacitor_SMD:C_0805_2012Metric,Samsung CL21B475KAFNNNE,https://product.samsungsem.com/mlcc/CL21B475KAFNNN.do
+C5 C7 C8 C9 C10 C12 C18 C20,8,100nF,Capacitor_SMD:C_0603_1608Metric,Samsung CL10B104KB8NNNC,https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL10B104KB8NNN
+D1,1,SS14,Diode_SMD:D_SMA,"Vishay SS14 (1 A, 40 V)",https://www.vishay.com/docs/88746/ss12.pdf
+D2,1,SMAJ15A,Diode_SMD:D_SMA,Littelfuse SMAJ15A,https://www.littelfuse.com/assetdocs/tvs-diodes-smaj-datasheet?assetguid=13c2a823-03b8-4d1f-9ddc-9b44670aed9d
+D3,1,GRN,LED_SMD:LED_0603_1608Metric,Wurth 150060GS75000,https://www.we-online.com/components/products/datasheet/150060GS75000.pdf
+D4,1,BLU,LED_SMD:LED_0603_1608Metric,Wurth 150060BS75000,https://www.we-online.com/components/products/datasheet/150060BS75000.pdf
+F1,1,1.10A,Fuse:Fuse_1206_3216Metric,"Bel 0ZCJ0110AF2C (1.10 A hold, 2.20 A trip, 16 V, 1206)",https://www.belfuse.com/media/datasheets/products/circuit-protection/ds-cp-0zcj-series.pdf
+FB1,1,600R@100MHz,Inductor_SMD:L_0805_2012Metric,Murata BLM21PG601SN1D,https://pim.murata.com/asset/pim4/ferriteBeadInductortypefilter/ENFA0005_PDF_FERRITEBEADINDUCTORTYPEFILTER?lastModifiedDatetime=20260105172120
+J1,1,12V_IN,Connector_Molex:Molex_Micro-Fit_3.0_43045-0412_2x02_P3.00mm_Vertical,Molex 43045-0412,https://www.molex.com/en-us/products/part-detail/430450412
+J2,1,HOST_2x4,Connector_IDC:IDC-Header_2x04_P2.54mm_Vertical,Amphenol T821108A1S100CEU,https://docs.rs-online.com/dca0/A700000008624026.pdf
+J3,1,MOTOR_28BYJ48,Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical,JST B5B-XH-A,https://www.jst-mfg.com/product/pdf/eng/eXH.pdf
+J4,1,SENSE,Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,JST B3B-XH-A,https://www.jst-mfg.com/product/pdf/eng/eXH.pdf
+J5,1,TRIG_BOARD_ISO,Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical,JST B6B-XH-A,https://www.jst-mfg.com/product/pdf/eng/eXH.pdf
+J6,1,SWD,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,Wurth 61300511121 (fit by hand),https://www.digikey.gr/en/products/detail/w%C3%BCrth-elektronik/61300511121/4846831
+J7,1,SPARE_ADC,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,Wurth 61300411121 (not fitted),https://be.farnell.com/wurth-elektronik/61300411121/header-2-54mm-pin-tht-vertical/dp/2356155
+Q1,1,2N7002,Package_TO_SOT_SMD:SOT-23,onsemi 2N7002LT1G,https://www.onsemi.com/download/data-sheet/pdf/2n7002l-d.pdf
+R1 R4 R9,3,1k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-071KL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R2 R10 R12 R14 R15 R16,6,100k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-07100KL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R3,1,22k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-0722KL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R5 R8 R13,3,10k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-0710KL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R6 R7 R11,3,100R,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-07100RL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+U1 U7,2,MCP1792x-3302xCB,Package_TO_SOT_SMD:SOT-23,MCP1792T-3302H/CB,https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP1792-Family-Data-Sheet-DS20006229D.pdf
+U2,1,STM32G031K8Tx,Package_QFP:LQFP-32_7x7mm_P0.8mm,STM32G031K8T6,https://www.st.com/resource/en/datasheet/stm32g031k8.pdf
+U3,1,ULN2003A,Package_SO:SOIC-16_3.9x9.9mm_P1.27mm,ULN2003ADR,https://www.ti.com/lit/ds/symlink/uln2003a.pdf
+U4,1,74LVC1G17,Package_TO_SOT_SMD:SOT-23-5,SN74LVC1G17DBVR,https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf
+U5,1,74LVC1G123,Package_SO:SSOP-8_2.95x2.8mm_P0.65mm,SN74LVC1G123DCTR,https://www.ti.com/lit/ds/symlink/sn74lvc1g123.pdf
+U6,1,MGJ6D121505SC,SparkGap:Murata_MGJ6_SIP8,"Murata MGJ6D121505SC (5.7 kVDC; +15 V 300 mA, -5 V 300 mA)",https://pim.murata.com/asset/pim4/isolatedGateDrivePower/KDC_MGJ6SCDC_PDF_ISOLATEDGATEDRIVEPOWER?lastModifiedDatetime=20250826175012
+U8,1,Si8641BD-B-IS,Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm,"Skyworks Si8641BD-B-IS (5 kVrms, outputs default LOW)",https://www.skyworksinc.com/-/media/Skyworks/SL/documents/public/data-sheets/si864x-datasheet.pdf

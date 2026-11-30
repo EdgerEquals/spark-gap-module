@@ -1,0 +1,2498 @@
+(export 
+  (version "D")
+  (design
+    (source "gen_base_board_revB.py")
+    (date "11/25/2026 02:30 PM")
+    (tool "SKiDL (3.0.0)")
+    (sheet
+      (number 1)
+      (name "/")
+      (tstamps "/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "gen_base_board_revB.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value "")))))
+  (components
+    (comp
+      (ref "C1")
+      (value "10uF")
+      (description "")
+      (footprint "Capacitor_SMD:C_1206_3216Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Capacitor_SMD:C_1206_3216Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "KTRRtE9Jf5")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:55"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "554c31e3-6e02-50bd-a88f-bea94ffa4592"))
+    (comp
+      (ref "C10")
+      (value "100nF")
+      (description "")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "f8vpzRgoQZ")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:55"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "e853ca44-cb8f-52a0-b453-540dd60458a7"))
+    (comp
+      (ref "C11")
+      (value "470pF")
+      (description "")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "BGSRmZoStr")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:55"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "8702e32f-778a-575d-ba02-558451f28f4a"))
+    (comp
+      (ref "C12")
+      (value "100nF")
+      (description "")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "1KD9hEQ13W")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:55"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "a85d2237-58d1-5c1d-a563-eeb920d54253"))
+    (comp
+      (ref "C13")
+      (value "10uF")
+      (description "")
+      (footprint "Capacitor_SMD:C_1206_3216Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Capacitor_SMD:C_1206_3216Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "BPhiPA2dDP")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:55"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "57fde9c6-235f-58e8-a6ad-791e6e53408d"))
+    (comp
+      (ref "C14")
+      (value "4.7uF")
+      (description "")
+      (footprint "Capacitor_SMD:C_1206_3216Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Capacitor_SMD:C_1206_3216Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "9qRR5K1391")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:55"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "2d61d4b9-a0f4-5f58-be28-b6e8a47c711e"))
+    (comp
+      (ref "C15")
+      (value "1uF")
+      (description "")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "g8uE_g_yFG")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:55"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "c5863ec1-7f89-5520-953b-b71c95a6eb8e"))
+    (comp
+      (ref "C16")
+      (value "1uF")
+      (description "")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "LhZ1jvvzAY")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:55"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "052e4aa5-82fd-54a4-967a-28c162a93883"))
+    (comp
+      (ref "C17")
+      (value "4.7uF")
+      (description "")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "My3oyjIMvy")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:55"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "657148b4-b808-531c-99f1-4454bab78675"))
+    (comp
+      (ref "C18")
+      (value "100nF")
+      (description "")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "1ApXmoQSW7")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:55"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "f6cb8054-d765-5b5d-a369-1e643fd49cee"))
+    (comp
+      (ref "C19")
+      (value "1uF")
+      (description "")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "m0zDBz84jv")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:55"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "c3008f2a-aca2-551d-88d7-37b1685b2708"))
+    (comp
+      (ref "C2")
+      (value "10uF")
+      (description "")
+      (footprint "Capacitor_SMD:C_1206_3216Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Capacitor_SMD:C_1206_3216Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "dO3RbjxGJa")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:55"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "13c9f3a3-0d42-5f8e-afb7-c962203ec9a9"))
+    (comp
+      (ref "C20")
+      (value "100nF")
+      (description "")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "p3KwVbSlFv")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:55"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "6b6fe8a2-8653-52d5-a0b4-d6d469d681af"))
+    (comp
+      (ref "C21")
+      (value "1uF")
+      (description "")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "iWtZ2o2Yuo")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:55"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "7cde66d8-75c1-5e7a-ae70-b3285d39af7c"))
+    (comp
+      (ref "C3")
+      (value "1uF")
+      (description "")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "MeHVySiSMz")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:55"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "533ac0de-a335-5748-8b95-4843de47767f"))
+    (comp
+      (ref "C4")
+      (value "4.7uF")
+      (description "")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "1Mt5FQCxPV")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:55"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "e47738e5-da05-5c72-8d68-cd4ef86aa737"))
+    (comp
+      (ref "C5")
+      (value "100nF")
+      (description "")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "jDiMST8syK")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:55"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "5efdc17d-5ade-5ffb-95a4-102b4bd7d724"))
+    (comp
+      (ref "C6")
+      (value "4.7uF")
+      (description "")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "e2XkVRFvRE")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:55"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "7280abd7-250a-59c5-a4c4-4ddaad1f3cc0"))
+    (comp
+      (ref "C7")
+      (value "100nF")
+      (description "")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "GbPCr5ZfQW")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:55"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "f63d463a-ee49-5cad-8764-800e860db867"))
+    (comp
+      (ref "C8")
+      (value "100nF")
+      (description "")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "sh0tbOq5gd")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:55"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "42a798cc-424c-5e28-9be8-ec92de3c3b97"))
+    (comp
+      (ref "C9")
+      (value "100nF")
+      (description "")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "H9so3Ji9dK")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:55"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "d0541637-6d57-5638-97db-789544679815"))
+    (comp
+      (ref "D1")
+      (value "SS14")
+      (description "")
+      (footprint "Diode_SMD:D_SMA")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Diode_SMD:D_SMA")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "BJOohZ7sm7")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:112"))
+      (libsource
+        (lib "Device")
+        (part "D_Schottky"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "64618bb4-1b3a-53bc-8df2-8f593dd47428"))
+    (comp
+      (ref "D2")
+      (value "SMAJ15A")
+      (description "")
+      (footprint "Diode_SMD:D_SMA")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Diode_SMD:D_SMA")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "6SB1xu9rsY")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:117"))
+      (libsource
+        (lib "Device")
+        (part "D_TVS"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "765a08d9-12f6-5860-9fb3-436bccfba57c"))
+    (comp
+      (ref "D3")
+      (value "GRN")
+      (description "")
+      (footprint "LED_SMD:LED_0603_1608Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "LED_SMD:LED_0603_1608Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "nzKWAEusw7")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:127"))
+      (libsource
+        (lib "Device")
+        (part "LED"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "4cae5993-1fea-588a-90ca-383488cd3979"))
+    (comp
+      (ref "D4")
+      (value "BLU")
+      (description "")
+      (footprint "LED_SMD:LED_0603_1608Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "LED_SMD:LED_0603_1608Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "60BDQPYfck")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:177"))
+      (libsource
+        (lib "Device")
+        (part "LED"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "2db68df3-c50d-5a19-855b-b6981adf9bfe"))
+    (comp
+      (ref "F1")
+      (value "1.10A")
+      (description "")
+      (footprint "Fuse:Fuse_1206_3216Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Fuse:Fuse_1206_3216Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "tgOcZqapcT")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:114"))
+      (libsource
+        (lib "Device")
+        (part "Polyfuse"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "1ce12d51-5efd-57f1-88f8-0d20af5110f8"))
+    (comp
+      (ref "FB1")
+      (value "600R@100MHz")
+      (description "")
+      (footprint "Inductor_SMD:L_0805_2012Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Inductor_SMD:L_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "41XBoP680G")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:230"))
+      (libsource
+        (lib "Device")
+        (part "FerriteBead_Small"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "c1796022-be3b-578a-ba90-ec9bae925c3a"))
+    (comp
+      (ref "H1")
+      (value "CYL_FIX")
+      (description "")
+      (footprint "MountingHole:MountingHole_3.2mm_M3")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "MountingHole:MountingHole_3.2mm_M3")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "k8V6OCw4uh")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:260"))
+      (libsource
+        (lib "Mechanical")
+        (part "MountingHole"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "b79ccc78-1cbf-5064-908b-18d7ee5784b4"))
+    (comp
+      (ref "H2")
+      (value "CYL_FIX")
+      (description "")
+      (footprint "MountingHole:MountingHole_3.2mm_M3")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "MountingHole:MountingHole_3.2mm_M3")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "J2RId4n0mx")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:260"))
+      (libsource
+        (lib "Mechanical")
+        (part "MountingHole"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "e5d1dcb8-a514-5f95-94fe-0f6e2e770d2d"))
+    (comp
+      (ref "H3")
+      (value "CYL_FIX")
+      (description "")
+      (footprint "MountingHole:MountingHole_3.2mm_M3")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "MountingHole:MountingHole_3.2mm_M3")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "y8s7awXxDf")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:260"))
+      (libsource
+        (lib "Mechanical")
+        (part "MountingHole"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "eaef8634-12f9-5b27-a28b-5dee4a3997a4"))
+    (comp
+      (ref "H4")
+      (value "CYL_FIX")
+      (description "")
+      (footprint "MountingHole:MountingHole_3.2mm_M3")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "MountingHole:MountingHole_3.2mm_M3")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "HhAYqq3TPs")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:260"))
+      (libsource
+        (lib "Mechanical")
+        (part "MountingHole"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "5044227e-1611-5d11-9268-4b1e35eac3a9"))
+    (comp
+      (ref "H5")
+      (value "MOTOR_STANDOFF")
+      (description "")
+      (footprint "MountingHole:MountingHole_3.2mm_M3")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "MountingHole:MountingHole_3.2mm_M3")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "Zbu6iwhYiJ")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:260"))
+      (libsource
+        (lib "Mechanical")
+        (part "MountingHole"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "bc3b6d41-1608-5b7a-9c4f-6433ca71726a"))
+    (comp
+      (ref "H6")
+      (value "MOTOR_STANDOFF")
+      (description "")
+      (footprint "MountingHole:MountingHole_3.2mm_M3")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "MountingHole:MountingHole_3.2mm_M3")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "ZAv0q4WXri")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:260"))
+      (libsource
+        (lib "Mechanical")
+        (part "MountingHole"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "537f25c0-a3ab-5f36-97bc-302883cf2e1e"))
+    (comp
+      (ref "J1")
+      (value "12V_IN")
+      (description "")
+      (footprint "Connector_Molex:Molex_Micro-Fit_3.0_43045-0412_2x02_P3.00mm_Vertical")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Connector_Molex:Molex_Micro-Fit_3.0_43045-0412_2x02_P3.00mm_Vertical")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "j1uwUZojPi")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:79"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_02x02_Top_Bottom"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "e89f72b3-2007-59df-a97b-6172cad49df2"))
+    (comp
+      (ref "J2")
+      (value "HOST_2x4")
+      (description "")
+      (footprint "Connector_IDC:IDC-Header_2x04_P2.54mm_Vertical")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Connector_IDC:IDC-Header_2x04_P2.54mm_Vertical")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "BibjeU4lNy")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:84"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_02x04_Odd_Even"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "151530d1-6183-584b-8027-454668d72c80"))
+    (comp
+      (ref "J3")
+      (value "MOTOR_28BYJ48")
+      (description "")
+      (footprint "Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "Qsh99LH5EX")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:91"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x05"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "7c498a5e-3db8-597a-9891-3c46323a6bdf"))
+    (comp
+      (ref "J4")
+      (value "SENSE")
+      (description "")
+      (footprint "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "l50MoAd5JL")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:96"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x03"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "075eaacd-09c2-567d-ab02-5ec6b8ed075a"))
+    (comp
+      (ref "J5")
+      (value "TRIG_BOARD_ISO")
+      (description "")
+      (footprint "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "Cpkdj2BKxQ")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:101"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x06"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "0e4a6c43-692a-50c2-a1c0-f3ddfebde9b0"))
+    (comp
+      (ref "J6")
+      (value "SWD")
+      (description "")
+      (footprint "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "k9LoeZPJzZ")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:106"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x05"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "83888529-3c38-56ff-a038-25505ce7c7c6"))
+    (comp
+      (ref "J7")
+      (value "SPARE_ADC")
+      (description "")
+      (footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "BO92eSq8Zo")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:155"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x04"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "db83ae67-e33e-58b9-84bd-59c38a5462d1"))
+    (comp
+      (ref "Q1")
+      (value "2N7002")
+      (description "")
+      (footprint "Package_TO_SOT_SMD:SOT-23")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Package_TO_SOT_SMD:SOT-23")
+        (field
+          (name "Datasheet") "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF")
+        (field
+          (name "SKiDL Tag") "c6Dei6pYoA")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:181"))
+      (libsource
+        (lib "Transistor_FET")
+        (part "2N7002"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "8b9fe0eb-5442-5e9e-b528-b078cf6a9ae1"))
+    (comp
+      (ref "R1")
+      (value "1k")
+      (description "")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "4QP5UO_6eW")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:47"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "bf7e7602-36c7-53cd-af14-e981ea269250"))
+    (comp
+      (ref "R10")
+      (value "100k")
+      (description "")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "KWENnDj79d")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:47"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "082eb222-66ab-5618-863a-d4e77116f88b"))
+    (comp
+      (ref "R11")
+      (value "100R")
+      (description "")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "7IFy5OWxwb")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:47"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "64140b26-c721-5dd7-a01e-232cc26b64ca"))
+    (comp
+      (ref "R12")
+      (value "100k")
+      (description "")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "5MKyNwbDHa")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:47"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "51064574-b5b2-538e-83f1-437916078dac"))
+    (comp
+      (ref "R13")
+      (value "10k")
+      (description "")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "R67It7UGtg")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:47"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "36c339b9-a8b0-5857-acc0-d9c5672e6321"))
+    (comp
+      (ref "R14")
+      (value "100k")
+      (description "")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "kuEhebhBLb")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:47"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "216d7fbc-b909-5b08-bc9f-d279051b7d26"))
+    (comp
+      (ref "R15")
+      (value "100k")
+      (description "")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "Z5uVJEM8Ue")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:47"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "1a108ef4-92f7-5702-88a1-40aff54deeb6"))
+    (comp
+      (ref "R16")
+      (value "100k")
+      (description "")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "ARqN6GNBLQ")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:47"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "354d514a-b237-5e7d-9cf2-8a5b6770450e"))
+    (comp
+      (ref "R2")
+      (value "100k")
+      (description "")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "nedXdTz0aq")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:47"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "0141ec92-6514-5224-bc35-847b6bfae137"))
+    (comp
+      (ref "R3")
+      (value "22k")
+      (description "")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "R7F5IOkWX0")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:47"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "f5ac2340-2b54-5ed6-bccf-e079176e41b1"))
+    (comp
+      (ref "R4")
+      (value "1k")
+      (description "")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "9oUj1MwxAV")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:47"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "d6421710-62f2-533a-905f-2905ac45ec0a"))
+    (comp
+      (ref "R5")
+      (value "10k")
+      (description "")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "tvcGobOKO0")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:47"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "dbc88835-15a4-5f8d-8353-b6043f4cfca5"))
+    (comp
+      (ref "R6")
+      (value "100R")
+      (description "")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "OQFCR0T44M")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:47"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "a7fafd3a-8259-564e-8109-2bca59ec22a0"))
+    (comp
+      (ref "R7")
+      (value "100R")
+      (description "")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "2JhMvjjPSi")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:47"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "66f3666f-80cc-54b5-bc79-f160018ad456"))
+    (comp
+      (ref "R8")
+      (value "10k")
+      (description "")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "oeJSGYLMRu")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:47"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "b4dfcdad-4448-553a-8103-d610ba927dd2"))
+    (comp
+      (ref "R9")
+      (value "1k")
+      (description "")
+      (footprint "Resistor_SMD:R_0603_1608Metric")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "9ln0jeMANX")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:47"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "729e58e4-6020-5ad7-8eb7-ba829896151a"))
+    (comp
+      (ref "TP1")
+      (value "TRIG_BUF")
+      (description "")
+      (footprint "TestPoint:TestPoint_Pad_D1.0mm")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "qkZ_smChnF")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:263"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "f3c37d66-cc6f-5344-8e81-0673b177de83"))
+    (comp
+      (ref "TP2")
+      (value "TRIG_PULSE")
+      (description "")
+      (footprint "TestPoint:TestPoint_Pad_D1.0mm")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "rWl2BJazG5")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:263"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "8fd529cc-fc6d-5d9e-a10b-16165740a62b"))
+    (comp
+      (ref "TP3")
+      (value "TRIG_ISO")
+      (description "")
+      (footprint "TestPoint:TestPoint_Pad_D1.0mm")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "Wl5e3Agxjx")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:263"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "34a986f7-db5b-5db1-b00f-a9bcf3996f0d"))
+    (comp
+      (ref "TP4")
+      (value "ISO_GND")
+      (description "")
+      (footprint "TestPoint:TestPoint_Pad_D1.0mm")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "Q0CHABmgVh")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:263"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "d1d89a57-181c-5da9-96e2-8aa2b8e610c8"))
+    (comp
+      (ref "TP5")
+      (value "GND")
+      (description "")
+      (footprint "TestPoint:TestPoint_Pad_D1.0mm")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "whVU4tLWzw")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:263"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "4b18231c-959c-5b3a-909b-dbd53109ac4f"))
+    (comp
+      (ref "TP6")
+      (value "+12V")
+      (description "")
+      (footprint "TestPoint:TestPoint_Pad_D1.0mm")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "c7rcmVLqUB")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:263"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "0a553e63-8a29-58f3-8bd9-758dc7ffa7ac"))
+    (comp
+      (ref "TP7")
+      (value "SPARE_PA9")
+      (description "")
+      (footprint "TestPoint:TestPoint_Pad_D1.0mm")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "b1K9MHGNEE")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:161"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "c40c4215-a5e3-5115-bf31-578a862b4415"))
+    (comp
+      (ref "TP8")
+      (value "SPARE_PA10")
+      (description "")
+      (footprint "TestPoint:TestPoint_Pad_D1.0mm")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "EoZ4sEY02d")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:161"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "e1dcfee1-76ed-5a10-b077-8f347ed40d16"))
+    (comp
+      (ref "U1")
+      (value "MCP1792x-3302xCB")
+      (description "")
+      (footprint "Package_TO_SOT_SMD:SOT-23")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Package_TO_SOT_SMD:SOT-23")
+        (field
+          (name "Datasheet") "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP1792-Family-Data-Sheet-DS20006229D.pdf")
+        (field
+          (name "SKiDL Tag") "IRhCVtZEHC")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:123"))
+      (libsource
+        (lib "Regulator_Linear")
+        (part "MCP1792x-3302xCB"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "a7c819da-ec8a-520c-8390-2e755e0d1937"))
+    (comp
+      (ref "U2")
+      (value "STM32G031K8Tx")
+      (description "")
+      (footprint "Package_QFP:LQFP-32_7x7mm_P0.8mm")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Package_QFP:LQFP-32_7x7mm_P0.8mm")
+        (field
+          (name "Datasheet") "https://www.st.com/resource/en/datasheet/stm32g031k8.pdf")
+        (field
+          (name "SKiDL Tag") "xlhIyEEe7S")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:131"))
+      (libsource
+        (lib "MCU_ST_STM32G0")
+        (part "STM32G031K8Tx"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "6369c3e2-b46d-5577-9ca5-d1dde4f29983"))
+    (comp
+      (ref "U3")
+      (value "ULN2003A")
+      (description "")
+      (footprint "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm")
+        (field
+          (name "Datasheet") "http://www.ti.com/lit/ds/symlink/uln2003a.pdf")
+        (field
+          (name "SKiDL Tag") "1ThLLBsxSO")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:186"))
+      (libsource
+        (lib "Transistor_Array")
+        (part "ULN2003A"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "60008b83-20f2-50ae-822e-2e6c5974c8d3"))
+    (comp
+      (ref "U4")
+      (value "74LVC1G17")
+      (description "")
+      (footprint "Package_TO_SOT_SMD:SOT-23-5")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
+        (field
+          (name "Datasheet") "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf")
+        (field
+          (name "SKiDL Tag") "B_lkDFxHwT")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:198"))
+      (libsource
+        (lib "74xGxx")
+        (part "74LVC1G17"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "8ed760c2-321f-5b4c-a703-ab46bebdd26c"))
+    (comp
+      (ref "U5")
+      (value "74LVC1G123")
+      (description "")
+      (footprint "Package_SO:SSOP-8_2.95x2.8mm_P0.65mm")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Package_SO:SSOP-8_2.95x2.8mm_P0.65mm")
+        (field
+          (name "Datasheet") "http://www.ti.com/lit/ds/symlink/sn74lvc1g123.pdf")
+        (field
+          (name "SKiDL Tag") "JzVD6LKx8j")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:202"))
+      (libsource
+        (lib "74xGxx")
+        (part "74LVC1G123"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "11da2526-4ff1-5e49-a277-80c29f143d34"))
+    (comp
+      (ref "U6")
+      (value "MGJ6D121505SC")
+      (description "")
+      (footprint "SparkGap:Murata_MGJ6_SIP8")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "SparkGap:Murata_MGJ6_SIP8")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "BKGRG0_EfR")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:221"))
+      (libsource
+        (lib "NO_LIB")
+        (part "MGJ6D121505SC"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "fcd3c6e2-fcdc-5b45-b57a-8fda5107d0cc"))
+    (comp
+      (ref "U7")
+      (value "MCP1792x-3302xCB")
+      (description "")
+      (footprint "Package_TO_SOT_SMD:SOT-23")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Package_TO_SOT_SMD:SOT-23")
+        (field
+          (name "Datasheet") "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP1792-Family-Data-Sheet-DS20006229D.pdf")
+        (field
+          (name "SKiDL Tag") "bdDXlpPxe2")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:239"))
+      (libsource
+        (lib "Regulator_Linear")
+        (part "MCP1792x-3302xCB"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "6e806ef2-0f90-54cd-85f1-6e4563708ebe"))
+    (comp
+      (ref "U8")
+      (value "Si8641BD-B-IS")
+      (description "")
+      (footprint "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm")
+        (field
+          (name "Datasheet") "https://www.silabs.com/documents/public/data-sheets/si864x-datasheet.pdf")
+        (field
+          (name "SKiDL Tag") "iC3TgjPj35")
+        (field
+          (name "SKiDL Line") "gen_base_board_revB.py:244"))
+      (libsource
+        (lib "Isolator")
+        (part "Si8641BD-B-IS"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "bf5d8b9f-863d-58c9-9f20-bce951644f23")))
+  (nets
+    (net
+      (code 1)
+      (name "+12V")
+      (node
+        (ref "C1")
+        (pin "1"))
+      (node
+        (ref "C2")
+        (pin "1"))
+      (node
+        (ref "C3")
+        (pin "1"))
+      (node
+        (ref "C9")
+        (pin "1"))
+      (node
+        (ref "D2")
+        (pin "1"))
+      (node
+        (ref "F1")
+        (pin "2"))
+      (node
+        (ref "FB1")
+        (pin "1"))
+      (node
+        (ref "J3")
+        (pin "5"))
+      (node
+        (ref "R2")
+        (pin "1"))
+      (node
+        (ref "TP6")
+        (pin "1"))
+      (node
+        (ref "U1")
+        (pin "3"))
+      (node
+        (ref "U3")
+        (pin "9")))
+    (net
+      (code 2)
+      (name "+12V_DCDC")
+      (node
+        (ref "C13")
+        (pin "1"))
+      (node
+        (ref "FB1")
+        (pin "2"))
+      (node
+        (ref "U6")
+        (pin "1"))
+      (node
+        (ref "U6")
+        (pin "2")))
+    (net
+      (code 3)
+      (name "+12V_IN")
+      (node
+        (ref "D1")
+        (pin "2"))
+      (node
+        (ref "J1")
+        (pin "1"))
+      (node
+        (ref "J1")
+        (pin "2")))
+    (net
+      (code 4)
+      (name "+3V3")
+      (node
+        (ref "C10")
+        (pin "1"))
+      (node
+        (ref "C12")
+        (pin "1"))
+      (node
+        (ref "C18")
+        (pin "1"))
+      (node
+        (ref "C19")
+        (pin "1"))
+      (node
+        (ref "C4")
+        (pin "1"))
+      (node
+        (ref "C5")
+        (pin "1"))
+      (node
+        (ref "C6")
+        (pin "1"))
+      (node
+        (ref "J4")
+        (pin "1"))
+      (node
+        (ref "J6")
+        (pin "1"))
+      (node
+        (ref "J7")
+        (pin "1"))
+      (node
+        (ref "R1")
+        (pin "1"))
+      (node
+        (ref "R13")
+        (pin "1"))
+      (node
+        (ref "R8")
+        (pin "2"))
+      (node
+        (ref "U1")
+        (pin "2"))
+      (node
+        (ref "U2")
+        (pin "4"))
+      (node
+        (ref "U4")
+        (pin "5"))
+      (node
+        (ref "U5")
+        (pin "8"))
+      (node
+        (ref "U8")
+        (pin "1"))
+      (node
+        (ref "U8")
+        (pin "7")))
+    (net
+      (code 5)
+      (name "CHG_DONE")
+      (node
+        (ref "U2")
+        (pin "15"))
+      (node
+        (ref "U8")
+        (pin "6")))
+    (net
+      (code 6)
+      (name "CHG_DONE_ISO")
+      (node
+        (ref "J5")
+        (pin "6"))
+      (node
+        (ref "R15")
+        (pin "1"))
+      (node
+        (ref "U8")
+        (pin "11")))
+    (net
+      (code 7)
+      (name "CHG_EN")
+      (node
+        (ref "R16")
+        (pin "1"))
+      (node
+        (ref "U2")
+        (pin "16"))
+      (node
+        (ref "U8")
+        (pin "4")))
+    (net
+      (code 8)
+      (name "CHG_EN_ISO")
+      (node
+        (ref "J5")
+        (pin "4"))
+      (node
+        (ref "U8")
+        (pin "13")))
+    (net
+      (code 9)
+      (name "CHG_PWM")
+      (node
+        (ref "U2")
+        (pin "14"))
+      (node
+        (ref "U8")
+        (pin "5")))
+    (net
+      (code 10)
+      (name "CHG_PWM_ISO")
+      (node
+        (ref "J5")
+        (pin "5"))
+      (node
+        (ref "U8")
+        (pin "12")))
+    (net
+      (code 11)
+      (name "GND")
+      (node
+        (ref "C1")
+        (pin "2"))
+      (node
+        (ref "C10")
+        (pin "2"))
+      (node
+        (ref "C12")
+        (pin "2"))
+      (node
+        (ref "C13")
+        (pin "2"))
+      (node
+        (ref "C18")
+        (pin "2"))
+      (node
+        (ref "C19")
+        (pin "2"))
+      (node
+        (ref "C2")
+        (pin "2"))
+      (node
+        (ref "C3")
+        (pin "2"))
+      (node
+        (ref "C4")
+        (pin "2"))
+      (node
+        (ref "C5")
+        (pin "2"))
+      (node
+        (ref "C6")
+        (pin "2"))
+      (node
+        (ref "C7")
+        (pin "2"))
+      (node
+        (ref "C8")
+        (pin "2"))
+      (node
+        (ref "C9")
+        (pin "2"))
+      (node
+        (ref "D2")
+        (pin "2"))
+      (node
+        (ref "D3")
+        (pin "1"))
+      (node
+        (ref "D4")
+        (pin "1"))
+      (node
+        (ref "J1")
+        (pin "3"))
+      (node
+        (ref "J1")
+        (pin "4"))
+      (node
+        (ref "J2")
+        (pin "3"))
+      (node
+        (ref "J4")
+        (pin "3"))
+      (node
+        (ref "J6")
+        (pin "3"))
+      (node
+        (ref "J7")
+        (pin "4"))
+      (node
+        (ref "Q1")
+        (pin "2"))
+      (node
+        (ref "R10")
+        (pin "2"))
+      (node
+        (ref "R12")
+        (pin "2"))
+      (node
+        (ref "R14")
+        (pin "2"))
+      (node
+        (ref "R16")
+        (pin "2"))
+      (node
+        (ref "R3")
+        (pin "2"))
+      (node
+        (ref "R5")
+        (pin "2"))
+      (node
+        (ref "TP5")
+        (pin "1"))
+      (node
+        (ref "U1")
+        (pin "1"))
+      (node
+        (ref "U2")
+        (pin "5"))
+      (node
+        (ref "U3")
+        (pin "5"))
+      (node
+        (ref "U3")
+        (pin "6"))
+      (node
+        (ref "U3")
+        (pin "7"))
+      (node
+        (ref "U3")
+        (pin "8"))
+      (node
+        (ref "U4")
+        (pin "3"))
+      (node
+        (ref "U5")
+        (pin "1"))
+      (node
+        (ref "U5")
+        (pin "4"))
+      (node
+        (ref "U6")
+        (pin "7"))
+      (node
+        (ref "U6")
+        (pin "8"))
+      (node
+        (ref "U8")
+        (pin "2"))
+      (node
+        (ref "U8")
+        (pin "8")))
+    (net
+      (code 12)
+      (name "HOST_RX")
+      (node
+        (ref "J2")
+        (pin "7"))
+      (node
+        (ref "R6")
+        (pin "2")))
+    (net
+      (code 13)
+      (name "HOST_TX")
+      (node
+        (ref "J2")
+        (pin "6"))
+      (node
+        (ref "R7")
+        (pin "1")))
+    (net
+      (code 14)
+      (name "ISO_15V")
+      (node
+        (ref "C14")
+        (pin "1"))
+      (node
+        (ref "C16")
+        (pin "1"))
+      (node
+        (ref "J5")
+        (pin "1"))
+      (node
+        (ref "U6")
+        (pin "3"))
+      (node
+        (ref "U7")
+        (pin "3")))
+    (net
+      (code 15)
+      (name "ISO_3V3")
+      (node
+        (ref "C17")
+        (pin "1"))
+      (node
+        (ref "C20")
+        (pin "1"))
+      (node
+        (ref "C21")
+        (pin "1"))
+      (node
+        (ref "U7")
+        (pin "2"))
+      (node
+        (ref "U8")
+        (pin "10"))
+      (node
+        (ref "U8")
+        (pin "16")))
+    (net
+      (code 16)
+      (name "ISO_GND")
+      (node
+        (ref "C14")
+        (pin "2"))
+      (node
+        (ref "C15")
+        (pin "2"))
+      (node
+        (ref "C16")
+        (pin "2"))
+      (node
+        (ref "C17")
+        (pin "2"))
+      (node
+        (ref "C20")
+        (pin "2"))
+      (node
+        (ref "C21")
+        (pin "2"))
+      (node
+        (ref "J5")
+        (pin "2"))
+      (node
+        (ref "R15")
+        (pin "2"))
+      (node
+        (ref "TP4")
+        (pin "1"))
+      (node
+        (ref "U6")
+        (pin "6"))
+      (node
+        (ref "U7")
+        (pin "1"))
+      (node
+        (ref "U8")
+        (pin "15"))
+      (node
+        (ref "U8")
+        (pin "9")))
+    (net
+      (code 17)
+      (name "ISO_NEG5")
+      (node
+        (ref "C15")
+        (pin "1"))
+      (node
+        (ref "U6")
+        (pin "5")))
+    (net
+      (code 18)
+      (name "LED_STAT")
+      (node
+        (ref "R9")
+        (pin "1"))
+      (node
+        (ref "U2")
+        (pin "2")))
+    (net
+      (code 19)
+      (name "MCU_RX")
+      (node
+        (ref "R7")
+        (pin "2"))
+      (node
+        (ref "R8")
+        (pin "1"))
+      (node
+        (ref "U2")
+        (pin "10")))
+    (net
+      (code 20)
+      (name "MCU_TX")
+      (node
+        (ref "R6")
+        (pin "1"))
+      (node
+        (ref "U2")
+        (pin "9")))
+    (net
+      (code 21)
+      (name "MOT_A_BLU")
+      (node
+        (ref "J3")
+        (pin "1"))
+      (node
+        (ref "U3")
+        (pin "16")))
+    (net
+      (code 22)
+      (name "MOT_B_PNK")
+      (node
+        (ref "J3")
+        (pin "2"))
+      (node
+        (ref "U3")
+        (pin "15")))
+    (net
+      (code 23)
+      (name "MOT_C_YEL")
+      (node
+        (ref "J3")
+        (pin "3"))
+      (node
+        (ref "U3")
+        (pin "14")))
+    (net
+      (code 24)
+      (name "MOT_D_ORG")
+      (node
+        (ref "J3")
+        (pin "4"))
+      (node
+        (ref "U3")
+        (pin "13")))
+    (net
+      (code 25)
+      (name "MOT_IN1")
+      (node
+        (ref "U2")
+        (pin "28"))
+      (node
+        (ref "U3")
+        (pin "1")))
+    (net
+      (code 26)
+      (name "MOT_IN2")
+      (node
+        (ref "U2")
+        (pin "29"))
+      (node
+        (ref "U3")
+        (pin "2")))
+    (net
+      (code 27)
+      (name "MOT_IN3")
+      (node
+        (ref "U2")
+        (pin "30"))
+      (node
+        (ref "U3")
+        (pin "3")))
+    (net
+      (code 28)
+      (name "MOT_IN4")
+      (node
+        (ref "U2")
+        (pin "31"))
+      (node
+        (ref "U3")
+        (pin "4")))
+    (net
+      (code 29)
+      (name "N$1")
+      (node
+        (ref "D1")
+        (pin "1"))
+      (node
+        (ref "F1")
+        (pin "1")))
+    (net
+      (code 30)
+      (name "N$2")
+      (node
+        (ref "D3")
+        (pin "2"))
+      (node
+        (ref "R1")
+        (pin "2")))
+    (net
+      (code 31)
+      (name "N$3")
+      (node
+        (ref "D4")
+        (pin "2"))
+      (node
+        (ref "R9")
+        (pin "2")))
+    (net
+      (code 32)
+      (name "N$4")
+      (node
+        (ref "C11")
+        (pin "1"))
+      (node
+        (ref "U5")
+        (pin "6")))
+    (net
+      (code 33)
+      (name "NRST")
+      (node
+        (ref "C7")
+        (pin "1"))
+      (node
+        (ref "J6")
+        (pin "5"))
+      (node
+        (ref "U2")
+        (pin "6")))
+    (net
+      (code 34)
+      (name "OS_RC")
+      (node
+        (ref "C11")
+        (pin "2"))
+      (node
+        (ref "R13")
+        (pin "2"))
+      (node
+        (ref "U5")
+        (pin "7")))
+    (net
+      (code 35)
+      (name "READY_DRV")
+      (node
+        (ref "Q1")
+        (pin "1"))
+      (node
+        (ref "R10")
+        (pin "1"))
+      (node
+        (ref "U2")
+        (pin "27")))
+    (net
+      (code 36)
+      (name "READY_N")
+      (node
+        (ref "J2")
+        (pin "5"))
+      (node
+        (ref "Q1")
+        (pin "3")))
+    (net
+      (code 37)
+      (name "SENSE_IN")
+      (node
+        (ref "R4")
+        (pin "2"))
+      (node
+        (ref "R5")
+        (pin "1"))
+      (node
+        (ref "U2")
+        (pin "8")))
+    (net
+      (code 38)
+      (name "SENSE_RAW")
+      (node
+        (ref "J4")
+        (pin "2"))
+      (node
+        (ref "R4")
+        (pin "1")))
+    (net
+      (code 39)
+      (name "SPARE_PA10")
+      (node
+        (ref "TP8")
+        (pin "1"))
+      (node
+        (ref "U2")
+        (pin "21")))
+    (net
+      (code 40)
+      (name "SPARE_PA4")
+      (node
+        (ref "J7")
+        (pin "2"))
+      (node
+        (ref "U2")
+        (pin "11")))
+    (net
+      (code 41)
+      (name "SPARE_PA5")
+      (node
+        (ref "J7")
+        (pin "3"))
+      (node
+        (ref "U2")
+        (pin "12")))
+    (net
+      (code 42)
+      (name "SPARE_PA9")
+      (node
+        (ref "TP7")
+        (pin "1"))
+      (node
+        (ref "U2")
+        (pin "19")))
+    (net
+      (code 43)
+      (name "SWCLK")
+      (node
+        (ref "J6")
+        (pin "2"))
+      (node
+        (ref "U2")
+        (pin "25")))
+    (net
+      (code 44)
+      (name "SWDIO")
+      (node
+        (ref "J6")
+        (pin "4"))
+      (node
+        (ref "U2")
+        (pin "24")))
+    (net
+      (code 45)
+      (name "TRIGGER_IN")
+      (node
+        (ref "J2")
+        (pin "4"))
+      (node
+        (ref "R11")
+        (pin "1")))
+    (net
+      (code 46)
+      (name "TRIGGER_R")
+      (node
+        (ref "R11")
+        (pin "2"))
+      (node
+        (ref "R12")
+        (pin "1"))
+      (node
+        (ref "U4")
+        (pin "2")))
+    (net
+      (code 47)
+      (name "TRIG_BUF")
+      (node
+        (ref "TP1")
+        (pin "1"))
+      (node
+        (ref "U2")
+        (pin "13"))
+      (node
+        (ref "U4")
+        (pin "4"))
+      (node
+        (ref "U5")
+        (pin "2")))
+    (net
+      (code 48)
+      (name "TRIG_EN")
+      (node
+        (ref "R14")
+        (pin "1"))
+      (node
+        (ref "U2")
+        (pin "18"))
+      (node
+        (ref "U5")
+        (pin "3")))
+    (net
+      (code 49)
+      (name "TRIG_ISO")
+      (node
+        (ref "J5")
+        (pin "3"))
+      (node
+        (ref "TP3")
+        (pin "1"))
+      (node
+        (ref "U8")
+        (pin "14")))
+    (net
+      (code 50)
+      (name "TRIG_PULSE")
+      (node
+        (ref "TP2")
+        (pin "1"))
+      (node
+        (ref "U5")
+        (pin "5"))
+      (node
+        (ref "U8")
+        (pin "3")))
+    (net
+      (code 51)
+      (name "VIN_SENSE")
+      (node
+        (ref "C8")
+        (pin "1"))
+      (node
+        (ref "R2")
+        (pin "2"))
+      (node
+        (ref "R3")
+        (pin "1"))
+      (node
+        (ref "U2")
+        (pin "7")))))

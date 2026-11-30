@@ -1,0 +1,1810 @@
+[
+ {
+  "ref": "C1",
+  "value": "47nF 630V C0G",
+  "footprint": "Capacitor_SMD:C_1812_4532Metric",
+  "mpn": "TDK C4532C0G2J473J320KA",
+  "pins": {
+   "1": "HV_CAP1",
+   "2": "COIL_PRI1"
+  }
+ },
+ {
+  "ref": "C2",
+  "value": "47nF 630V C0G",
+  "footprint": "Capacitor_SMD:C_1812_4532Metric",
+  "mpn": "TDK C4532C0G2J473J320KA",
+  "pins": {
+   "1": "HV_CAP2",
+   "2": "COIL_PRI2"
+  }
+ },
+ {
+  "ref": "C3",
+  "value": "47nF 630V C0G",
+  "footprint": "Capacitor_SMD:C_1812_4532Metric",
+  "mpn": "TDK C4532C0G2J473J320KA",
+  "pins": {
+   "1": "HV_CAP3",
+   "2": "COIL_PRI3"
+  }
+ },
+ {
+  "ref": "C4",
+  "value": "47nF 630V C0G",
+  "footprint": "Capacitor_SMD:C_1812_4532Metric",
+  "mpn": "TDK C4532C0G2J473J320KA",
+  "pins": {
+   "1": "HV_CAP4",
+   "2": "COIL_PRI4"
+  }
+ },
+ {
+  "ref": "C5",
+  "value": "47nF 630V C0G",
+  "footprint": "Capacitor_SMD:C_1812_4532Metric",
+  "mpn": "TDK C4532C0G2J473J320KA",
+  "pins": {
+   "1": "HV_CAP5",
+   "2": "COIL_PRI5"
+  }
+ },
+ {
+  "ref": "J1",
+  "value": "FROM_BASE_J5",
+  "footprint": "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical",
+  "mpn": "JST B6B-XH-A",
+  "pins": {
+   "1": "ISO_15V",
+   "2": "ISO_GND",
+   "3": "TRIG_J",
+   "4": "CHG_EN_J",
+   "5": "CHG_PWM_J",
+   "6": "CHG_DONE_J"
+  }
+ },
+ {
+  "ref": "C6",
+  "value": "10uF",
+  "footprint": "Capacitor_SMD:C_1206_3216Metric",
+  "mpn": "Samsung CL31B106KAHNNNE",
+  "pins": {
+   "1": "ISO_15V",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "C7",
+  "value": "10uF",
+  "footprint": "Capacitor_SMD:C_1206_3216Metric",
+  "mpn": "Samsung CL31B106KAHNNNE",
+  "pins": {
+   "1": "ISO_15V",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "C8",
+  "value": "10uF",
+  "footprint": "Capacitor_SMD:C_1206_3216Metric",
+  "mpn": "Samsung CL31B106KAHNNNE",
+  "pins": {
+   "1": "ISO_15V",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "C9",
+  "value": "10uF",
+  "footprint": "Capacitor_SMD:C_1206_3216Metric",
+  "mpn": "Samsung CL31B106KAHNNNE",
+  "pins": {
+   "1": "ISO_15V",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "C10",
+  "value": "10uF",
+  "footprint": "Capacitor_SMD:C_1206_3216Metric",
+  "mpn": "Samsung CL31B106KAHNNNE",
+  "pins": {
+   "1": "ISO_15V",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "C11",
+  "value": "100nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10B104KB8NNNC",
+  "pins": {
+   "1": "ISO_15V",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R1",
+  "value": "100R",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-07100RL",
+  "pins": {
+   "1": "TRIG_J",
+   "2": "TRIG"
+  }
+ },
+ {
+  "ref": "R2",
+  "value": "100R",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-07100RL",
+  "pins": {
+   "1": "CHG_EN_J",
+   "2": "CHG_EN"
+  }
+ },
+ {
+  "ref": "R3",
+  "value": "100R",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-07100RL",
+  "pins": {
+   "1": "CHG_PWM_J",
+   "2": "CHG_PWM"
+  }
+ },
+ {
+  "ref": "R4",
+  "value": "100R",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-07100RL",
+  "pins": {
+   "1": "CHG_DONE_J",
+   "2": "CHG_DONE"
+  }
+ },
+ {
+  "ref": "R5",
+  "value": "100k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-07100KL",
+  "pins": {
+   "1": "TRIG",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R6",
+  "value": "100k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-07100KL",
+  "pins": {
+   "1": "CHG_EN",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R7",
+  "value": "100k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-07100KL",
+  "pins": {
+   "1": "CHG_PWM",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "U1",
+  "value": "MCP1792x-3302xCB",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "mpn": "MCP1792T-3302H/CB",
+  "pins": {
+   "1": "ISO_GND",
+   "2": "TB_3V3",
+   "3": "ISO_15V"
+  }
+ },
+ {
+  "ref": "C12",
+  "value": "1uF",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "mpn": "Samsung CL21B105KAFNNNE",
+  "pins": {
+   "1": "ISO_15V",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "C13",
+  "value": "4.7uF",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "mpn": "Samsung CL21B475KAFNNNE",
+  "pins": {
+   "1": "TB_3V3",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R8",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-0710KL",
+  "pins": {
+   "1": "CHG_PWM",
+   "2": "PWM_F1"
+  }
+ },
+ {
+  "ref": "C14",
+  "value": "100nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10B104KB8NNNC",
+  "pins": {
+   "1": "PWM_F1",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R9",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-0710KL",
+  "pins": {
+   "1": "PWM_F1",
+   "2": "PWM_F2"
+  }
+ },
+ {
+  "ref": "C15",
+  "value": "100nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10B104KB8NNNC",
+  "pins": {
+   "1": "PWM_F2",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R10",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-0710KL",
+  "pins": {
+   "1": "PWM_F2",
+   "2": "VSET"
+  }
+ },
+ {
+  "ref": "R11",
+  "value": "39.2k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-0739K2L",
+  "pins": {
+   "1": "VSET",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R12",
+  "value": "10M",
+  "footprint": "Resistor_SMD:R_1206_3216Metric",
+  "mpn": "Yageo RC1206FR-0710ML",
+  "pins": {
+   "1": "HV_CAP1",
+   "2": "DIV1_D1"
+  }
+ },
+ {
+  "ref": "R13",
+  "value": "10M",
+  "footprint": "Resistor_SMD:R_1206_3216Metric",
+  "mpn": "Yageo RC1206FR-0710ML",
+  "pins": {
+   "1": "DIV1_D1",
+   "2": "VDIV1"
+  }
+ },
+ {
+  "ref": "R14",
+  "value": "121k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-07121KL",
+  "pins": {
+   "1": "VDIV1",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "C16",
+  "value": "220pF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10C221JB8NNNC (C0G)",
+  "pins": {
+   "1": "VDIV1",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R15",
+  "value": "10M",
+  "footprint": "Resistor_SMD:R_1206_3216Metric",
+  "mpn": "Yageo RC1206FR-0710ML",
+  "pins": {
+   "1": "HV_CAP2",
+   "2": "DIV2_D1"
+  }
+ },
+ {
+  "ref": "R16",
+  "value": "10M",
+  "footprint": "Resistor_SMD:R_1206_3216Metric",
+  "mpn": "Yageo RC1206FR-0710ML",
+  "pins": {
+   "1": "DIV2_D1",
+   "2": "VDIV2"
+  }
+ },
+ {
+  "ref": "R17",
+  "value": "121k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-07121KL",
+  "pins": {
+   "1": "VDIV2",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "C17",
+  "value": "220pF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10C221JB8NNNC (C0G)",
+  "pins": {
+   "1": "VDIV2",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R18",
+  "value": "10M",
+  "footprint": "Resistor_SMD:R_1206_3216Metric",
+  "mpn": "Yageo RC1206FR-0710ML",
+  "pins": {
+   "1": "HV_CAP3",
+   "2": "DIV3_D1"
+  }
+ },
+ {
+  "ref": "R19",
+  "value": "10M",
+  "footprint": "Resistor_SMD:R_1206_3216Metric",
+  "mpn": "Yageo RC1206FR-0710ML",
+  "pins": {
+   "1": "DIV3_D1",
+   "2": "VDIV3"
+  }
+ },
+ {
+  "ref": "R20",
+  "value": "121k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-07121KL",
+  "pins": {
+   "1": "VDIV3",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "C18",
+  "value": "220pF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10C221JB8NNNC (C0G)",
+  "pins": {
+   "1": "VDIV3",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R21",
+  "value": "10M",
+  "footprint": "Resistor_SMD:R_1206_3216Metric",
+  "mpn": "Yageo RC1206FR-0710ML",
+  "pins": {
+   "1": "HV_CAP4",
+   "2": "DIV4_D1"
+  }
+ },
+ {
+  "ref": "R22",
+  "value": "10M",
+  "footprint": "Resistor_SMD:R_1206_3216Metric",
+  "mpn": "Yageo RC1206FR-0710ML",
+  "pins": {
+   "1": "DIV4_D1",
+   "2": "VDIV4"
+  }
+ },
+ {
+  "ref": "R23",
+  "value": "121k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-07121KL",
+  "pins": {
+   "1": "VDIV4",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "C19",
+  "value": "220pF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10C221JB8NNNC (C0G)",
+  "pins": {
+   "1": "VDIV4",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R24",
+  "value": "10M",
+  "footprint": "Resistor_SMD:R_1206_3216Metric",
+  "mpn": "Yageo RC1206FR-0710ML",
+  "pins": {
+   "1": "HV_CAP5",
+   "2": "DIV5_D1"
+  }
+ },
+ {
+  "ref": "R25",
+  "value": "10M",
+  "footprint": "Resistor_SMD:R_1206_3216Metric",
+  "mpn": "Yageo RC1206FR-0710ML",
+  "pins": {
+   "1": "DIV5_D1",
+   "2": "VDIV5"
+  }
+ },
+ {
+  "ref": "R26",
+  "value": "121k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-07121KL",
+  "pins": {
+   "1": "VDIV5",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "C20",
+  "value": "220pF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10C221JB8NNNC (C0G)",
+  "pins": {
+   "1": "VDIV5",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R27",
+  "value": "10M",
+  "footprint": "Resistor_SMD:R_1206_3216Metric",
+  "mpn": "Yageo RC1206FR-0710ML",
+  "pins": {
+   "1": "HV_CAP1",
+   "2": "DIVOVP_D1"
+  }
+ },
+ {
+  "ref": "R28",
+  "value": "10M",
+  "footprint": "Resistor_SMD:R_1206_3216Metric",
+  "mpn": "Yageo RC1206FR-0710ML",
+  "pins": {
+   "1": "DIVOVP_D1",
+   "2": "VDIV_OVP"
+  }
+ },
+ {
+  "ref": "R29",
+  "value": "121k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-07121KL",
+  "pins": {
+   "1": "VDIV_OVP",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "C21",
+  "value": "220pF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10C221JB8NNNC (C0G)",
+  "pins": {
+   "1": "VDIV_OVP",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R30",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-0710KL",
+  "pins": {
+   "1": "TB_3V3",
+   "2": "VREF_OVP"
+  }
+ },
+ {
+  "ref": "R31",
+  "value": "14k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-0714KL",
+  "pins": {
+   "1": "VREF_OVP",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "C22",
+  "value": "100nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10B104KB8NNNC",
+  "pins": {
+   "1": "VREF_OVP",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "U21",
+  "value": "LMV331",
+  "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+  "mpn": "TI LMV331IDBVR",
+  "pins": {
+   "1": "VDIV1",
+   "2": "ISO_GND",
+   "3": "VSET",
+   "4": "FULL",
+   "5": "TB_3V3"
+  }
+ },
+ {
+  "ref": "C23",
+  "value": "100nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10B104KB8NNNC",
+  "pins": {
+   "1": "TB_3V3",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "U22",
+  "value": "LMV331",
+  "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+  "mpn": "TI LMV331IDBVR",
+  "pins": {
+   "1": "VDIV2",
+   "2": "ISO_GND",
+   "3": "VSET",
+   "4": "FULL",
+   "5": "TB_3V3"
+  }
+ },
+ {
+  "ref": "C24",
+  "value": "100nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10B104KB8NNNC",
+  "pins": {
+   "1": "TB_3V3",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "U23",
+  "value": "LMV331",
+  "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+  "mpn": "TI LMV331IDBVR",
+  "pins": {
+   "1": "VDIV3",
+   "2": "ISO_GND",
+   "3": "VSET",
+   "4": "FULL",
+   "5": "TB_3V3"
+  }
+ },
+ {
+  "ref": "C25",
+  "value": "100nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10B104KB8NNNC",
+  "pins": {
+   "1": "TB_3V3",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "U24",
+  "value": "LMV331",
+  "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+  "mpn": "TI LMV331IDBVR",
+  "pins": {
+   "1": "VDIV4",
+   "2": "ISO_GND",
+   "3": "VSET",
+   "4": "FULL",
+   "5": "TB_3V3"
+  }
+ },
+ {
+  "ref": "C26",
+  "value": "100nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10B104KB8NNNC",
+  "pins": {
+   "1": "TB_3V3",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "U25",
+  "value": "LMV331",
+  "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+  "mpn": "TI LMV331IDBVR",
+  "pins": {
+   "1": "VDIV5",
+   "2": "ISO_GND",
+   "3": "VSET",
+   "4": "FULL",
+   "5": "TB_3V3"
+  }
+ },
+ {
+  "ref": "C27",
+  "value": "100nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10B104KB8NNNC",
+  "pins": {
+   "1": "TB_3V3",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "U26",
+  "value": "LMV331",
+  "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+  "mpn": "TI LMV331IDBVR",
+  "pins": {
+   "1": "VREF_OVP",
+   "2": "ISO_GND",
+   "3": "VDIV_OVP",
+   "4": "NEED_OK",
+   "5": "TB_3V3"
+  }
+ },
+ {
+  "ref": "C28",
+  "value": "100nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10B104KB8NNNC",
+  "pins": {
+   "1": "TB_3V3",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R32",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-0710KL",
+  "pins": {
+   "1": "FULL",
+   "2": "TB_3V3"
+  }
+ },
+ {
+  "ref": "R33",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-0710KL",
+  "pins": {
+   "1": "NEED_OK",
+   "2": "TB_3V3"
+  }
+ },
+ {
+  "ref": "U13",
+  "value": "74LVC1G06",
+  "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+  "mpn": "TI SN74LVC1G06DBVR",
+  "pins": {
+   "2": "FULL",
+   "3": "ISO_GND",
+   "4": "NEED_OK",
+   "5": "TB_3V3"
+  }
+ },
+ {
+  "ref": "C29",
+  "value": "100nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10B104KB8NNNC",
+  "pins": {
+   "1": "TB_3V3",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "U3",
+  "value": "74LVC1G08",
+  "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+  "mpn": "TI SN74LVC1G08DBVR",
+  "pins": {
+   "1": "NEED_OK",
+   "2": "CHG_EN",
+   "3": "ISO_GND",
+   "4": "RUN",
+   "5": "TB_3V3"
+  }
+ },
+ {
+  "ref": "C30",
+  "value": "100nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10B104KB8NNNC",
+  "pins": {
+   "1": "TB_3V3",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "U17",
+  "value": "74LVC1G00",
+  "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+  "mpn": "TI SN74LVC1G00DBVR",
+  "pins": {
+   "1": "RUN",
+   "2": "WD_EXP",
+   "3": "ISO_GND",
+   "4": "PRE_N",
+   "5": "TB_3V3"
+  }
+ },
+ {
+  "ref": "C31",
+  "value": "100nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10B104KB8NNNC",
+  "pins": {
+   "1": "TB_3V3",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "U18",
+  "value": "74LVC1G74",
+  "footprint": "Package_SO:SSOP-8_2.95x2.8mm_P0.65mm",
+  "mpn": "TI SN74LVC1G74DCTR",
+  "pins": {
+   "1": "ZCD_DET",
+   "2": "RUN",
+   "3": "__NOCONNECT",
+   "4": "ISO_GND",
+   "5": "BOOST_IN",
+   "6": "CS_OK",
+   "7": "PRE_N",
+   "8": "TB_3V3"
+  }
+ },
+ {
+  "ref": "C32",
+  "value": "100nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10B104KB8NNNC",
+  "pins": {
+   "1": "TB_3V3",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "U19",
+  "value": "74LVC1G123",
+  "footprint": "Package_SO:SSOP-8_2.95x2.8mm_P0.65mm",
+  "mpn": "TI SN74LVC1G123DCTR",
+  "pins": {
+   "1": "ISO_GND",
+   "2": "BOOST_IN",
+   "3": "TB_3V3",
+   "5": "Q_WD",
+   "6": "WD_C",
+   "7": "WD_RC",
+   "4": "ISO_GND",
+   "8": "TB_3V3"
+  }
+ },
+ {
+  "ref": "R34",
+  "value": "39k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-0739KL",
+  "pins": {
+   "1": "TB_3V3",
+   "2": "WD_RC"
+  }
+ },
+ {
+  "ref": "C33",
+  "value": "1nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10C102JB8NNNC (C0G 5 %)",
+  "pins": {
+   "1": "WD_C",
+   "2": "WD_RC"
+  }
+ },
+ {
+  "ref": "C34",
+  "value": "100nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10B104KB8NNNC",
+  "pins": {
+   "1": "TB_3V3",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "U20",
+  "value": "TLV3202",
+  "footprint": "Package_SO:VSSOP-8_3.0x3.0mm_P0.65mm",
+  "mpn": "TI TLV3202AIDGKR",
+  "pins": {
+   "1": "CS_OK",
+   "2": "VCS",
+   "3": "VTH_CS",
+   "4": "ISO_GND",
+   "5": "ZCD_REF",
+   "6": "SW_SENSE",
+   "7": "ZCD_DET",
+   "8": "TB_3V3"
+  }
+ },
+ {
+  "ref": "C35",
+  "value": "100nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10B104KB8NNNC",
+  "pins": {
+   "1": "TB_3V3",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R35",
+  "value": "28.4k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-0728K4L",
+  "pins": {
+   "1": "TB_3V3",
+   "2": "VTH_CS"
+  }
+ },
+ {
+  "ref": "R36",
+  "value": "3.74k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-073K74L",
+  "pins": {
+   "1": "VTH_CS",
+   "2": "ZCD_REF"
+  }
+ },
+ {
+  "ref": "R37",
+  "value": "806R",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-07806RL",
+  "pins": {
+   "1": "ZCD_REF",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "C36",
+  "value": "100nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10B104KB8NNNC",
+  "pins": {
+   "1": "VTH_CS",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "C37",
+  "value": "100nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10B104KB8NNNC",
+  "pins": {
+   "1": "ZCD_REF",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R38",
+  "value": "1R",
+  "footprint": "Resistor_SMD:R_1206_3216Metric",
+  "mpn": "Yageo RC1206FR-071RL",
+  "pins": {
+   "1": "CS_SRC",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R39",
+  "value": "1k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-071KL",
+  "pins": {
+   "1": "CS_SRC",
+   "2": "VCS"
+  }
+ },
+ {
+  "ref": "C38",
+  "value": "220pF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10C221JB8NNNC (C0G)",
+  "pins": {
+   "1": "VCS",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R40",
+  "value": "499k",
+  "footprint": "Resistor_SMD:R_1206_3216Metric",
+  "mpn": "Yageo RC1206FR-07499KL",
+  "pins": {
+   "1": "BOOST_SW",
+   "2": "SWS_D1"
+  }
+ },
+ {
+  "ref": "R41",
+  "value": "499k",
+  "footprint": "Resistor_SMD:R_1206_3216Metric",
+  "mpn": "Yageo RC1206FR-07499KL",
+  "pins": {
+   "1": "SWS_D1",
+   "2": "SW_SENSE"
+  }
+ },
+ {
+  "ref": "R42",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-0710KL",
+  "pins": {
+   "1": "SW_SENSE",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "U5",
+  "value": "74LVC2G14",
+  "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+  "mpn": "TI SN74LVC2G14DBVR",
+  "pins": {
+   "1": "NEED_OK",
+   "6": "CHG_DONE",
+   "3": "TRIG",
+   "4": "TRIG_N",
+   "2": "ISO_GND",
+   "5": "TB_3V3"
+  }
+ },
+ {
+  "ref": "C39",
+  "value": "100nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10B104KB8NNNC",
+  "pins": {
+   "1": "TB_3V3",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "U14",
+  "value": "74LVC2G14",
+  "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+  "mpn": "TI SN74LVC2G14DBVR",
+  "pins": {
+   "1": "CHG_EN",
+   "6": "CHG_EN_N",
+   "3": "Q_WD",
+   "4": "WD_EXP",
+   "2": "ISO_GND",
+   "5": "TB_3V3"
+  }
+ },
+ {
+  "ref": "C40",
+  "value": "100nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10B104KB8NNNC",
+  "pins": {
+   "1": "TB_3V3",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "U15",
+  "value": "74LVC1G32",
+  "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+  "mpn": "TI SN74LVC1G32DBVR",
+  "pins": {
+   "1": "CNT_Q5",
+   "2": "CHG_EN_N",
+   "3": "ISO_GND",
+   "4": "CNT_MR",
+   "5": "TB_3V3"
+  }
+ },
+ {
+  "ref": "C41",
+  "value": "100nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10B104KB8NNNC",
+  "pins": {
+   "1": "TB_3V3",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "U16",
+  "value": "74HC4017",
+  "footprint": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+  "mpn": "Nexperia 74HC4017D",
+  "pins": {
+   "1": "CNT_Q5",
+   "10": "SEL5",
+   "11": "__NOCONNECT",
+   "12": "__NOCONNECT",
+   "13": "TRIG",
+   "14": "TB_3V3",
+   "15": "CNT_MR",
+   "16": "TB_3V3",
+   "2": "SEL2",
+   "3": "SEL1",
+   "4": "SEL3",
+   "5": "__NOCONNECT",
+   "6": "__NOCONNECT",
+   "7": "SEL4",
+   "8": "ISO_GND",
+   "9": "__NOCONNECT"
+  }
+ },
+ {
+  "ref": "C42",
+  "value": "100nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10B104KB8NNNC",
+  "pins": {
+   "1": "TB_3V3",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R43",
+  "value": "100k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-07100KL",
+  "pins": {
+   "1": "SEL1",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R44",
+  "value": "100k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-07100KL",
+  "pins": {
+   "1": "SEL2",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R45",
+  "value": "100k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-07100KL",
+  "pins": {
+   "1": "SEL3",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R46",
+  "value": "100k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-07100KL",
+  "pins": {
+   "1": "SEL4",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R47",
+  "value": "100k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-07100KL",
+  "pins": {
+   "1": "SEL5",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "U6",
+  "value": "UCC27517A",
+  "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+  "mpn": "TI UCC27517ADBVR",
+  "pins": {
+   "1": "ISO_15V",
+   "2": "ISO_GND",
+   "3": "BOOST_IN",
+   "4": "TRIG",
+   "5": "BOOST_GATE_DRV"
+  }
+ },
+ {
+  "ref": "C43",
+  "value": "1uF",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "mpn": "Samsung CL21B105KAFNNNE",
+  "pins": {
+   "1": "ISO_15V",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "C44",
+  "value": "100nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10B104KB8NNNC",
+  "pins": {
+   "1": "ISO_15V",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R48",
+  "value": "4.7R",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-074R7L",
+  "pins": {
+   "1": "BOOST_GATE_DRV",
+   "2": "BOOST_GATE"
+  }
+ },
+ {
+  "ref": "R49",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-0710KL",
+  "pins": {
+   "1": "BOOST_GATE",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "U7",
+  "value": "UCC27517A",
+  "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+  "mpn": "TI UCC27517ADBVR",
+  "pins": {
+   "1": "ISO_15V",
+   "2": "ISO_GND",
+   "3": "SEL1",
+   "4": "TRIG_N",
+   "5": "DUMP_GATE1_DRV"
+  }
+ },
+ {
+  "ref": "C45",
+  "value": "1uF",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "mpn": "Samsung CL21B105KAFNNNE",
+  "pins": {
+   "1": "ISO_15V",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "C46",
+  "value": "100nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10B104KB8NNNC",
+  "pins": {
+   "1": "ISO_15V",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R50",
+  "value": "4.7R",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-074R7L",
+  "pins": {
+   "1": "DUMP_GATE1_DRV",
+   "2": "DUMP_GATE1"
+  }
+ },
+ {
+  "ref": "R51",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-0710KL",
+  "pins": {
+   "1": "DUMP_GATE1",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "U8",
+  "value": "UCC27517A",
+  "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+  "mpn": "TI UCC27517ADBVR",
+  "pins": {
+   "1": "ISO_15V",
+   "2": "ISO_GND",
+   "3": "SEL2",
+   "4": "TRIG_N",
+   "5": "DUMP_GATE2_DRV"
+  }
+ },
+ {
+  "ref": "C47",
+  "value": "1uF",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "mpn": "Samsung CL21B105KAFNNNE",
+  "pins": {
+   "1": "ISO_15V",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "C48",
+  "value": "100nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10B104KB8NNNC",
+  "pins": {
+   "1": "ISO_15V",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R52",
+  "value": "4.7R",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-074R7L",
+  "pins": {
+   "1": "DUMP_GATE2_DRV",
+   "2": "DUMP_GATE2"
+  }
+ },
+ {
+  "ref": "R53",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-0710KL",
+  "pins": {
+   "1": "DUMP_GATE2",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "U9",
+  "value": "UCC27517A",
+  "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+  "mpn": "TI UCC27517ADBVR",
+  "pins": {
+   "1": "ISO_15V",
+   "2": "ISO_GND",
+   "3": "SEL3",
+   "4": "TRIG_N",
+   "5": "DUMP_GATE3_DRV"
+  }
+ },
+ {
+  "ref": "C49",
+  "value": "1uF",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "mpn": "Samsung CL21B105KAFNNNE",
+  "pins": {
+   "1": "ISO_15V",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "C50",
+  "value": "100nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10B104KB8NNNC",
+  "pins": {
+   "1": "ISO_15V",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R54",
+  "value": "4.7R",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-074R7L",
+  "pins": {
+   "1": "DUMP_GATE3_DRV",
+   "2": "DUMP_GATE3"
+  }
+ },
+ {
+  "ref": "R55",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-0710KL",
+  "pins": {
+   "1": "DUMP_GATE3",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "U10",
+  "value": "UCC27517A",
+  "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+  "mpn": "TI UCC27517ADBVR",
+  "pins": {
+   "1": "ISO_15V",
+   "2": "ISO_GND",
+   "3": "SEL4",
+   "4": "TRIG_N",
+   "5": "DUMP_GATE4_DRV"
+  }
+ },
+ {
+  "ref": "C51",
+  "value": "1uF",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "mpn": "Samsung CL21B105KAFNNNE",
+  "pins": {
+   "1": "ISO_15V",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "C52",
+  "value": "100nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10B104KB8NNNC",
+  "pins": {
+   "1": "ISO_15V",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R56",
+  "value": "4.7R",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-074R7L",
+  "pins": {
+   "1": "DUMP_GATE4_DRV",
+   "2": "DUMP_GATE4"
+  }
+ },
+ {
+  "ref": "R57",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-0710KL",
+  "pins": {
+   "1": "DUMP_GATE4",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "U11",
+  "value": "UCC27517A",
+  "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+  "mpn": "TI UCC27517ADBVR",
+  "pins": {
+   "1": "ISO_15V",
+   "2": "ISO_GND",
+   "3": "SEL5",
+   "4": "TRIG_N",
+   "5": "DUMP_GATE5_DRV"
+  }
+ },
+ {
+  "ref": "C53",
+  "value": "1uF",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "mpn": "Samsung CL21B105KAFNNNE",
+  "pins": {
+   "1": "ISO_15V",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "C54",
+  "value": "100nF",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10B104KB8NNNC",
+  "pins": {
+   "1": "ISO_15V",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "R58",
+  "value": "4.7R",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-074R7L",
+  "pins": {
+   "1": "DUMP_GATE5_DRV",
+   "2": "DUMP_GATE5"
+  }
+ },
+ {
+  "ref": "R59",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-0710KL",
+  "pins": {
+   "1": "DUMP_GATE5",
+   "2": "ISO_GND"
+  }
+ },
+ {
+  "ref": "L1",
+  "value": "470uH",
+  "footprint": "SparkGap:L_Coilcraft_MSS1278",
+  "mpn": "Coilcraft MSS1278H-474KED (470 uH +-10 %, Isat 1.1 A at -10 %, 0.50 ohm max, 400 V)",
+  "pins": {
+   "1": "ISO_15V",
+   "2": "BOOST_SW"
+  }
+ },
+ {
+  "ref": "Q6",
+  "value": "STD10N60M2",
+  "footprint": "Package_TO_SOT_SMD:TO-252-2",
+  "mpn": "ST STD10N60M2",
+  "pins": {
+   "1": "BOOST_GATE",
+   "2": "BOOST_SW",
+   "3": "CS_SRC"
+  }
+ },
+ {
+  "ref": "D6",
+  "value": "US1M",
+  "footprint": "Diode_SMD:D_SMA",
+  "mpn": "Diodes US1M-13-F (1000 V, 1 A, 75 ns)",
+  "pins": {
+   "1": "HV_BUS",
+   "2": "BOOST_SW"
+  }
+ },
+ {
+  "ref": "D1",
+  "value": "US1M",
+  "footprint": "Diode_SMD:D_SMA",
+  "mpn": "Diodes US1M-13-F (1000 V, 1 A, 75 ns)",
+  "pins": {
+   "1": "HV_CAP1",
+   "2": "HV_BUS"
+  }
+ },
+ {
+  "ref": "Q1",
+  "value": "STD10N60M2",
+  "footprint": "Package_TO_SOT_SMD:TO-252-2",
+  "mpn": "ST STD10N60M2",
+  "pins": {
+   "1": "DUMP_GATE1",
+   "2": "HV_CAP1",
+   "3": "ISO_GND"
+  }
+ },
+ {
+  "ref": "T1",
+  "value": "ZS1052_AC(H)",
+  "footprint": "SparkGap:ZS1052_AC_HVDIODE",
+  "mpn": "Excelitas ZS1052 AC(H)",
+  "pins": {
+   "1": "ISO_GND",
+   "2": "HV_SEC1",
+   "3": "COIL_PRI1"
+  }
+ },
+ {
+  "ref": "D2",
+  "value": "US1M",
+  "footprint": "Diode_SMD:D_SMA",
+  "mpn": "Diodes US1M-13-F (1000 V, 1 A, 75 ns)",
+  "pins": {
+   "1": "HV_CAP2",
+   "2": "HV_BUS"
+  }
+ },
+ {
+  "ref": "Q2",
+  "value": "STD10N60M2",
+  "footprint": "Package_TO_SOT_SMD:TO-252-2",
+  "mpn": "ST STD10N60M2",
+  "pins": {
+   "1": "DUMP_GATE2",
+   "2": "HV_CAP2",
+   "3": "ISO_GND"
+  }
+ },
+ {
+  "ref": "T2",
+  "value": "ZS1052_AC(H)",
+  "footprint": "SparkGap:ZS1052_AC_HVDIODE",
+  "mpn": "Excelitas ZS1052 AC(H)",
+  "pins": {
+   "1": "ISO_GND",
+   "2": "HV_SEC2",
+   "3": "COIL_PRI2"
+  }
+ },
+ {
+  "ref": "D3",
+  "value": "US1M",
+  "footprint": "Diode_SMD:D_SMA",
+  "mpn": "Diodes US1M-13-F (1000 V, 1 A, 75 ns)",
+  "pins": {
+   "1": "HV_CAP3",
+   "2": "HV_BUS"
+  }
+ },
+ {
+  "ref": "Q3",
+  "value": "STD10N60M2",
+  "footprint": "Package_TO_SOT_SMD:TO-252-2",
+  "mpn": "ST STD10N60M2",
+  "pins": {
+   "1": "DUMP_GATE3",
+   "2": "HV_CAP3",
+   "3": "ISO_GND"
+  }
+ },
+ {
+  "ref": "T3",
+  "value": "ZS1052_AC(H)",
+  "footprint": "SparkGap:ZS1052_AC_HVDIODE",
+  "mpn": "Excelitas ZS1052 AC(H)",
+  "pins": {
+   "1": "ISO_GND",
+   "2": "HV_SEC3",
+   "3": "COIL_PRI3"
+  }
+ },
+ {
+  "ref": "D4",
+  "value": "US1M",
+  "footprint": "Diode_SMD:D_SMA",
+  "mpn": "Diodes US1M-13-F (1000 V, 1 A, 75 ns)",
+  "pins": {
+   "1": "HV_CAP4",
+   "2": "HV_BUS"
+  }
+ },
+ {
+  "ref": "Q4",
+  "value": "STD10N60M2",
+  "footprint": "Package_TO_SOT_SMD:TO-252-2",
+  "mpn": "ST STD10N60M2",
+  "pins": {
+   "1": "DUMP_GATE4",
+   "2": "HV_CAP4",
+   "3": "ISO_GND"
+  }
+ },
+ {
+  "ref": "T4",
+  "value": "ZS1052_AC(H)",
+  "footprint": "SparkGap:ZS1052_AC_HVDIODE",
+  "mpn": "Excelitas ZS1052 AC(H)",
+  "pins": {
+   "1": "ISO_GND",
+   "2": "HV_SEC4",
+   "3": "COIL_PRI4"
+  }
+ },
+ {
+  "ref": "D5",
+  "value": "US1M",
+  "footprint": "Diode_SMD:D_SMA",
+  "mpn": "Diodes US1M-13-F (1000 V, 1 A, 75 ns)",
+  "pins": {
+   "1": "HV_CAP5",
+   "2": "HV_BUS"
+  }
+ },
+ {
+  "ref": "Q5",
+  "value": "STD10N60M2",
+  "footprint": "Package_TO_SOT_SMD:TO-252-2",
+  "mpn": "ST STD10N60M2",
+  "pins": {
+   "1": "DUMP_GATE5",
+   "2": "HV_CAP5",
+   "3": "ISO_GND"
+  }
+ },
+ {
+  "ref": "T5",
+  "value": "ZS1052_AC(H)",
+  "footprint": "SparkGap:ZS1052_AC_HVDIODE",
+  "mpn": "Excelitas ZS1052 AC(H)",
+  "pins": {
+   "1": "ISO_GND",
+   "2": "HV_SEC5",
+   "3": "COIL_PRI5"
+  }
+ },
+ {
+  "ref": "X1",
+  "value": "SEAT",
+  "footprint": "SparkGap:SEAT_12mm_soldered",
+  "mpn": "brass seat (parts sheet), soldered",
+  "pins": {
+   "1": "ISO_GND"
+  }
+ },
+ {
+  "ref": "X2",
+  "value": "LUG_IN_M5",
+  "footprint": "SparkGap:LUG_M5",
+  "mpn": "M5 ring lug, BANK+ (drive board IN)",
+  "pins": {
+   "1": "ISO_GND"
+  }
+ },
+ {
+  "ref": "X3",
+  "value": "HV_BLEED_GND",
+  "footprint": "SparkGap:HV_BLEED_PAD",
+  "mpn": "-",
+  "pins": {
+   "1": "ISO_GND"
+  }
+ },
+ {
+  "ref": "P1",
+  "value": "GAS_PORT",
+  "footprint": "SparkGap:PORT_3mm_NPTH",
+  "mpn": "-",
+  "pins": {}
+ },
+ {
+  "ref": "P2",
+  "value": "GAS_PORT",
+  "footprint": "SparkGap:PORT_3mm_NPTH",
+  "mpn": "-",
+  "pins": {}
+ },
+ {
+  "ref": "H1",
+  "value": "M3_CLAMP",
+  "footprint": "SparkGap:BOLT_M3_KEEPOUT",
+  "mpn": "-",
+  "pins": {}
+ },
+ {
+  "ref": "H2",
+  "value": "M3_CLAMP",
+  "footprint": "SparkGap:BOLT_M3_KEEPOUT",
+  "mpn": "-",
+  "pins": {}
+ },
+ {
+  "ref": "H3",
+  "value": "M3_CLAMP",
+  "footprint": "SparkGap:BOLT_M3_KEEPOUT",
+  "mpn": "-",
+  "pins": {}
+ },
+ {
+  "ref": "H4",
+  "value": "M3_CLAMP",
+  "footprint": "SparkGap:BOLT_M3_KEEPOUT",
+  "mpn": "-",
+  "pins": {}
+ },
+ {
+  "ref": "H5",
+  "value": "M3_CLAMP",
+  "footprint": "SparkGap:BOLT_M3_KEEPOUT",
+  "mpn": "-",
+  "pins": {}
+ },
+ {
+  "ref": "H6",
+  "value": "M3_CLAMP",
+  "footprint": "SparkGap:BOLT_M3_KEEPOUT",
+  "mpn": "-",
+  "pins": {}
+ },
+ {
+  "ref": "TP1",
+  "value": "ZCD_DET",
+  "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+  "mpn": "-",
+  "pins": {
+   "1": "ZCD_DET"
+  }
+ },
+ {
+  "ref": "TP2",
+  "value": "BOOST_SW",
+  "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+  "mpn": "-",
+  "pins": {
+   "1": "BOOST_SW"
+  }
+ },
+ {
+  "ref": "TP3",
+  "value": "VDIV1",
+  "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+  "mpn": "-",
+  "pins": {
+   "1": "VDIV1"
+  }
+ },
+ {
+  "ref": "TP4",
+  "value": "ISO_GND",
+  "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+  "mpn": "-",
+  "pins": {
+   "1": "ISO_GND"
+  }
+ },
+ {
+  "ref": "TP5",
+  "value": "TRIG",
+  "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+  "mpn": "-",
+  "pins": {
+   "1": "TRIG"
+  }
+ },
+ {
+  "ref": "TP6",
+  "value": "HV_BUS",
+  "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+  "mpn": "-",
+  "pins": {
+   "1": "HV_BUS"
+  }
+ },
+ {
+  "ref": "TP7",
+  "value": "FULL",
+  "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+  "mpn": "-",
+  "pins": {
+   "1": "FULL"
+  }
+ },
+ {
+  "ref": "TP8",
+  "value": "SEL1",
+  "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+  "mpn": "-",
+  "pins": {
+   "1": "SEL1"
+  }
+ }
+]

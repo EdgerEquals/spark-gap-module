@@ -1,0 +1,34 @@
+  no escape for HV_SEC1 T1 2
+  no escape for HV_SEC3 T3 2
+  no escape for HV_SEC5 T5 2
+  no escape for HV_SEC2 T2 2
+  no escape for HV_SEC4 T4 2
+pad escapes added: 1
+iter 0: pres 2.0  conflicts 60 ['BOOST_GATE', 'BOOST_GATE_DRV', 'BOOST_IN', 'CHG_DONE', 'CHG_EN', 'CHG_EN_J', 'CHG_EN_N', 'CNT_MR', 'CNT_Q5', 'CS_OK', 'CS_SRC', 'DIV1_D1', 'DIV2_D1', 'DIV4_D1', 'DUMP_GATE1', 'DUMP_GATE1_DRV', 'DUMP_GATE3', 'DUMP_GATE3_DRV', 'DUMP_GATE4', 'DUMP_GATE4_DRV', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'HV_BUS', 'HV_CAP1', 'HV_CAP2', 'HV_CAP3', 'ISO_15V', 'ISO_GND', 'NEED_OK', 'PRE_N', 'PWM_F1', 'PWM_F2', 'Q_WD', 'RUN', 'SEL1', 'SEL2', 'SEL3', 'SEL4', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VDIV1', 'VDIV2', 'VDIV3', 'VDIV4', 'VDIV5', 'VDIV_OVP', 'VREF_OVP', 'VSET', 'VTH_CS', 'WD_C', 'WD_EXP', 'WD_RC', 'ZCD_DET', 'ZCD_REF']  unroutable []
+iter 1: pres 2.8  conflicts 49 ['BOOST_GATE_DRV', 'BOOST_SW', 'CHG_DONE_J', 'CHG_EN', 'CHG_EN_J', 'CHG_EN_N', 'CHG_PWM', 'CNT_MR', 'CNT_Q5', 'CS_OK', 'DIV4_D1', 'DIV5_D1', 'DUMP_GATE1_DRV', 'DUMP_GATE3', 'DUMP_GATE3_DRV', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'HV_BUS', 'HV_CAP5', 'ISO_15V', 'ISO_GND', 'NEED_OK', 'PWM_F1', 'PWM_F2', 'Q_WD', 'RUN', 'SEL1', 'SEL2', 'SEL3', 'SEL4', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VDIV3', 'VDIV5', 'VDIV_OVP', 'VREF_OVP', 'VSET', 'VTH_CS', 'WD_C', 'WD_EXP', 'WD_RC', 'ZCD_DET', 'ZCD_REF']  unroutable []
+iter 2: pres 3.9  conflicts 40 ['BOOST_GATE_DRV', 'BOOST_IN', 'BOOST_SW', 'CHG_DONE_J', 'CHG_EN', 'CHG_EN_J', 'CHG_EN_N', 'CHG_PWM', 'CNT_Q5', 'DIV4_D1', 'DUMP_GATE3_DRV', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'HV_BUS', 'HV_CAP4', 'HV_CAP5', 'ISO_15V', 'ISO_GND', 'NEED_OK', 'PWM_F2', 'Q_WD', 'RUN', 'SEL1', 'SEL2', 'SEL3', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VDIV5', 'VDIV_OVP', 'VREF_OVP', 'VSET', 'VTH_CS', 'WD_C', 'WD_EXP', 'WD_RC']  unroutable []
+iter 3: pres 5.5  conflicts 32 ['BOOST_IN', 'BOOST_SW', 'CHG_DONE_J', 'CHG_EN', 'CHG_EN_N', 'CNT_Q5', 'CS_OK', 'DIV4_D1', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'HV_BUS', 'HV_CAP4', 'HV_CAP5', 'ISO_15V', 'ISO_GND', 'NEED_OK', 'PWM_F2', 'Q_WD', 'SEL1', 'SEL2', 'SEL3', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VDIV_OVP', 'VSET', 'WD_EXP']  unroutable []
+iter 4: pres 7.7  conflicts 27 ['BOOST_SW', 'CHG_DONE_J', 'CHG_EN', 'CHG_EN_N', 'CNT_Q5', 'CS_OK', 'DIV4_D1', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'HV_BUS', 'HV_CAP4', 'HV_CAP5', 'ISO_GND', 'PWM_F2', 'Q_WD', 'SEL1', 'SEL2', 'SEL3', 'SEL4', 'SEL5', 'TB_3V3', 'TRIG', 'TRIG_N', 'VCS', 'VSET', 'WD_EXP', 'ZCD_DET']  unroutable []
+iter 5: pres 10.8  conflicts 16 ['BOOST_IN', 'CHG_DONE_J', 'CHG_EN', 'CHG_EN_N', 'CNT_Q5', 'CS_OK', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'HV_BUS', 'HV_CAP5', 'ISO_GND', 'Q_WD', 'SEL5', 'TB_3V3', 'TRIG', 'TRIG_J']  unroutable []
+iter 6: pres 15.1  conflicts 11 ['BOOST_IN', 'CHG_DONE_J', 'CNT_Q5', 'DUMP_GATE5_DRV', 'FULL', 'HV_BUS', 'HV_CAP5', 'ISO_GND', 'SEL5', 'TRIG', 'VSET']  unroutable []
+iter 7: pres 21.1  conflicts 12 ['CHG_DONE_J', 'CNT_Q5', 'DUMP_GATE3_DRV', 'DUMP_GATE5_DRV', 'ISO_GND', 'NEED_OK', 'Q_WD', 'SEL3', 'SEL4', 'SEL5', 'TB_3V3', 'TRIG']  unroutable []
+iter 8: pres 29.5  conflicts 13 ['BOOST_IN', 'CHG_DONE_J', 'CNT_Q5', 'DUMP_GATE5_DRV', 'HV_BUS', 'ISO_15V', 'ISO_GND', 'SEL4', 'SEL5', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N']  unroutable []
+iter 9: pres 41.3  conflicts 9 ['BOOST_IN', 'CHG_DONE_J', 'CNT_Q5', 'HV_BUS', 'ISO_15V', 'ISO_GND', 'SEL1', 'TRIG_J', 'VCS']  unroutable []
+iter 10: pres 57.9  conflicts 8 ['BOOST_IN', 'CHG_DONE_J', 'CHG_EN_N', 'ISO_GND', 'Q_WD', 'TRIG_J', 'VDIV5', 'WD_EXP']  unroutable []
+iter 11: pres 81.0  conflicts 9 ['BOOST_SW', 'CHG_EN_N', 'CNT_Q5', 'HV_BUS', 'ISO_GND', 'NEED_OK', 'Q_WD', 'SEL4', 'TRIG_J']  unroutable []
+iter 12: pres 113.4  conflicts 5 ['BOOST_SW', 'CHG_EN_N', 'HV_BUS', 'Q_WD', 'TRIG_J']  unroutable []
+iter 13: pres 158.7  conflicts 5 ['BOOST_SW', 'CHG_EN_J', 'ISO_15V', 'ISO_GND', 'TB_3V3']  unroutable []
+iter 14: pres 222.2  conflicts 6 ['BOOST_IN', 'BOOST_SW', 'ISO_GND', 'Q_WD', 'SW_SENSE', 'TB_3V3']  unroutable []
+iter 15: pres 311.1  conflicts 5 ['BOOST_SW', 'CHG_EN_J', 'ISO_15V', 'ISO_GND', 'Q_WD']  unroutable []
+iter 16: pres 435.6  conflicts 2 ['Q_WD', 'WD_C']  unroutable []
+iter 17: pres 609.8  conflicts 3 ['BOOST_SW', 'Q_WD', 'TB_3V3']  unroutable []
+iter 18: pres 853.8  conflicts 2 ['Q_WD', 'WD_C']  unroutable []
+iter 19: pres 1195.3  conflicts 2 ['Q_WD', 'TB_3V3']  unroutable []
+iter 20: pres 1673.4  conflicts 2 ['Q_WD', 'WD_C']  unroutable []
+iter 21: pres 2342.7  conflicts 2 ['Q_WD', 'WD_RC']  unroutable []
+iter 22: pres 3000.0  conflicts 2 ['Q_WD', 'WD_C']  unroutable []
+iter 23: pres 3000.0  conflicts 2 ['Q_WD', 'WD_C']  unroutable []
+iter 24: pres 3000.0  conflicts 2 ['WD_C', 'WD_RC']  unroutable []
+iter 25: pres 3000.0  conflicts 0 []  unroutable []
+still open: []  conflicts: []
+EXIT

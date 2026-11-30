@@ -1,0 +1,251 @@
+WARNING: KICAD_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/home/claude/sg/pcb/<frozen importlib._bootstrap_external>:1027=>/home/claude/sg/pcb/<frozen importlib._bootstrap>:488]
+WARNING: KICAD10_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/home/claude/sg/pcb/<frozen importlib._bootstrap_external>:1027=>/home/claude/sg/pcb/<frozen importlib._bootstrap>:488]
+WARNING: KICAD6_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/home/claude/sg/pcb/<frozen importlib._bootstrap_external>:1027=>/home/claude/sg/pcb/<frozen importlib._bootstrap>:488]
+WARNING: KICAD7_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/home/claude/sg/pcb/<frozen importlib._bootstrap_external>:1027=>/home/claude/sg/pcb/<frozen importlib._bootstrap>:488]
+WARNING: KICAD8_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/home/claude/sg/pcb/<frozen importlib._bootstrap_external>:1027=>/home/claude/sg/pcb/<frozen importlib._bootstrap>:488]
+WARNING: KICAD9_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/home/claude/sg/pcb/<frozen importlib._bootstrap_external>:1027=>/home/claude/sg/pcb/<frozen importlib._bootstrap>:488]
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: Missing tag on Conn_02x02_Top_Bottom instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:105.
+WARNING: Random tag mEMAT7P302 generated for Conn_02x02_Top_Bottom.
+WARNING: Missing tag on Conn_02x04_Odd_Even instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:110.
+WARNING: Random tag DnHbKcvAeO generated for Conn_02x04_Odd_Even.
+WARNING: Missing tag on Conn_01x05 instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:117.
+WARNING: Random tag l8IE1OvWiB generated for Conn_01x05.
+WARNING: Missing tag on Conn_01x03 instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:122.
+WARNING: Random tag IwdyAI5cRT generated for Conn_01x03.
+WARNING: Missing tag on Conn_01x08 instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:128.
+WARNING: Random tag 2mrIvapk8U generated for Conn_01x08.
+WARNING: Missing tag on Conn_01x05 instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:134.
+WARNING: Random tag tb8BNf_nmD generated for Conn_01x05.
+WARNING: Missing tag on D_Schottky instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:140.
+WARNING: Random tag lXG9JqVfdP generated for D_Schottky.
+WARNING: Missing tag on Polyfuse instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:142.
+WARNING: Random tag Y165VYwEb7 generated for Polyfuse.
+WARNING: Missing tag on D_TVS instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:145.
+WARNING: Random tag 3dETtQhSeY generated for D_TVS.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag wbZnuFlns1 generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag vPynBFFnaN generated for C.
+WARNING: Missing tag on MCP1792x-3302xCB instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:151.
+WARNING: Random tag tmRK13bFh4 generated for MCP1792x-3302xCB.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag Owg8mAz8zF generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag XY7QVnJ_Nz generated for C.
+WARNING: Missing tag on LED instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:155.
+WARNING: Random tag c1bxqcj91B generated for LED.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag w5Hp6jMTMk generated for R.
+WARNING: Missing tag on STM32G071KBTx instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:159.
+WARNING: Random tag l8rnUL1TPx generated for STM32G071KBTx.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag aOwZfKBb4m generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag dUWIdEaYCp generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag DdMDQ3Dipi generated for C.
+WARNING: Missing tag on Conn_01x04 instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:183.
+WARNING: Random tag JHuXlOd7DV generated for Conn_01x04.
+WARNING: Missing tag on TestPoint instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:189.
+WARNING: Random tag Lpg6lNhw0j generated for TestPoint.
+WARNING: Missing tag on TestPoint instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:189.
+WARNING: Random tag fT9jH7AeDI generated for TestPoint.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag Wwwi8X6CEK generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag A1haBE_MH6 generated for R.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag q442SJV2Rj generated for C.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag EKDFJnM8aw generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag NMKHxSHv0c generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag sF4unmk0gg generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag L2efYRtCt2 generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag qMpatnsIgi generated for R.
+WARNING: Missing tag on LED instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:214.
+WARNING: Random tag WFyZS_NWOt generated for LED.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag qQd4I5YjoM generated for R.
+WARNING: Missing tag on 2N7002 instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:218.
+WARNING: Random tag KWamEOnILs generated for 2N7002.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag ZNvSSu3tCL generated for R.
+WARNING: Missing tag on ULN2003A instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:223.
+WARNING: Random tag gBgJRmOCoO generated for ULN2003A.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag 0vJh9tY2ti generated for C.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag CGlWkrB4Yf generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag 8Ymef7lHMV generated for R.
+WARNING: Missing tag on 74LVC1G17 instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:235.
+WARNING: Random tag mq5PfJNyCQ generated for 74LVC1G17.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag cG4ECaJwjt generated for C.
+WARNING: Missing tag on 74LVC1G123 instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:239.
+WARNING: Random tag 5kvXobA0nW generated for 74LVC1G123.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag DXG3pFPHd7 generated for R.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag DrFmgIavth generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag BdddgY1cd0 generated for C.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag 3edw2XYHSp generated for R.
+WARNING: Missing tag on MGJ6D121505SC instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:259.
+WARNING: Random tag HtcrvXEC2n generated for MGJ6D121505SC.
+WARNING: Missing tag on FerriteBead_Small instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:268.
+WARNING: Random tag 890kHOO9QL generated for FerriteBead_Small.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag jiSXvCKPRa generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag AaO5mQNzcD generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag eGSMVRsL92 generated for C.
+WARNING: Missing tag on MCP1792x-3302xCB instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:277.
+WARNING: Random tag KvVoqmB0Gm generated for MCP1792x-3302xCB.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag PIvXL3VsPL generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag F3mGDISp1t generated for C.
+WARNING: Missing tag on Si8641BD-B-IS instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:282.
+WARNING: Random tag r7gDDa2mqD generated for Si8641BD-B-IS.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag jn0AF_I_N9 generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag 7TEVzPRU1N generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag 1aOkvSOTbd generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag Kv6t54s5Au generated for C.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag tgL9QEAvpT generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag UnEbbGM9N2 generated for R.
+WARNING: Missing tag on 74LVC1G32 instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:295.
+WARNING: Random tag L3L5KN97xT generated for 74LVC1G32.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag wsqH_COj4c generated for C.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag L0JZTkRTeB generated for R.
+WARNING: Missing tag on Si8642BD-B-IS instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:300.
+WARNING: Random tag Vi_tIdTHQJ generated for Si8642BD-B-IS.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag nzenwr2oEs generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag 7rSLnK9UxK generated for C.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag fdvNpERXKo generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag EzC8iR8yPi generated for R.
+WARNING: Missing tag on Conn_01x02 instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:313.
+WARNING: Random tag 5RCI4eyPgo generated for Conn_01x02.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:316.
+WARNING: Random tag fUPQxzGdxM generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag lYCDn88BMa generated for R.
+WARNING: Missing tag on BAV99 instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:78.
+WARNING: Random tag _pYAVDcd2J generated for BAV99.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag hDGK6iwzoW generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag VwwaHG0uh4 generated for R.
+WARNING: Missing tag on TLV3202 instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:78.
+WARNING: Random tag AIj0L5dd1k generated for TLV3202.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag TWJioFw81U generated for C.
+WARNING: Missing tag on MCP1792x-5002xCB instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:329.
+WARNING: Random tag 4jnCCkLyiP generated for MCP1792x-5002xCB.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag ueOZw_FiEc generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag Yni0T9m9J3 generated for C.
+WARNING: Missing tag on HFBR-2526ETZ instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:78.
+WARNING: Random tag gQNEqhQWef generated for HFBR-2526ETZ.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:338.
+WARNING: Random tag KdXJVLA9KV generated for R.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag CjHtKXHd8t generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag QVo67xiO4l generated for C.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag 93jVL91JN3 generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag cCvvbsP1Hv generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag WtIb4w7tc6 generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag T5H256PS5e generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag sTcRDcysaW generated for R.
+WARNING: Missing tag on BAT54 instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:78.
+WARNING: Random tag Cj05Tn8ybw generated for BAT54.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag eyu8PZCxGJ generated for C.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag 7QTxNewsCJ generated for R.
+WARNING: Missing tag on USB_C_Receptacle instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:356.
+WARNING: Random tag cg3nFjxxrp generated for USB_C_Receptacle.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag uoaRBeLPtE generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag necrPXMwpR generated for R.
+WARNING: Missing tag on USBLC6-2SC6 instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:369.
+WARNING: Random tag ek1kVXyBv7 generated for USBLC6-2SC6.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag a_aB7bts6b generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag qs0l7UOfE5 generated for R.
+WARNING: Missing tag on FT230XS instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:373.
+WARNING: Random tag YKMZKdq0de generated for FT230XS.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag LGFMyCeOp5 generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag 6LGmjHZYfw generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag 54REU5dKNC generated for C.
+WARNING: Missing tag on Si8642BB-B-IS1 instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:382.
+WARNING: Random tag ODmOK3_vYP generated for Si8642BB-B-IS1.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag RYWdtJgVz4 generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:74.
+WARNING: Random tag YyT1Dod5Co generated for C.
+WARNING: Missing tag on R instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:65.
+WARNING: Random tag YitEjQmzbI generated for R.
+WARNING: Missing tag on MountingHole instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:396.
+WARNING: Random tag cy6y4zx9uQ generated for MountingHole.
+WARNING: Missing tag on MountingHole instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:396.
+WARNING: Random tag jKY_r3bFh8 generated for MountingHole.
+WARNING: Missing tag on MountingHole instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:396.
+WARNING: Random tag gyHRewyoQE generated for MountingHole.
+WARNING: Missing tag on MountingHole instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:396.
+WARNING: Random tag DMT4ZF7YF1 generated for MountingHole.
+WARNING: Missing tag on MountingHole instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:396.
+WARNING: Random tag 7nj6KBL9O5 generated for MountingHole.
+WARNING: Missing tag on MountingHole instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:396.
+WARNING: Random tag fYw1TEdRfe generated for MountingHole.
+WARNING: Missing tag on TestPoint instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:399.
+WARNING: Random tag O9IZe_FFXq generated for TestPoint.
+WARNING: Missing tag on TestPoint instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:399.
+WARNING: Random tag GtoJrPNG7I generated for TestPoint.
+WARNING: Missing tag on TestPoint instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:399.
+WARNING: Random tag dS7wykKA5Y generated for TestPoint.
+WARNING: Missing tag on TestPoint instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:399.
+WARNING: Random tag FNcWtgzzV7 generated for TestPoint.
+WARNING: Missing tag on TestPoint instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:399.
+WARNING: Random tag 7XGV71e5za generated for TestPoint.
+WARNING: Missing tag on TestPoint instantiated at /home/claude/sg/pcb/gen_base_board_revC.py:399.
+WARNING: Random tag 1iVKOVqZcr generated for TestPoint.
+WARNING: Missing tag on  instantiated at /home/claude/sg/pcb/<frozen importlib._bootstrap>:488.
+INFO: 242 warnings found while generating netlist.
+INFO: 0 errors found while generating netlist.
+

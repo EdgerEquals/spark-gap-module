@@ -1,0 +1,45 @@
+Refs,Qty,Value,Footprint,MPN / description,Datasheet
+C1 C2 C3 C4 C5,5,47nF 630V C0G,Capacitor_SMD:C_1812_4532Metric,TDK C4532C0G2J473J320KA,https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_midvoltage_en.pdf
+C6 C7 C8 C9 C10,5,10uF,Capacitor_SMD:C_1206_3216Metric,Samsung CL31B106KAHNNNE,https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL31B106KAHNNN
+C11 C14 C15 C22 C23 C24 C25 C26 C27 C28 C29 C30 C31 C32 C34 C35 C36 C37 C39 C40 C41 C42 C44 C46 C48 C50 C52 C54,28,100nF,Capacitor_SMD:C_0603_1608Metric,Samsung CL10B104KB8NNNC,https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL10B104KB8NNN
+C12 C43 C45 C47 C49 C51 C53,7,1uF,Capacitor_SMD:C_0805_2012Metric,Samsung CL21B105KAFNNNE,https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL21B105KAFNNN
+C13,1,4.7uF,Capacitor_SMD:C_0805_2012Metric,Samsung CL21B475KAFNNNE,https://product.samsungsem.com/mlcc/CL21B475KAFNNN.do
+C16 C17 C18 C19 C20 C21 C38,7,220pF,Capacitor_SMD:C_0603_1608Metric,Samsung CL10C221JB8NNNC (C0G),https://product.samsungsem.com/mlcc/CL10C221JB8NNN.do
+C33,1,1nF,Capacitor_SMD:C_0603_1608Metric,Samsung CL10C102JB8NNNC (C0G 5 %),https://www.lcsc.com/datasheet/C163508.pdf
+D1 D2 D3 D4 D5 D6,6,US1M,Diode_SMD:D_SMA,"Diodes US1M-13-F (1000 V, 1 A, 75 ns)",https://www.diodes.com/assets/Datasheets/ds16008.pdf
+J1,1,FROM_BASE_J5,Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical,JST B6B-XH-A,https://www.jst-mfg.com/product/pdf/eng/eXH.pdf
+L1,1,470uH,SparkGap:L_Coilcraft_MSS1278,"Coilcraft MSS1278H-474KED (470 uH +-10 %, Isat 1.1 A at -10 %, 0.50 ohm max, 400 V)",https://www.mouser.com/datasheet/2/597/mss1278h-1947954.pdf
+Q1 Q2 Q3 Q4 Q5 Q6,6,STD10N60M2,Package_TO_SOT_SMD:TO-252-2,ST STD10N60M2,https://www.st.com/resource/en/datasheet/std10n60m2.pdf
+R1 R2 R3 R4,4,100R,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-07100RL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R5 R6 R7 R43 R44 R45 R46 R47,8,100k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-07100KL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R8 R9 R10 R30 R32 R33 R42 R49 R51 R53 R55 R57 R59,13,10k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-0710KL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R11,1,39.2k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-0739K2L,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R12 R13 R15 R16 R18 R19 R21 R22 R24 R25 R27 R28,12,10M,Resistor_SMD:R_1206_3216Metric,Yageo RC1206FR-0710ML,https://www.yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R14 R17 R20 R23 R26 R29,6,121k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-07121KL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R31,1,14k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-0714KL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R34,1,39k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-0739KL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R35,1,28.4k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-0728K4L,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R36,1,3.74k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-073K74L,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R37,1,806R,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-07806RL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R38,1,1R,Resistor_SMD:R_1206_3216Metric,Yageo RC1206FR-071RL,https://www.yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R39,1,1k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-071KL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R40 R41,2,499k,Resistor_SMD:R_1206_3216Metric,Yageo RC1206FR-07499KL,https://www.yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R48 R50 R52 R54 R56 R58,6,4.7R,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-074R7L,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+T1 T2 T3 T4 T5,5,ZS1052_AC(H),SparkGap:ZS1052_AC_HVDIODE,Excelitas ZS1052 AC(H),https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/29/ZS1052-AC%28H%29_DwgSpec.pdf
+U1,1,MCP1792x-3302xCB,Package_TO_SOT_SMD:SOT-23,MCP1792T-3302H/CB,https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP1792-Family-Data-Sheet-DS20006229D.pdf
+U3,1,74LVC1G08,Package_TO_SOT_SMD:SOT-23-5,TI SN74LVC1G08DBVR,https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf
+U5 U14,2,74LVC2G14,Package_TO_SOT_SMD:SOT-23-6,TI SN74LVC2G14DBVR,https://www.ti.com/document-viewer/SN74LVC2G14/datasheet
+U6 U7 U8 U9 U10 U11,6,UCC27517A,Package_TO_SOT_SMD:SOT-23-5,TI UCC27517ADBVR,https://www.ti.com/document-viewer/UCC27517A/datasheet
+U13,1,74LVC1G06,Package_TO_SOT_SMD:SOT-23-5,TI SN74LVC1G06DBVR,https://www.ti.com/lit/ds/symlink/sn74lvc1g06.pdf
+U15,1,74LVC1G32,Package_TO_SOT_SMD:SOT-23-5,TI SN74LVC1G32DBVR,https://www.ti.com/lit/gpn/SN74LVC1G32
+U16,1,74HC4017,Package_SO:SOIC-16_3.9x9.9mm_P1.27mm,Nexperia 74HC4017D,https://assets.nexperia.com/documents/data_sheet/74HC_HCT4017.pdf
+U17,1,74LVC1G00,Package_TO_SOT_SMD:SOT-23-5,TI SN74LVC1G00DBVR,https://www.ti.com/lit/ds/symlink/sn74lvc1g00.pdf
+U18,1,74LVC1G74,Package_SO:SSOP-8_2.95x2.8mm_P0.65mm,TI SN74LVC1G74DCTR,https://www.ti.com/lit/ds/symlink/sn74lvc1g74.pdf
+U19,1,74LVC1G123,Package_SO:SSOP-8_2.95x2.8mm_P0.65mm,TI SN74LVC1G123DCTR,https://www.ti.com/lit/ds/symlink/sn74lvc1g123.pdf
+U20,1,TLV3202,Package_SO:VSSOP-8_3.0x3.0mm_P0.65mm,TI TLV3202AIDGKR,https://www.ti.com/lit/gpn/TLV3202
+U21 U22 U23 U24 U25 U26,6,LMV331,Package_TO_SOT_SMD:SOT-23-5,TI LMV331IDBVR,https://www.ti.com/lit/ds/symlink/lmv339.pdf
+X2,1,LUG_IN_M5,SparkGap:LUG_M5,"M5 ring lug, BANK+ (drive board IN)",n/a (mechanical; see the parts sheet)
+"HV harness (assembled on the board, not placed by the PCB assembler)",,,,,
+DH1 DH2 DH3 DH4 DH5,5,20kV 100mA,"standing, cathode lead in the coil's HV pad","Dean Technology 2CL2FM (20 kV, 100 mA, trr 100 ns, 15.2 x 4.3 mm body)",https://www.deantechnology.com/wp-content/uploads/2022/12/D-2CL_Series_REV_5.0.pdf
+RH1,1,1G 20kV 5W,"standing, low end in X3, high end on DH1's anode","Ohmite MOX-2-121007FE (Maxi-Mox, 1 GOhm 1 %, 20 kV, 5 W, 53.9 x 7.9 mm)",https://www.mouser.lt/datasheet/3/132/1/res_maximox.pdf
+W1,1,20 kV silicone lead,"five anodes to the tungsten pin, joints potted in RTV silicone","Alpha Wire 392250 BK005 (UL 3239 silicone, 22 AWG, 20 kV DC)",https://datasheets.globalspec.com/ds/alpha-wire/392250-bk005/d2c636e4-3ca0-4a4b-8592-5b1739818932

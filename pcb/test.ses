@@ -1,0 +1,201 @@
+(session test
+  (base_design test)
+  (placement
+    (resolution um 10)
+    (component TestPoint:TestPoint_Pad_D1.0mm
+      (place TP5 990641 -732163 front 2)
+      (place TP4 1293036 -1075152 back 180)
+      (place TP3 963951 -1245402 back 180)
+      (place TP2 1065550 -1179757 back 180)
+      (place TP1 923670 -952307 front 58)
+    )
+    (component SparkGap:BOLT_M3_KEEPOUT
+      (place H6 1164545 -1095000 front 0)
+      (place H5 1000000 -1190000 front 0)
+      (place H4 835455 -1095000 front 0)
+      (place H3 835455 -905000 front 0)
+      (place H2 1000000 -810000 front 0)
+      (place H1 1164545 -905000 front 0)
+    )
+    (component SparkGap:PORT_3mm_NPTH
+      (place P2 1000000 -1085000 front 0)
+      (place P1 1000000 -915000 front 0)
+    )
+    (component SparkGap:LUG_M5
+      (place X2 1250000 -1000000 front 0)
+    )
+    (component SparkGap:SEAT_12mm_soldered
+      (place X1 1000000 -1000000 front 0)
+    )
+    (component SparkGap:ZS1052_AC_HVPAD
+      (place T1 734200 -1155800 front 99)
+    )
+    (component "Package_TO_SOT_SMD:TO-252-2"
+      (place Q1 895867 -1242348 front 150)
+      (place Q2 1120225 -1225036 front 210)
+    )
+    (component Diode_SMD:D_SMA
+      (place D1 1004974 -1284957 back 359)
+    )
+    (component "Inductor_SMD:L_Bourns-SRN8040_8x8.15mm"
+      (place L1 1126500 -1219104 back 150)
+    )
+    (component Resistor_SMD:R_0603_1608Metric
+      (place R27 950065 -1137195 front 0)
+      (place R26 928860 -1192956 front 0)
+      (place R25 1039275 -1125678 front 0)
+      (place R24 1071140 -1135456 front 0)
+      (place R23 915020 -738459 front 0)
+      (place R22 935295 -758519 front 0)
+      (place R21 852680 -1159417 back 180)
+      (place R20 921944 -1197621 back 180)
+      (place R19 897561 -1132371 back 180)
+      (place R18 918672 -1221837 back 180)
+      (place R15 885931 -1212494 back 180)
+      (place R12 831856 -785630 back 180)
+      (place R11 862998 -796886 back 180)
+      (place R10 892599 -779795 back 180)
+      (place R9 924291 -766991 back 180)
+      (place R8 1156567 -841581 front 0)
+      (place R7 1087855 -802674 front 0)
+      (place R6 1126962 -825252 front 0)
+      (place R5 1078093 -824599 front 0)
+      (place R4 1112855 -844669 front 0)
+      (place R3 1068332 -846524 front 0)
+      (place R2 1098748 -864085 front 0)
+    )
+    (component Capacitor_SMD:C_0603_1608Metric
+      (place C22 882273 -1150400 front 90)
+      (place C20 1119334 -1152315 front 90)
+      (place C18 862833 -997419 front 90)
+      (place C17 958793 -890510 front 90)
+      (place C16 917934 -859568 front 0)
+      (place C15 812643 -791919 front 0)
+      (place C14 819688 -819688 front 0)
+      (place C13 1067036 -1262630 back 180)
+      (place C12 1062000 -1152420 back 180)
+      (place C11 930278 -1238077 back 180)
+      (place C10 846149 -1176701 back 180)
+      (place C9 865000 -763673 back 180)
+      (place C8 898856 -749660 back 180)
+      (place C5 1247055 -1087260 back 290)
+    )
+    (component Capacitor_SMD:C_0805_2012Metric
+      (place C21 909595 -1128576 front 90)
+      (place C19 1099742 -1126387 front 90)
+      (place C7 1219984 -826801 front 120)
+      (place C6 1259535 -900374 front 120)
+    )
+    (component "Package_TO_SOT_SMD:SOT-23-5"
+      (place U7 912678 -1164228 front 0)
+      (place U6 1088572 -1162063 front 0)
+    )
+    (component "Package_TO_SOT_SMD:SOT-23-6"
+      (place U3 888482 -965390 front 72)
+      (place U5 928008 -914203 front 40)
+    )
+    (component "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+      (place U4 897500 -822465 front 30)
+    )
+    (component "Package_SO:VSSOP-8_3.0x3.0mm_P0.65mm"
+      (place U2 902000 -1169741 back 30)
+    )
+    (component Resistor_SMD:R_1206_3216Metric
+      (place R17 923455 -1282846 back 16)
+      (place R16 884487 -1259447 back 24)
+      (place R14 841189 -1235447 back 34)
+      (place R13 809967 -1211053 back 42)
+      (place R1 1273364 -1087483 back 299)
+    )
+    (component "Package_TO_SOT_SMD:SOT-23"
+      (place U1 1239023 -862000 front 120)
+    )
+    (component Capacitor_SMD:C_1206_3216Metric
+      (place C4 1258853 -1126251 back 296)
+      (place C3 1241537 -1156856 back 303)
+      (place C2 1220621 -1185123 back 310)
+    )
+    (component "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical"
+      (place J1 1072171 -730022 front 332)
+    )
+    (component Capacitor_SMD:C_1812_4532Metric
+      (place C1 809000 -1206000 front 100)
+    )
+  )
+  (was_is
+  )
+  (routes 
+    (resolution um 10)
+    (parser
+      (host_cad "KiCad's Pcbnew")
+      (host_version "7.0.11+dfsg-1build4")
+    )
+    (library_out 
+      (padstack "Via[0-1]_800:400_um"
+        (shape
+          (circle F.Cu 8000 0 0)
+        )
+        (shape
+          (circle B.Cu 8000 0 0)
+        )
+        (attach off)
+      )
+      (padstack "Via[0-1]_900:400_um"
+        (shape
+          (circle F.Cu 9000 0 0)
+        )
+        (shape
+          (circle B.Cu 9000 0 0)
+        )
+        (attach off)
+      )
+      (padstack "Via[0-1]_800:400_um"
+        (shape
+          (circle F.Cu 8000 0 0)
+        )
+        (shape
+          (circle B.Cu 8000 0 0)
+        )
+        (attach off)
+      )
+      (padstack "Via[0-1]_900:400_um"
+        (shape
+          (circle F.Cu 9000 0 0)
+        )
+        (shape
+          (circle B.Cu 9000 0 0)
+        )
+        (attach off)
+      )
+      (padstack "Via[0-1]_900:400_um"
+        (shape
+          (circle F.Cu 9000 0 0)
+        )
+        (shape
+          (circle B.Cu 9000 0 0)
+        )
+        (attach off)
+      )
+      (padstack "Via[0-1]_900:400_um"
+        (shape
+          (circle F.Cu 9000 0 0)
+        )
+        (shape
+          (circle B.Cu 9000 0 0)
+        )
+        (attach off)
+      )
+    )
+    (network_out 
+      (net DIVA_D1
+        (wire
+          (path B.Cu 5000
+            799099 -1220839
+            846884 -1220839
+            853314 -1227269
+          )
+        )
+      )
+    )
+  )
+)

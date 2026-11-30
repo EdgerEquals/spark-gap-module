@@ -1,0 +1,6 @@
+pad escapes added: 0
+iter 0: pres 2.0  conflicts 13 ['DIV1_D1', 'DIV2_D1', 'DIV3_D1', 'DIV4_D1', 'HV_BUS', 'HV_CAP1', 'HV_CAP4', 'HV_CAP5', 'VDIV1', 'VDIV2', 'VDIV3', 'VDIV4', 'VDIV5']  unroutable []
+iter 1: pres 3.0  conflicts 2 ['DIV3_D1', 'HV_CAP3']  unroutable []
+iter 2: pres 4.5  conflicts 0 []  unroutable []
+still open: []  conflicts: []
+locked 465

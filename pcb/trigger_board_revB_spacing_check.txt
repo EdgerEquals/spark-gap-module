@@ -1,0 +1,10 @@
+HV_SEC1 pad to other copper: 10.03 mm (ISO_GND); to bolt centres: 22.64 mm; to the board edge: 5.00 mm
+HV_SEC2 pad to other copper: 10.03 mm (ISO_GND); to bolt centres: 22.64 mm; to the board edge: 5.00 mm
+HV_SEC3 pad to other copper: 10.03 mm (ISO_GND); to bolt centres: 22.64 mm; to the board edge: 5.00 mm
+HV_SEC4 pad to other copper: 10.03 mm (ISO_GND); to bolt centres: 22.64 mm; to the board edge: 5.00 mm
+HV_SEC5 pad to other copper: 10.03 mm (ISO_GND); to bolt centres: 22.64 mm; to the board edge: 5.00 mm
+300 V nets, worst spacing: 1.00 mm (HV_BUS - ISO_GND)
+copper to bolt centres (keep-out 5.5): 5.51 mm
+non-ground copper in the bank strip: bottom [] ; top ['ISO_15V']
+top crossings lie between r 15.66 and 16.19 mm (window 15.5..19.5)
+bottom ground copper in the strip: 498 of 499 mm2

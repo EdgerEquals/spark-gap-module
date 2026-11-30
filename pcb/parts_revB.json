@@ -1,0 +1,88 @@
+{
+ "_status": "Datasheet-checked 2026-11-10 (parts agent + Claude); see datasheets.json for every URL",
+ "timing_cap": {
+  "mpn": "Murata GRM1885C1H102FA01D (C0G 1 %)",
+  "url": "https://www.murata.com/en-us/products/productdetail?partno=GRM1885C1H102FA01%23"
+ },
+ "bulk_10uF_count": 5,
+ "preload": null,
+ "ra": "5.76k",
+ "rb": "11.5k",
+ "lvc1g06": {
+  "mpn": "TI SN74LVC1G06DBVR"
+ },
+ "lvc1g32": {
+  "mpn": "TI SN74LVC1G32DBVR"
+ },
+ "hc4017": {
+  "mpn": "Nexperia 74HC4017D"
+ },
+ "inductor": {
+  "value": "470uH",
+  "footprint": "SparkGap:L_Coilcraft_MSS1278",
+  "mpn": "Coilcraft MSS1278H-474KED (470 uH +-10 %, Isat 1.1 A at -10 %, 0.50 ohm max, 400 V)"
+ },
+ "hv_diode": {
+  "value": "20kV 100mA",
+  "mpn": "Dean Technology 2CL2FM (20 kV, 100 mA, trr 100 ns, 15.2 x 4.3 mm body)",
+  "url": "https://www.deantechnology.com/wp-content/uploads/2022/12/D-2CL_Series_REV_5.0.pdf",
+  "lead_d_mm": 0.81
+ },
+ "hv_bleed": {
+  "value": "1G 20kV 5W",
+  "mpn": "Ohmite MOX-2-121007FE (Maxi-Mox, 1 GOhm 1 %, 20 kV, 5 W, 53.9 x 7.9 mm)",
+  "url": "https://www.mouser.lt/datasheet/3/132/1/res_maximox.pdf",
+  "lead_d_mm": 0.813
+ },
+ "hv_wire": {
+  "mpn": "Alpha Wire 392250 BK005 (UL 3239 silicone, 22 AWG, 20 kV DC)",
+  "url": "https://datasheets.globalspec.com/ds/alpha-wire/392250-bk005/d2c636e4-3ca0-4a4b-8592-5b1739818932"
+ },
+ "arch": {
+  "L": 0.00047,
+  "L_tol": 0.1,
+  "Vin": 15.0,
+  "Rds_on_max": 0.6,
+  "Rds_hot_factor": 1.7,
+  "L_dcr_max": 0.5,
+  "loss_allowance": 0.15,
+  "P_logic_15V": 0.3,
+  "preload_R": null,
+  "module_P_15V": 4.5,
+  "v3_tol": 0.02,
+  "comp_vos_max": 0.006,
+  "t_loop_max": 1.509e-07,
+  "t_dead": 4e-07,
+  "Vin_lo": 12.75,
+  "Vin_hi": 15.75,
+  "module": "Murata MGJ6D121505SC: +15 V 300 mA (4.5 W); set +-3 %, line 2 %, load 10 % max (50-100 %)"
+ },
+ "lvc1g08": {
+  "mpn": "TI SN74LVC1G08DBVR"
+ },
+ "lvc1g00": {
+  "mpn": "TI SN74LVC1G00DBVR"
+ },
+ "lvc1g74": {
+  "mpn": "TI SN74LVC1G74DCTR",
+  "footprint": "Package_SO:SSOP-8_2.95x2.8mm_P0.65mm"
+ },
+ "lvc1g123": {
+  "mpn": "TI SN74LVC1G123DCTR",
+  "footprint": "Package_SO:SSOP-8_2.95x2.8mm_P0.65mm"
+ },
+ "wd_rext": "39k",
+ "comp_fast": {
+  "name": "TLV3202",
+  "mpn": "TI TLV3202AIDGKR",
+  "footprint": "Package_SO:VSSOP-8_3.0x3.0mm_P0.65mm"
+ },
+ "ref_chain": {
+  "RT": "28.4k",
+  "RM": "3.74k",
+  "RB": "806R"
+ },
+ "lmv331": {
+  "mpn": "TI LMV331IDBVR"
+ }
+}

@@ -1,0 +1,34 @@
+iter 0: pres 20.0  conflicts 8 ['CHG_EN_J', 'CHG_PWM_J', 'CNT_Q5', 'DUMP_GATE5_DRV', 'ISO_15V', 'PWM_F1', 'SEL5', 'TB_3V3']  unroutable ['SEL4', 'TB_3V3', 'TRIG_N', 'WD_EXP']
+iter 1: pres 28.0  conflicts 8 ['CHG_PWM_J', 'DUMP_GATE5_DRV', 'ISO_15V', 'PWM_F1', 'SEL5', 'TB_3V3', 'TRIG_J', 'VCS']  unroutable ['SEL4', 'TB_3V3', 'TRIG_N', 'WD_EXP']
+iter 2: pres 39.2  conflicts 5 ['CHG_PWM_J', 'DUMP_GATE5_DRV', 'ISO_15V', 'PWM_F1', 'SEL5']  unroutable ['SEL4', 'TB_3V3', 'TRIG_N', 'WD_EXP']
+iter 3: pres 54.9  conflicts 7 ['CHG_PWM_J', 'DUMP_GATE5_DRV', 'ISO_15V', 'PWM_F1', 'RUN', 'SEL5', 'TB_3V3']  unroutable ['SEL4', 'TB_3V3', 'TRIG_N', 'WD_EXP']
+iter 4: pres 76.8  conflicts 5 ['CHG_PWM_J', 'DUMP_GATE5_DRV', 'ISO_15V', 'PWM_F1', 'SEL5']  unroutable ['SEL4', 'TB_3V3', 'TRIG_N', 'WD_EXP']
+iter 5: pres 107.6  conflicts 5 ['CHG_PWM_J', 'DUMP_GATE5_DRV', 'ISO_15V', 'PWM_F1', 'SEL5']  unroutable ['SEL4', 'TB_3V3', 'TRIG_N', 'WD_EXP']
+iter 6: pres 150.6  conflicts 7 ['CHG_PWM_J', 'DUMP_GATE5_DRV', 'ISO_15V', 'NEED_OK', 'PWM_F1', 'SEL5', 'TRIG_N']  unroutable ['SEL4', 'TB_3V3', 'TRIG_N', 'WD_EXP']
+iter 7: pres 210.8  conflicts 5 ['CHG_PWM_J', 'DUMP_GATE5_DRV', 'ISO_15V', 'PWM_F1', 'SEL5']  unroutable ['SEL4', 'TB_3V3', 'TRIG_N', 'WD_EXP']
+iter 8: pres 295.2  conflicts 5 ['CHG_PWM', 'CHG_PWM_J', 'DUMP_GATE5_DRV', 'ISO_15V', 'SEL5']  unroutable ['SEL4', 'TB_3V3', 'TRIG_N', 'WD_EXP']
+iter 9: pres 413.2  conflicts 8 ['CHG_PWM', 'CHG_PWM_J', 'DUMP_GATE5_DRV', 'ISO_15V', 'SEL2', 'SEL5', 'TRIG_J', 'TRIG_N']  unroutable ['SEL4', 'TB_3V3', 'TRIG_N', 'WD_EXP']
+iter 10: pres 578.5  conflicts 9 ['CHG_PWM_J', 'DUMP_GATE5_DRV', 'ISO_15V', 'PWM_F1', 'SEL2', 'SEL4', 'SEL5', 'TRIG_N', 'VCS']  unroutable ['SEL4', 'TB_3V3', 'TRIG_N', 'WD_EXP']
+iter 11: pres 809.9  conflicts 8 ['CHG_PWM_J', 'DUMP_GATE5_DRV', 'ISO_15V', 'PWM_F1', 'SEL2', 'SEL3', 'SEL5', 'TRIG_N']  unroutable ['SEL4', 'TB_3V3', 'TRIG_N', 'WD_EXP']
+iter 12: pres 1133.9  conflicts 7 ['CHG_PWM_J', 'DUMP_GATE5_DRV', 'ISO_15V', 'PWM_F1', 'SEL2', 'SEL5', 'TRIG_N']  unroutable ['SEL4', 'TB_3V3', 'TRIG_N', 'WD_EXP']
+iter 13: pres 1587.4  conflicts 6 ['CHG_PWM_J', 'DUMP_GATE5_DRV', 'ISO_15V', 'PWM_F1', 'SEL2', 'SEL5']  unroutable ['SEL4', 'TB_3V3', 'TRIG_N', 'WD_EXP']
+iter 14: pres 2222.4  conflicts 5 ['CHG_PWM_J', 'DUMP_GATE5_DRV', 'ISO_15V', 'PWM_F1', 'SEL5']  unroutable ['SEL4', 'TB_3V3', 'TRIG_N', 'WD_EXP']
+plateau: stopping
+  clean-up PWM_F1 left open
+  clean-up DUMP_GATE5_DRV left open
+  clean-up SEL5 left open
+still open: ['DUMP_GATE5_DRV', 'WD_EXP', 'SEL4', 'SEL5', 'PWM_F1', 'TRIG_N', 'TB_3V3']  conflicts: []
+swig/python detected a memory leak of type 'PCB_VIA *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+EXIT

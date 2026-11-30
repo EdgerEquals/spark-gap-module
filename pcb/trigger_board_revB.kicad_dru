@@ -1,0 +1,14 @@
+(version 1)
+# 2026-11-26, Danny "2": the trigger board RevB is made with 2 oz outer copper and 1 oz inner copper.
+# PCBWay's normal tier at 70 um outer copper: track 7 mil, space 8 mil, via ring 7 mil, component-hole ring 12 mil
+# (https://www.pcbway.com/capabilities.html, retrieved 2026-11-26). The HV and HV300 classes keep their own, larger clearances.
+(rule "2 oz outer copper: 8 mil spacing"
+   (layer outer)
+   (condition "A.NetClass != 'HV' && A.NetClass != 'HV300' && B.NetClass != 'HV' && B.NetClass != 'HV300'")
+   (constraint clearance (min 0.2032mm)))
+(rule "2 oz outer copper: 7 mil track"
+   (layer outer)
+   (constraint track_width (min 0.1778mm)))
+(rule "2 oz outer copper: 7 mil via ring"
+   (condition "A.Type == 'Via'")
+   (constraint annular_width (min 0.1778mm)))

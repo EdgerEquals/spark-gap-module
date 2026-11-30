@@ -1,0 +1,8 @@
+pad escapes added: 0
+iter 0: pres 2.0  conflicts 8 ['BOOST_SW', 'DIV2_D1', 'DIV4_D1', 'HV_BUS', 'HV_CAP2', 'HV_CAP4', 'HV_CAP5', 'SWS_D1']  unroutable []
+iter 1: pres 3.0  conflicts 2 ['HV_BUS', 'HV_CAP5']  unroutable []
+iter 2: pres 4.5  conflicts 2 ['HV_BUS', 'HV_CAP5']  unroutable []
+iter 3: pres 6.8  conflicts 2 ['HV_BUS', 'HV_CAP5']  unroutable []
+iter 4: pres 10.1  conflicts 0 []  unroutable []
+still open: []  conflicts: []
+locked 202

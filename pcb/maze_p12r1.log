@@ -1,0 +1,298 @@
+round 0: failed ['DUMP_GATE5_DRV', 'WD_EXP', 'SEL4', 'SEL5', 'PWM_F1', 'TRIG_N', 'TB_3V3']
+  forced DUMP_GATE5_DRV: ok; ripped ['ISO_15V']
+  forced WD_EXP: still open; ripped []
+  forced SEL4: still open; ripped []
+  forced SEL5: ok; ripped ['DUMP_GATE5_DRV']
+  forced PWM_F1: ok; ripped ['CHG_PWM_J']
+  forced TRIG_N: still open; ripped []
+  forced TB_3V3: still open; ripped []
+round 1: failed ['ISO_15V', 'WD_EXP', 'SEL4', 'DUMP_GATE5_DRV', 'CHG_PWM_J', 'TRIG_N', 'TB_3V3']
+  forced ISO_15V: ok; ripped ['SEL5']
+  forced WD_EXP: still open; ripped []
+  forced SEL4: still open; ripped []
+  forced DUMP_GATE5_DRV: ok; ripped ['ISO_15V']
+  forced CHG_PWM_J: ok; ripped ['CHG_PWM']
+  forced TRIG_N: still open; ripped []
+  forced TB_3V3: still open; ripped []
+round 2: failed ['SEL5', 'WD_EXP', 'SEL4', 'ISO_15V', 'CHG_PWM', 'TRIG_N', 'TB_3V3']
+  forced SEL5: ok; ripped ['DUMP_GATE5_DRV']
+  forced WD_EXP: still open; ripped []
+  forced SEL4: still open; ripped []
+  forced ISO_15V: ok; ripped ['CHG_PWM_J', 'SEL5']
+  forced CHG_PWM: ok; ripped []
+  forced TRIG_N: still open; ripped []
+  forced TB_3V3: still open; ripped []
+round 3: failed ['DUMP_GATE5_DRV', 'WD_EXP', 'SEL4', 'CHG_PWM_J', 'SEL5', 'TRIG_N', 'TB_3V3']
+  forced DUMP_GATE5_DRV: ok; ripped ['ISO_15V']
+  forced WD_EXP: still open; ripped []
+  forced SEL4: still open; ripped []
+  forced CHG_PWM_J: ok; ripped ['CHG_PWM']
+  forced SEL5: ok; ripped ['DUMP_GATE5_DRV']
+  forced TRIG_N: still open; ripped []
+  forced TB_3V3: still open; ripped []
+round 4: failed ['ISO_15V', 'WD_EXP', 'SEL4', 'CHG_PWM', 'DUMP_GATE5_DRV', 'TRIG_N', 'TB_3V3']
+  forced ISO_15V: ok; ripped ['CHG_PWM_J', 'SEL5']
+  forced WD_EXP: still open; ripped []
+  forced SEL4: still open; ripped []
+  forced CHG_PWM: ok; ripped []
+  forced DUMP_GATE5_DRV: ok; ripped ['ISO_15V', 'TRIG']
+  forced TRIG_N: still open; ripped []
+  forced TB_3V3: still open; ripped []
+round 5: failed ['CHG_PWM_J', 'SEL5', 'WD_EXP', 'SEL4', 'ISO_15V', 'TRIG_N', 'TB_3V3']
+  forced CHG_PWM_J: ok; ripped ['PWM_F1']
+  forced SEL5: ok; ripped ['DUMP_GATE5_DRV', 'ISO_15V']
+  forced WD_EXP: still open; ripped []
+  forced SEL4: still open; ripped []
+  forced ISO_15V: ok; ripped ['SEL5', 'TRIG', 'TRIG_J']
+  forced TRIG_N: still open; ripped []
+  forced TB_3V3: still open; ripped []
+round 6: failed ['PWM_F1', 'DUMP_GATE5_DRV', 'WD_EXP', 'SEL4', 'SEL5', 'TRIG_N', 'TB_3V3']
+  forced PWM_F1: ok; ripped ['CHG_PWM_J']
+  forced DUMP_GATE5_DRV: ok; ripped ['DUMP_GATE5']
+  forced WD_EXP: still open; ripped []
+  forced SEL4: still open; ripped []
+  forced SEL5: ok; ripped ['ISO_15V', 'TRIG', 'TRIG_J']
+  forced TRIG_N: still open; ripped []
+  forced TB_3V3: still open; ripped []
+round 7: failed ['CHG_PWM_J', 'DUMP_GATE5', 'WD_EXP', 'SEL4', 'ISO_15V', 'TRIG_N', 'TB_3V3']
+  forced CHG_PWM_J: ok; ripped ['PWM_F1']
+  forced DUMP_GATE5: ok; ripped ['DUMP_GATE5_DRV']
+  forced WD_EXP: still open; ripped []
+  forced SEL4: still open; ripped []
+  forced ISO_15V: ok; ripped ['CHG_EN_N', 'NEED_OK', 'SEL5', 'TRIG_J']
+  forced TRIG_N: still open; ripped []
+  forced TB_3V3: still open; ripped []
+round 8: failed ['PWM_F1', 'DUMP_GATE5_DRV', 'WD_EXP', 'SEL4', 'NEED_OK', 'SEL5', 'TRIG_N', 'TB_3V3']
+  forced PWM_F1: ok; ripped ['CHG_PWM_J']
+  forced DUMP_GATE5_DRV: ok; ripped ['CHG_EN_N', 'ISO_15V', 'TRIG_N']
+  forced WD_EXP: still open; ripped []
+  forced SEL4: still open; ripped []
+  forced NEED_OK: ok; ripped []
+  forced SEL5: ok; ripped ['DUMP_GATE5']
+  forced TRIG_N: still open; ripped []
+  forced TB_3V3: still open; ripped []
+round 9: failed ['CHG_PWM_J', 'CHG_EN_N', 'ISO_15V', 'TRIG_N', 'WD_EXP', 'SEL4', 'DUMP_GATE5', 'TRIG_N', 'TB_3V3']
+  forced CHG_PWM_J: ok; ripped ['PWM_F1']
+  forced CHG_EN_N: ok; ripped ['SEL3', 'TRIG', 'TRIG_N']
+  forced ISO_15V: ok; ripped ['SEL5']
+  forced TRIG_N: still open; ripped []
+  forced WD_EXP: still open; ripped []
+  forced SEL4: still open; ripped []
+  forced DUMP_GATE5: ok; ripped []
+  forced TRIG_N: still open; ripped []
+  forced TB_3V3: still open; ripped []
+round 10: failed ['PWM_F1', 'TRIG', 'SEL3', 'TRIG_N', 'SEL5', 'TRIG_N', 'WD_EXP', 'SEL4', 'TRIG_N', 'TB_3V3']
+  forced PWM_F1: ok; ripped ['CHG_PWM_J']
+  forced TRIG: ok; ripped ['TRIG_J']
+  forced SEL3: ok; ripped ['CHG_EN_N', 'ISO_15V', 'TRIG']
+  forced TRIG_N: still open; ripped []
+  forced SEL5: ok; ripped ['DUMP_GATE5_DRV']
+  forced TRIG_N: still open; ripped []
+  forced WD_EXP: still open; ripped []
+  forced SEL4: still open; ripped []
+  forced TRIG_N: still open; ripped []
+  forced TB_3V3: still open; ripped []
+round 11: failed ['CHG_PWM_J', 'TRIG_J', 'TRIG', 'ISO_15V', 'TRIG_N', 'DUMP_GATE5_DRV', 'TRIG_N', 'WD_EXP', 'SEL4', 'TRIG_N', 'TB_3V3']
+  forced CHG_PWM_J: ok; ripped ['PWM_F1']
+  forced TRIG_J: ok; ripped ['CHG_EN_N', 'SEL5', 'TRIG']
+  forced TRIG: ok; ripped ['TRIG_J']
+  forced ISO_15V: ok; ripped ['TRIG']
+  forced TRIG_N: still open; ripped []
+  forced DUMP_GATE5_DRV: ok; ripped ['ISO_15V']
+  forced TRIG_N: still open; ripped []
+  forced WD_EXP: still open; ripped []
+  forced SEL4: still open; ripped []
+  forced TRIG_N: still open; ripped []
+  forced TB_3V3: still open; ripped []
+round 12: failed ['PWM_F1', 'CHG_EN_N', 'SEL5', 'TRIG_J', 'TRIG_N', 'ISO_15V', 'TRIG_N', 'WD_EXP', 'SEL4', 'TRIG_N', 'TB_3V3']
+  forced PWM_F1: ok; ripped ['CHG_PWM_J']
+  forced CHG_EN_N: ok; ripped ['SEL3']
+  forced SEL5: ok; ripped ['ISO_15V']
+  forced TRIG_J: ok; ripped ['TRIG']
+  forced TRIG_N: still open; ripped []
+  forced ISO_15V: ok; ripped ['DUMP_GATE5_DRV', 'SEL5', 'TRIG_J']
+  forced TRIG_N: still open; ripped []
+  forced WD_EXP: still open; ripped []
+  forced SEL4: still open; ripped []
+  forced TRIG_N: still open; ripped []
+  forced TB_3V3: still open; ripped []
+round 13: failed ['CHG_PWM_J', 'TRIG', 'TRIG_N', 'TRIG_J', 'DUMP_GATE5_DRV', 'SEL5', 'TRIG_N', 'WD_EXP', 'SEL4', 'TRIG_N', 'TB_3V3']
+  forced CHG_PWM_J: ok; ripped ['PWM_F1']
+  forced TRIG: ok; ripped ['SEL3']
+  forced TRIG_N: still open; ripped []
+  forced TRIG_J: ok; ripped ['CNT_MR', 'CNT_Q5', 'TB_3V3']
+  forced DUMP_GATE5_DRV: ok; ripped ['ISO_15V']
+  forced SEL5: ok; ripped ['CHG_EN_N', 'TRIG_J']
+  forced TRIG_N: still open; ripped []
+  forced WD_EXP: still open; ripped []
+  forced SEL4: still open; ripped []
+  forced TRIG_N: still open; ripped []
+  forced TB_3V3: still open; ripped []
+round 14: failed ['PWM_F1', 'SEL3', 'TRIG_N', 'TB_3V3', 'CNT_MR', 'CNT_Q5', 'ISO_15V', 'TRIG_J', 'CHG_EN_N', 'TRIG_N', 'WD_EXP', 'SEL4', 'TRIG_N', 'TB_3V3']
+  forced PWM_F1: ok; ripped ['CHG_PWM_J', 'TB_3V3']
+  forced SEL3: ok; ripped ['DUMP_GATE5_DRV']
+  forced TRIG_N: still open; ripped []
+  forced TB_3V3: still open; ripped []
+  forced CNT_MR: ok; ripped ['SEL5']
+  forced CNT_Q5: ok; ripped ['CNT_MR']
+  forced ISO_15V: ok; ripped []
+  forced TRIG_J: ok; ripped ['TB_3V3']
+  forced CHG_EN_N: ok; ripped ['SEL3']
+  forced TRIG_N: still open; ripped []
+  forced WD_EXP: still open; ripped []
+  forced SEL4: still open; ripped []
+  forced TRIG_N: still open; ripped []
+  forced TB_3V3: still open; ripped ['CHG_EN_N', 'TRIG_J']
+round 15: failed ['TB_3V3', 'CHG_PWM_J', 'DUMP_GATE5_DRV', 'TRIG_N', 'TB_3V3', 'SEL5', 'SEL3', 'TRIG_N', 'WD_EXP', 'SEL4', 'TRIG_N', 'TRIG_J', 'CHG_EN_N', 'TB_3V3']
+  forced TB_3V3: still open; ripped []
+  forced CHG_PWM_J: ok; ripped ['PWM_F1']
+  forced DUMP_GATE5_DRV: ok; ripped ['ISO_15V']
+  forced TRIG_N: still open; ripped []
+  forced TB_3V3: still open; ripped []
+  forced SEL5: ok; ripped ['TB_3V3']
+  forced SEL3: ok; ripped ['TRIG']
+  forced TRIG_N: still open; ripped []
+  forced WD_EXP: still open; ripped []
+  forced SEL4: still open; ripped []
+  forced TRIG_N: still open; ripped []
+  forced TRIG_J: ok; ripped []
+  forced CHG_EN_N: ok; ripped ['SEL3', 'SEL5']
+  forced TB_3V3: still open; ripped ['CHG_EN']
+still open: ['WD_EXP', 'SEL4', 'SEL5', 'PWM_F1', 'TRIG_N', 'TB_3V3']
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_VIA *', no destructor found.
+swig/python detected a memory leak of type 'PCB_VIA *', no destructor found.
+swig/python detected a memory leak of type 'PCB_VIA *', no destructor found.
+swig/python detected a memory leak of type 'PCB_VIA *', no destructor found.
+swig/python detected a memory leak of type 'PCB_VIA *', no destructor found.
+swig/python detected a memory leak of type 'PCB_VIA *', no destructor found.
+swig/python detected a memory leak of type 'PCB_VIA *', no destructor found.
+swig/python detected a memory leak of type 'PCB_VIA *', no destructor found.
+swig/python detected a memory leak of type 'PCB_VIA *', no destructor found.
+swig/python detected a memory leak of type 'PCB_VIA *', no destructor found.
+swig/python detected a memory leak of type 'PCB_VIA *', no destructor found.
+swig/python detected a memory leak of type 'PCB_VIA *', no destructor found.
+swig/python detected a memory leak of type 'PCB_VIA *', no destructor found.
+swig/python detected a memory leak of type 'PCB_VIA *', no destructor found.
+swig/python detected a memory leak of type 'PCB_VIA *', no destructor found.
+swig/python detected a memory leak of type 'PCB_VIA *', no destructor found.
+swig/python detected a memory leak of type 'PCB_VIA *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+swig/python detected a memory leak of type 'PCB_TRACK *', no destructor found.
+EXIT

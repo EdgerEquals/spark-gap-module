@@ -1,0 +1,70 @@
+  no escape for HV_SEC1 T1 2
+  no escape for HV_SEC3 T3 2
+  no escape for HV_SEC5 T5 2
+  no escape for HV_SEC2 T2 2
+  no escape for HV_SEC4 T4 2
+pad escapes added: 0
+iter 0: pres 2.0  conflicts 48 ['BOOST_IN', 'CHG_DONE', 'CHG_DONE_J', 'CHG_EN', 'CHG_EN_J', 'CHG_EN_N', 'CHG_PWM', 'CHG_PWM_J', 'CNT_MR', 'CNT_Q5', 'CS_OK', 'CS_SRC', 'DUMP_GATE3_DRV', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'ISO_15V', 'ISO_GND', 'NEED_OK', 'PRE_N', 'PWM_F1', 'Q_WD', 'RUN', 'SEL1', 'SEL2', 'SEL3', 'SEL4', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VDIV1', 'VDIV2', 'VDIV3', 'VDIV4', 'VDIV5', 'VDIV_OVP', 'VREF_OVP', 'VSET', 'VTH_CS', 'WD_C', 'WD_EXP', 'WD_RC', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV1', 'VDIV2', 'VDIV4']
+iter 1: pres 2.6  conflicts 39 ['BOOST_IN', 'CHG_DONE', 'CHG_DONE_J', 'CHG_EN', 'CHG_EN_J', 'CHG_EN_N', 'CNT_MR', 'CNT_Q5', 'CS_OK', 'CS_SRC', 'DUMP_GATE3_DRV', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'ISO_15V', 'ISO_GND', 'NEED_OK', 'PRE_N', 'PWM_F1', 'Q_WD', 'RUN', 'SEL1', 'SEL2', 'SEL3', 'SEL4', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VDIV_OVP', 'VREF_OVP', 'VSET', 'VTH_CS', 'WD_EXP', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV1', 'VDIV2', 'VDIV4']
+iter 2: pres 3.4  conflicts 37 ['BOOST_IN', 'CHG_DONE', 'CHG_DONE_J', 'CHG_EN', 'CHG_EN_J', 'CHG_EN_N', 'CNT_MR', 'CNT_Q5', 'CS_OK', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'ISO_15V', 'ISO_GND', 'NEED_OK', 'PRE_N', 'Q_WD', 'RUN', 'SEL1', 'SEL2', 'SEL3', 'SEL4', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VDIV_OVP', 'VREF_OVP', 'VTH_CS', 'WD_C', 'WD_EXP', 'WD_RC', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV1', 'VDIV2', 'VDIV4']
+iter 3: pres 4.4  conflicts 36 ['BOOST_IN', 'CHG_DONE', 'CHG_DONE_J', 'CHG_EN', 'CHG_EN_J', 'CHG_EN_N', 'CNT_MR', 'CNT_Q5', 'CS_OK', 'CS_SRC', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'ISO_15V', 'ISO_GND', 'NEED_OK', 'PRE_N', 'Q_WD', 'RUN', 'SEL1', 'SEL2', 'SEL3', 'SEL4', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VDIV_OVP', 'VREF_OVP', 'VTH_CS', 'WD_EXP', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV1', 'VDIV2', 'VDIV4']
+iter 4: pres 5.7  conflicts 36 ['BOOST_IN', 'CHG_DONE', 'CHG_DONE_J', 'CHG_EN', 'CHG_EN_J', 'CHG_EN_N', 'CNT_MR', 'CNT_Q5', 'CS_OK', 'CS_SRC', 'DUMP_GATE4_DRV', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'ISO_15V', 'ISO_GND', 'NEED_OK', 'PRE_N', 'Q_WD', 'RUN', 'SEL1', 'SEL3', 'SEL4', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VDIV_OVP', 'VREF_OVP', 'WD_C', 'WD_EXP', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV1', 'VDIV2', 'VDIV4']
+iter 5: pres 7.4  conflicts 38 ['BOOST_IN', 'CHG_DONE', 'CHG_DONE_J', 'CHG_EN', 'CHG_EN_J', 'CHG_EN_N', 'CNT_MR', 'CNT_Q5', 'CS_OK', 'CS_SRC', 'DUMP_GATE4_DRV', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'ISO_15V', 'ISO_GND', 'NEED_OK', 'PRE_N', 'Q_WD', 'RUN', 'SEL1', 'SEL2', 'SEL3', 'SEL4', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VDIV_OVP', 'VREF_OVP', 'WD_C', 'WD_EXP', 'WD_RC', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV1', 'VDIV2', 'VDIV4']
+iter 6: pres 9.7  conflicts 38 ['BOOST_GATE', 'BOOST_IN', 'CHG_DONE', 'CHG_DONE_J', 'CHG_EN', 'CHG_EN_J', 'CHG_EN_N', 'CNT_MR', 'CS_OK', 'CS_SRC', 'DUMP_GATE1', 'DUMP_GATE4_DRV', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'ISO_15V', 'ISO_GND', 'NEED_OK', 'PRE_N', 'Q_WD', 'RUN', 'SEL1', 'SEL2', 'SEL3', 'SEL4', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VREF_OVP', 'VTH_CS', 'WD_C', 'WD_EXP', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV1', 'VDIV2', 'VDIV4']
+iter 7: pres 12.5  conflicts 41 ['BOOST_GATE', 'BOOST_IN', 'CHG_DONE', 'CHG_DONE_J', 'CHG_EN', 'CHG_EN_J', 'CHG_EN_N', 'CNT_MR', 'CS_OK', 'CS_SRC', 'DUMP_GATE1', 'DUMP_GATE1_DRV', 'DUMP_GATE4', 'DUMP_GATE4_DRV', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'ISO_15V', 'ISO_GND', 'NEED_OK', 'PRE_N', 'Q_WD', 'RUN', 'SEL1', 'SEL2', 'SEL3', 'SEL4', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VREF_OVP', 'VSET', 'VTH_CS', 'WD_C', 'WD_EXP', 'WD_RC', 'ZCD_REF']  unroutable ['VDIV1', 'VDIV2', 'VDIV4']
+iter 8: pres 16.3  conflicts 37 ['BOOST_GATE', 'BOOST_IN', 'CHG_DONE', 'CHG_DONE_J', 'CHG_EN', 'CHG_EN_J', 'CHG_EN_N', 'CNT_MR', 'CNT_Q5', 'CS_OK', 'CS_SRC', 'DUMP_GATE4_DRV', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'ISO_15V', 'ISO_GND', 'NEED_OK', 'PRE_N', 'Q_WD', 'RUN', 'SEL1', 'SEL2', 'SEL3', 'SEL4', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VTH_CS', 'WD_C', 'WD_EXP', 'WD_RC', 'ZCD_REF']  unroutable ['VDIV1', 'VDIV2', 'VDIV4']
+iter 9: pres 21.2  conflicts 33 ['BOOST_IN', 'CHG_DONE', 'CHG_DONE_J', 'CHG_EN', 'CHG_EN_J', 'CHG_EN_N', 'CNT_MR', 'CNT_Q5', 'CS_OK', 'CS_SRC', 'DUMP_GATE4_DRV', 'DUMP_GATE5', 'FULL', 'ISO_15V', 'ISO_GND', 'NEED_OK', 'PRE_N', 'Q_WD', 'RUN', 'SEL1', 'SEL2', 'SEL3', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VTH_CS', 'WD_EXP', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV1', 'VDIV2', 'VDIV4']
+iter 10: pres 27.6  conflicts 30 ['BOOST_IN', 'CHG_DONE', 'CHG_EN', 'CHG_EN_J', 'CHG_EN_N', 'CNT_MR', 'CS_OK', 'CS_SRC', 'DUMP_GATE1_DRV', 'DUMP_GATE4_DRV', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'ISO_GND', 'NEED_OK', 'PRE_N', 'Q_WD', 'RUN', 'SEL1', 'SEL3', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VTH_CS', 'WD_EXP', 'ZCD_REF']  unroutable ['VDIV1', 'VDIV2', 'VDIV4']
+iter 11: pres 35.8  conflicts 36 ['BOOST_IN', 'CHG_DONE', 'CHG_DONE_J', 'CHG_EN', 'CHG_EN_J', 'CHG_EN_N', 'CNT_MR', 'CNT_Q5', 'CS_OK', 'CS_SRC', 'DUMP_GATE1_DRV', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'ISO_15V', 'ISO_GND', 'NEED_OK', 'PRE_N', 'Q_WD', 'RUN', 'SEL1', 'SEL2', 'SEL3', 'SEL5', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VDIV_OVP', 'VREF_OVP', 'VSET', 'VTH_CS', 'WD_C', 'WD_EXP', 'ZCD_DET']  unroutable ['VDIV1', 'VDIV2', 'VDIV4']
+iter 12: pres 46.6  conflicts 34 ['BOOST_GATE', 'BOOST_IN', 'CHG_DONE', 'CHG_DONE_J', 'CHG_EN', 'CHG_EN_J', 'CHG_EN_N', 'CNT_MR', 'CS_OK', 'CS_SRC', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'ISO_15V', 'ISO_GND', 'NEED_OK', 'PRE_N', 'Q_WD', 'RUN', 'SEL2', 'SEL3', 'SEL4', 'SEL5', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VDIV_OVP', 'VTH_CS', 'WD_C', 'WD_EXP', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV1', 'VDIV2', 'VDIV4']
+iter 13: pres 60.6  conflicts 34 ['BOOST_GATE', 'BOOST_IN', 'CHG_DONE', 'CHG_DONE_J', 'CHG_EN', 'CHG_EN_N', 'CNT_MR', 'CS_OK', 'CS_SRC', 'DUMP_GATE1', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'ISO_15V', 'ISO_GND', 'NEED_OK', 'PRE_N', 'Q_WD', 'RUN', 'SEL2', 'SEL3', 'SEL4', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VTH_CS', 'WD_C', 'WD_EXP', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV1', 'VDIV2', 'VDIV4']
+iter 14: pres 78.7  conflicts 36 ['BOOST_GATE', 'BOOST_IN', 'CHG_DONE', 'CHG_EN', 'CHG_EN_J', 'CHG_EN_N', 'CNT_MR', 'CNT_Q5', 'CS_OK', 'CS_SRC', 'DUMP_GATE4', 'DUMP_GATE4_DRV', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'ISO_15V', 'ISO_GND', 'NEED_OK', 'PRE_N', 'Q_WD', 'RUN', 'SEL2', 'SEL3', 'SEL4', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VTH_CS', 'WD_C', 'WD_EXP', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV1', 'VDIV2', 'VDIV4']
+iter 15: pres 102.4  conflicts 34 ['BOOST_GATE', 'BOOST_IN', 'CHG_DONE', 'CHG_DONE_J', 'CHG_EN', 'CHG_EN_J', 'CHG_EN_N', 'CNT_MR', 'CS_OK', 'CS_SRC', 'DUMP_GATE4', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'ISO_15V', 'ISO_GND', 'NEED_OK', 'PRE_N', 'Q_WD', 'RUN', 'SEL2', 'SEL3', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VTH_CS', 'WD_C', 'WD_EXP', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV1', 'VDIV2', 'VDIV4']
+iter 16: pres 133.1  conflicts 32 ['BOOST_IN', 'CHG_DONE', 'CHG_EN', 'CHG_EN_J', 'CHG_EN_N', 'CNT_MR', 'CS_OK', 'DUMP_GATE4', 'DUMP_GATE4_DRV', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'ISO_15V', 'ISO_GND', 'PRE_N', 'Q_WD', 'RUN', 'SEL1', 'SEL2', 'SEL3', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VTH_CS', 'WD_C', 'WD_EXP', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV1', 'VDIV2', 'VDIV4']
+iter 17: pres 173.0  conflicts 31 ['BOOST_IN', 'CHG_DONE', 'CHG_EN', 'CHG_EN_N', 'CNT_MR', 'CS_OK', 'CS_SRC', 'DUMP_GATE1', 'DUMP_GATE3_DRV', 'DUMP_GATE4', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'ISO_15V', 'ISO_GND', 'NEED_OK', 'PRE_N', 'Q_WD', 'RUN', 'SEL3', 'SEL4', 'SEL5', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VTH_CS', 'WD_C', 'WD_EXP', 'ZCD_DET']  unroutable ['VDIV1', 'VDIV2', 'VDIV4']
+iter 18: pres 224.9  conflicts 30 ['BOOST_GATE', 'CHG_DONE', 'CHG_EN', 'CHG_EN_N', 'CNT_MR', 'CNT_Q5', 'CS_OK', 'CS_SRC', 'DUMP_GATE4', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'ISO_15V', 'ISO_GND', 'PRE_N', 'Q_WD', 'RUN', 'SEL3', 'SEL4', 'SEL5', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VTH_CS', 'WD_C', 'WD_EXP', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV1', 'VDIV2', 'VDIV4']
+iter 19: pres 292.4  conflicts 35 ['BOOST_GATE', 'BOOST_IN', 'CHG_DONE', 'CHG_DONE_J', 'CHG_EN', 'CHG_EN_J', 'CHG_EN_N', 'CNT_MR', 'CNT_Q5', 'CS_OK', 'CS_SRC', 'DUMP_GATE4', 'DUMP_GATE4_DRV', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'ISO_15V', 'ISO_GND', 'PRE_N', 'Q_WD', 'RUN', 'SEL3', 'SEL4', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VTH_CS', 'WD_C', 'WD_EXP', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV1', 'VDIV2', 'VDIV4']
+iter 20: pres 380.1  conflicts 34 ['BOOST_GATE', 'BOOST_IN', 'CHG_DONE', 'CHG_DONE_J', 'CHG_EN_J', 'CHG_EN_N', 'CNT_MR', 'CNT_Q5', 'CS_OK', 'CS_SRC', 'DUMP_GATE4_DRV', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'ISO_15V', 'ISO_GND', 'NEED_OK', 'PRE_N', 'Q_WD', 'RUN', 'SEL3', 'SEL4', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VTH_CS', 'WD_C', 'WD_EXP', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV1', 'VDIV2', 'VDIV4']
+iter 21: pres 494.1  conflicts 33 ['BOOST_IN', 'CHG_DONE', 'CHG_DONE_J', 'CHG_EN', 'CHG_EN_J', 'CHG_EN_N', 'CNT_MR', 'CNT_Q5', 'CS_OK', 'CS_SRC', 'DUMP_GATE4_DRV', 'DUMP_GATE5', 'FULL', 'ISO_15V', 'ISO_GND', 'NEED_OK', 'PRE_N', 'Q_WD', 'RUN', 'SEL3', 'SEL4', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VTH_CS', 'WD_C', 'WD_EXP', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV1', 'VDIV2', 'VDIV4']
+iter 22: pres 642.4  conflicts 33 ['BOOST_GATE', 'BOOST_IN', 'CHG_DONE', 'CHG_EN', 'CHG_EN_N', 'CNT_MR', 'CS_OK', 'CS_SRC', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'ISO_15V', 'ISO_GND', 'NEED_OK', 'PRE_N', 'Q_WD', 'RUN', 'SEL2', 'SEL3', 'SEL4', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VTH_CS', 'WD_C', 'WD_EXP', 'WD_RC', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV1', 'VDIV2', 'VDIV4']
+iter 23: pres 835.1  conflicts 39 ['BOOST_GATE', 'BOOST_IN', 'CHG_DONE', 'CHG_DONE_J', 'CHG_EN', 'CHG_EN_N', 'CNT_MR', 'CNT_Q5', 'CS_OK', 'CS_SRC', 'DUMP_GATE1_DRV', 'DUMP_GATE4_DRV', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'ISO_15V', 'ISO_GND', 'NEED_OK', 'PRE_N', 'Q_WD', 'RUN', 'SEL2', 'SEL3', 'SEL4', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VREF_OVP', 'VSET', 'VTH_CS', 'WD_C', 'WD_EXP', 'WD_RC', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV1', 'VDIV2', 'VDIV4']
+iter 24: pres 1085.6  conflicts 40 ['BOOST_GATE', 'BOOST_IN', 'CHG_DONE', 'CHG_DONE_J', 'CHG_EN', 'CHG_EN_J', 'CHG_EN_N', 'CNT_MR', 'CNT_Q5', 'CS_OK', 'CS_SRC', 'DUMP_GATE1', 'DUMP_GATE1_DRV', 'DUMP_GATE3_DRV', 'DUMP_GATE4_DRV', 'DUMP_GATE5', 'DUMP_GATE5_DRV', 'FULL', 'ISO_15V', 'ISO_GND', 'NEED_OK', 'PRE_N', 'Q_WD', 'RUN', 'SEL3', 'SEL4', 'SEL5', 'SW_SENSE', 'TB_3V3', 'TRIG', 'TRIG_J', 'TRIG_N', 'VCS', 'VREF_OVP', 'VSET', 'VTH_CS', 'WD_C', 'WD_EXP', 'ZCD_DET', 'ZCD_REF']  unroutable ['VDIV1', 'VDIV2', 'VDIV4']
+plateau: stopping
+  clean-up DUMP_GATE3_DRV left open
+  clean-up BOOST_GATE left open
+  clean-up DUMP_GATE4_DRV left open
+  clean-up CHG_DONE left open
+  clean-up CHG_EN_N left open
+  clean-up CHG_EN_J left open
+  clean-up DUMP_GATE1_DRV ok
+  clean-up SEL5 left open
+  clean-up RUN left open
+  clean-up CS_OK left open
+  clean-up WD_C left open
+  clean-up SEL4 left open
+  clean-up TRIG_J left open
+  clean-up CHG_EN left open
+  clean-up ZCD_DET left open
+  clean-up CS_SRC ok
+  clean-up CNT_MR left open
+  clean-up SW_SENSE left open
+  clean-up DUMP_GATE5_DRV left open
+  clean-up CNT_Q5 left open
+  clean-up DUMP_GATE5 left open
+  clean-up SEL3 ok
+  clean-up BOOST_IN left open
+  clean-up TRIG left open
+  clean-up Q_WD left open
+  clean-up VSET ok
+  clean-up WD_EXP left open
+  clean-up CHG_DONE_J left open
+  clean-up TRIG_N ok
+  clean-up ZCD_REF left open
+  clean-up VCS ok
+  clean-up FULL ok
+  clean-up ISO_15V ok
+  clean-up NEED_OK ok
+  clean-up TB_3V3 left open
+  clean-up ISO_GND ok
+still open: ['DUMP_GATE3_DRV', 'DUMP_GATE5_DRV', 'DUMP_GATE4_DRV', 'TRIG_J', 'CHG_EN_J', 'CHG_DONE_J', 'Q_WD', 'WD_C', 'CNT_Q5', 'CHG_EN_N', 'CNT_MR', 'WD_EXP', 'CHG_DONE', 'CS_OK', 'DUMP_GATE5', 'SEL4', 'BOOST_GATE', 'SEL5', 'BOOST_IN', 'SW_SENSE', 'RUN', 'ZCD_DET', 'VDIV2', 'ZCD_REF', 'CHG_EN', 'VDIV4', 'VDIV1', 'TRIG', 'TB_3V3']  conflicts: ['ISO_GND']
+EXIT 0

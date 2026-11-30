@@ -1,0 +1,1 @@
+min copper spacing across the barrier (mm, conservative): {'F.Cu': 3.8, 'B.Cu': 3.8}

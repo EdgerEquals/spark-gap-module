@@ -1,0 +1,113 @@
+"""Half-section (XZ plane) of the build-1 stack from the CAD parts plus simple placeholder solids.
+Draws to section.png / section.svg with key dimensions. Status: Recommended layout, Derived numbers."""
+import sys, math
+import cadquery as cq
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from matplotlib.patches import Polygon as MPoly
+sys.path.insert(0, "/home/claude/sg"); sys.path.insert(0, "/home/claude/sg/cad")
+import frame as F
+import carrier as C
+
+def ring(od, idd, z0, h):
+    w = cq.Workplane("XY").circle(od / 2)
+    if idd:
+        w = w.circle(idd / 2)
+    return w.extrude(h).translate((0, 0, z0))
+
+# placeholder solids for the parts not modelled yet
+glass = ring(F.TUBE_OD, F.TUBE_ID_NOM, F.Z_TUBE_BOT, F.TUBE_L)
+barrier = ring(F.PLATE_OD, 0, F.Z_BARRIER_BOT, F.BARRIER_T)
+top_plate = ring(F.PLATE_OD, F.SEAT_OD, F.Z_TOP_PLATE_BOT, F.TOP_PLATE_T)
+gasket_lo = ring(F.TUBE_OD + 1, F.TUBE_ID_NOM + 0.6, F.Z_BARRIER_TOP, F.GASKET_T)
+gasket_hi = ring(F.TUBE_OD + 1, F.TUBE_ID_NOM + 0.6, F.Z_TUBE_TOP, F.GASKET_T)
+ptfe = ring(F.INNER_HUB_D, 3.4, F.Z_BARRIER_TOP, F.PTFE_WASHER_T)
+mag_out = ring(F.MAG_D, 0, F.Z_OUTER_MAG_TOP - F.MAG_T, F.MAG_T)
+mag_in = ring(F.MAG_D, 0, F.Z_INNER_MAG_BOT, F.MAG_T)
+screw = C.diff_screw(0)
+ins_m3 = ring(C.M3_INSERT_D + 0.4, 3.0, C.BRIDGE_BOT + 0.15, C.M3_INSERT_L)
+ins_m2 = ring(C.INSERT_D + 0.4, 2.0, C.Z_CARRIER_BOT + 0.5, C.INSERT_L)
+pcb = ring(2 * F.PCB_R, 0, -F.PCB_T, F.PCB_T)
+# cylinder: wall + flange + top collar (bore 20, inserts on the 38 mm circle)
+cyl = (ring(F.CYL_OD, F.CYL_ID, 0, F.CYL_H - F.COLLAR_T)
+       .union(ring(F.CYL_FLANGE_OD, F.CYL_OD - 0.01, 0, F.CYL_FLANGE_T))
+       .union(ring(F.CYL_OD, F.COLLAR_BORE_D, F.CYL_H - F.COLLAR_T, F.COLLAR_T)))
+# motor (offset body) and standoffs
+motor = cq.Workplane("XY").circle(F.MOT_BODY_D / 2).extrude(F.MOT_BODY_H).translate((0, -F.MOT_SHAFT_OFFSET, 1.0))
+shaft = ring(F.MOT_SHAFT_D, 0, F.Z_MOTOR_FACE, F.MOT_SHAFT_ABOVE_FACE)
+bolt = ring(3.0, 0, F.Z_BARRIER_BOT - 6.0, F.Z_TOP_PLATE_TOP - F.Z_BARRIER_BOT + 6.0 + 2.0).translate((F.GLASS_CLAMP_R, 0, 0))
+insert = ring(4.6, 3.0, F.CYL_H - 6.0, 5.7).translate((F.GLASS_CLAMP_R, 0, 0))
+PIN_TIP_Z = C.CONE_APEX - 0.4          # recessed 0.4 mm into the apex bore, 0.55 mm above the cone's flat
+pin = ring(F.TRIG_PIN_D, 0, PIN_TIP_Z, 8.0)
+
+ITEMS = [
+    ("PCB (FR-4)", pcb, "#2e7d32"), ("cylinder (printed)", cyl, "#b0bec5"), ("28BYJ-48", motor, "#9e9e9e"),
+    ("shaft", shaft, "#616161"), ("outer hub", C.outer_hub(), "#ffcc80"), ("magnets (diametric)", mag_out, "#d32f2f"),
+    ("", mag_in, "#d32f2f"), ("barrier 1.5 brass", barrier, "#c9a227"), ("PTFE washer", ptfe, "#eeeeee"),
+    ("inner hub", C.inner_hub(), "#ffcc80"), ("differential screw 0.5/0.4", screw, "#546e7a"), ("brass inserts M3 / M2", ins_m3, "#c9a227"), ("", ins_m2, "#c9a227"), ("guide sleeve", C.guide_sleeve(), "#90caf9"),
+    ("carrier", C.carrier(), "#ffe082"), ("cone (brass)", C.cone(), "#c9a227"), ("glass 25x50", glass, "#b3e5fc"),
+    ("gaskets", gasket_lo, "#455a64"), ("", gasket_hi, "#455a64"), ("top plate 3.2 FR-4", top_plate, "#2e7d32"),
+    ("seat (brass)", C.seat(), "#c9a227"), ("W trigger pin", pin, "#212121"), ("M3 clamp bolt", bolt, "#546e7a"),
+    ("heat-set insert", insert, "#c9a227"),
+]
+
+def section_polys(shape):
+    """Intersect with a thin slab at y = 0 and return XZ outlines of the cut faces."""
+    slab = cq.Workplane("XY").box(400, 0.02, 400).translate((0, 0, 50))
+    cut = shape.intersect(slab)
+    polys = []
+    for f in cut.faces("|Y").vals():          # faces normal to Y
+        if f.Center().y < 0:
+            continue
+        from OCP.BRepTools import BRepTools_WireExplorer
+        from OCP.BRepAdaptor import BRepAdaptor_Curve
+        from OCP.TopAbs import TopAbs_REVERSED
+        pts = []
+        ex = BRepTools_WireExplorer(f.outerWire().wrapped)
+        while ex.More():
+            e = ex.Current(); c = BRepAdaptor_Curve(e)
+            t0, t1 = c.FirstParameter(), c.LastParameter()
+            if e.Orientation() == TopAbs_REVERSED:
+                t0, t1 = t1, t0
+            n = 1 if c.GetType() == 0 else 24          # 0 = GeomAbs_Line
+            for k in range(n + 1):
+                p = c.Value(t0 + (t1 - t0) * k / n); pts.append((p.X(), p.Z()))
+            ex.Next()
+        polys.append(pts)
+    return polys
+
+fig, ax = plt.subplots(figsize=(10, 14))
+legend = []
+for label, shp, col in ITEMS:
+    for pts in section_polys(shp):
+        ax.add_patch(MPoly(pts, closed=True, facecolor=col, edgecolor="#222", lw=0.4, alpha=0.95))
+    if label:
+        legend.append(plt.Rectangle((0, 0), 1, 1, fc=col, ec="#222", lw=0.4, label=label))
+ax.set_xlim(-40, 40); ax.set_ylim(-4, 95); ax.set_aspect("equal")
+ax.axvline(0, color="#999", lw=0.5, ls="-.")
+def dim(z, text):
+    ax.annotate(text, xy=(-36.5, z), fontsize=7.5, va="center", color="#333")
+    ax.plot([-27, -24], [z, z], color="#666", lw=0.5)
+for z, t in [(0, "z 0  PCB top"), (F.Z_MOTOR_FACE, f"z {F.Z_MOTOR_FACE:.0f}  motor face (20 mm standoffs)"),
+             (F.Z_BARRIER_BOT, f"z {F.Z_BARRIER_BOT:.1f}  barrier (2.5 mm magnet face gap)"),
+             (C.Z_HUB_TOP, f"z {C.Z_HUB_TOP:.0f}  hub spline tower top"), (C.BRIDGE_BOT, f"z {C.BRIDGE_BOT:.1f}  fixed-nut bridge (M3 x 0.5)"),
+             (C.Z_CARRIER_BOT, f"z {C.Z_CARRIER_BOT:.1f}  carrier bottom (M2 x 0.4)"),
+             (C.SLEEVE_TOP, f"z {C.SLEEVE_TOP:.0f}  sleeve top"), (F.Z_SEAT_FACE, f"z {F.Z_SEAT_FACE:.1f}  seat face"),
+             (F.Z_TOP_PLATE_TOP, f"z {F.Z_TOP_PLATE_TOP:.1f}  top plate")]:
+    dim(z, t)
+ax.set_title("Spark Gap Module build 1: half-section on the motor axis plane (y = 0)\n"
+             "Recommended layout, Derived dimensions, Claude 2026-11-09. Items marked CONFIRM in frame.py are unmeasured.",
+             fontsize=9)
+ax.legend(handles=legend, loc="upper right", fontsize=7, frameon=True)
+ax.set_xlabel("x (mm)"); ax.set_ylabel("z (mm)")
+plt.tight_layout()
+plt.savefig("section.png", dpi=160); plt.savefig("section.svg")
+# whole-stack STEP for viewing
+asm = cq.Assembly(name="spark_gap_build1")
+for i, (label, shp, col) in enumerate(ITEMS):
+    asm.add(shp, name=f"{i:02d}_{(label or 'part').replace(' ', '_')}", color=cq.Color(col))
+asm.save("out/assembly_build1_stack.step")
+ov = pin.intersect(C.cone()).vals()
+print("pin/cone overlap:", ov[0].Volume() if ov else 0.0)
+print("ok")

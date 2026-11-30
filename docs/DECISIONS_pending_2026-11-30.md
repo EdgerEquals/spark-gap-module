@@ -15,3 +15,8 @@ Positions record (Claude):
 **Folded into spec file revision 16 (2026-11-30, 14:50), with the 13:18 "Y".**
 - 2026-11-30 14:44 / 14:48 (J5 PH-8): filed directly in spec file revision 17.
 - 2026-11-30 15:07 / 15:27 (lead length, quantities): filed directly in spec file revision 18.
+
+## To fold into the next spec revision (after file revision 18)
+- 2026-11-30 16:18 "Y" (answering "Shall I draft it in your Gmail for you to read before anything is sent?"): quote request drafted to service@pcbway.com with `SparkGap_build1_PCBWay-order_2026-11-29.zip` (1,022,137 bytes) attached; 5 PCBs of each, 2 assembled of each, the price for 1 assembled asked for comparison.
+- 2026-11-30 16:25 "House is sold so will need to update shipping addy before paying but that addy is fine for now": the quote goes to Manning Road; the new address goes to PCBWay before paying (order note §5, Open).
+- 2026-11-30 18:49 "Y" (answering "Shall I send the quote request to PCBWay now?"): sent 18:50 AWST from Danny's Gmail (message 1a22c13c96f3bc13). Not an order; nothing paid.

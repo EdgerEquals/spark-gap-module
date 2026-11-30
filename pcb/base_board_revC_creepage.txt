@@ -1,0 +1,6 @@
+F.Cu  seat side to GND side      3.800 mm
+F.Cu  seat side to USB island    42.700 mm
+F.Cu  USB island to GND side     3.000 mm
+B.Cu  seat side to GND side      3.800 mm
+B.Cu  seat side to USB island    42.700 mm
+B.Cu  USB island to GND side     3.400 mm

@@ -13,3 +13,4 @@ Positions record (Claude):
 | 2026-11-30 12:58 | "It's done. Grok did it" | Danny (through Grok) created the public repo `EdgerEquals/spark-gap-module`. Claude pushed the project to it: commit 79621c2 on `main`, 409 files. Not in the repo: tools/ (the Freerouting jar), Danny's uploads, and the package zips. No licence was chosen, so all rights are reserved. |
 
 **Folded into spec file revision 16 (2026-11-30, 14:50), with the 13:18 "Y".**
+- 2026-11-30 14:44 / 14:48 (J5 PH-8): filed directly in spec file revision 17.

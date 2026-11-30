@@ -83,7 +83,8 @@ NUDGE = {"D1": (0.0, 1.0), "D2": (0.0, 1.0)}
 PLACE = {}
 PLACE.update({
     # moved RevB parts
-    "J5": (68.0, 28.0, 0, "F"),            # 8-way now (pins 7, 8 to U10), 3 mm above RevB's place
+    "J5": (66.25, 28.0, 0, "F"),           # 8-way (pins 7, 8 to U10), 3 mm above RevB's place; JST PH since 2026-11-30
+                                           # (was XH at 68.0: pin 1 kept where it was, 159.25 / 71.475 on the board)
     "R15": (66.6, 19.4, 90, "F"),
     "C14": (79.6, 22.4, 0, "F"), "C15": (84.2, 22.6, 90, "F"),   # above the MGJ6's output pins
     "TP3": (69.5, 22.6, 0, "F"), "TP4": (72.5, 22.6, 0, "F"),

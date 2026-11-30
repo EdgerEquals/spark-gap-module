@@ -10,7 +10,8 @@ other changes", and his choice "Both, plus USB-C" for standalone triggering:
   * Internal trigger: TIM1_CH4 (PA11) ORed with the TRIGGER input ahead of the one-shot (U9 74LVC1G32). PA6 (TIM3_CH1)
     now counts the one-shot output, so it counts every trigger sent, outside or internal.
   * Trigger-board link: a second 5 kVrms isolator, Si8642BD (2 forward, 2 back), beside U8, carries USART3
-    (PB8 TX -> CMD, PB9 RX <- DATA) to the trigger board's own microcontroller. J5 becomes an 8-way JST XH.
+    (PB8 TX -> CMD, PB9 RX <- DATA) to the trigger board's own microcontroller. J5 becomes an 8-way JST PH
+    (2026-11-30, Danny 14:48 "Y": the same housing as the trigger board's J1 at both ends of the lead; it was XH).
   * Arc current: J8 (XH-2) for a current transformer on the M5 OUT cable, 10 R burden, clamp, comparator U14A ->
     TIM2_CH1 (PA15).
   * Arc light: U15 Broadcom HFBR-2526ETZ plastic-fibre receiver (PIN + transimpedance, 5 V from U16), AC coupled into
@@ -126,8 +127,8 @@ J4[1] += v3; J4[2] += sense_raw; J4[3] += gnd
 
 cmd_iso, data_iso = Net("CMD_ISO"), Net("DATA_ISO")
 J5 = Part("Connector_Generic", "Conn_01x08", ref="J5",
-          footprint="Connector_JST:JST_XH_B8B-XH-A_1x08_P2.50mm_Vertical", value="TRIG_BOARD_ISO")
-J5.MPN = "JST B8B-XH-A"
+          footprint="Connector_JST:JST_PH_B8B-PH-K_1x08_P2.00mm_Vertical", value="TRIG_BOARD_ISO")
+J5.MPN = "JST B8B-PH-K-S"
 J5[1] += iso15; J5[2] += iso_gnd; J5[3] += t_iso; J5[4] += en_iso; J5[5] += pwm_iso; J5[6] += done_iso
 J5[7] += cmd_iso; J5[8] += data_iso
 

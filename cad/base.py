@@ -1,6 +1,7 @@
 """Spark Gap Module, build 1: PRINTED BASE under the base board. CadQuery solid, checks, dimensioned sheet. Claude, 2026-11-26.
 File revision 2 (2026-11-29): for base board RevC (recess and pockets from the wider board; the tab-cover inserts move out
 to y +/-44.5). The outside of the base does not change.
+File revision 3 (2026-11-30): J5's pocket follows the board's J5, now a JST PH-8 (Danny 14:48 "Y"); nothing else changes.
 
     python3 base.py  ->  out/printed_base.step / .stl, printed_base_sheet.png / .pdf
 
@@ -151,7 +152,7 @@ def sheet(s, vol, ck):
     nx = fig.add_axes([0.65, 0.03, 0.34, 0.92]); nx.axis("off")
     notes = [
         "SPARK GAP MODULE  build 1   PRINTED BASE   1 off",
-        "File revision 2 (2026-11-29): base board RevC; outside unchanged.",
+        "File revision 3 (2026-11-30): J5 pocket for the PH-8; outside unchanged.",
         "Material: ASA or PETG; 0.2 mm layers, 3 perimeters, 4 top and",
         f"  bottom layers, 15 % gyroid. Volume {vol / 1000:.0f} cm³ solid.",
         "Print it bottom face down; the counterbores and insert holes",
@@ -188,7 +189,7 @@ def sheet(s, vol, ck):
         "Files: printed_base.step / .stl from cad/base.py; pockets and",
         "  holes from pcb/export_base_pockets.py (base_board_revC),",
         "  all other numbers from frame.py. Status: Recommended",
-        "  (Claude, 2026-11-26; revision 2 2026-11-29); nothing measured.",
+        "  (Claude, 2026-11-26; revisions 2026-11-29, -30); nothing measured.",
     ]
     for i, line in enumerate(notes):
         nx.text(0, 1 - i * 0.0222, line, fontsize=8.0, weight="bold" if i == 0 else "normal", va="top")

@@ -2,7 +2,7 @@
 
 **Status: Recommended (Claude's design), with Derived numbers. Nothing measured. Not ordered: the PCBWay order is on hold until both boards are right (Danny, 2026-11-29 20:24).**
 
-Filed by Claude (Drive-connected room, Spark Gap thread), 2026-11-30. Spec of record: `00_SPEC_build1_rev1_2026-11-09.md` (file revision 10). RevB's note, `note_build1-base-board-revB_2026-11-25.md`, stays as the record of RevB; RevC replaces RevB for ordering.
+Filed by Claude (Drive-connected room, Spark Gap thread), 2026-11-30. Spec of record: `00_SPEC_build1_rev1_2026-11-09.md` (file revision 17). **File revision 1 (2026-11-30, 15:10 AWST):** J5 is now an 8-way JST PH, the same housing as the trigger board's J1, after Danny's "Y" at 14:48 (§1, §2, §3, §5). The printed base (file revision 3) and the tab cover (file revision 2) follow it. File revision 0 is in Archive as `note_build1-base-board-revC_2026-11-29_rev0.md`. RevB's note, `note_build1-base-board-revB_2026-11-25.md`, stays as the record of RevB; RevC replaces RevB for ordering.
 
 ## 1. Why (Danny's words, AWST, 2026-11-29)
 
@@ -11,6 +11,7 @@ Filed by Claude (Drive-connected room, Spark Gap thread), 2026-11-30. Spec of re
 - 20:24 "I want he best outcome, fine to hold sending until we have it all right."
 - 20:46 "Fibre if it's a better solution?"; 20:48 "Y", then "And the other changes"
 - His choice of standalone triggering: "Both, plus USB-C (Recommended)". That means the module's own trigger rate plus outside pulses, with USB-C for settings and the log.
+- 2026-11-30 14:44 "I think I want them the same. Is it much work?", then 14:48 "Y" (answering "Go ahead with PH on both ends?"): **J5 becomes an 8-way JST PH**, so both ends of the lead to the trigger board take the same housing.
 
 ## 2. What changed from RevB (netlist: `pcb/gen_base_board_revC.py`)
 
@@ -23,7 +24,7 @@ Filed by Claude (Drive-connected room, Spark Gap thread), 2026-11-30. Spec of re
 - **Trigger-board link:**
   - A second 5 kVrms isolator, U10 Si8642BD (2 forward / 2 back), beside U8.
   - It carries USART3: PB8 TX → CMD, PB9 RX ← DATA.
-  - J5 becomes an 8-way JST XH (B8B-XH-A).
+  - J5 becomes an 8-way JST PH (B8B-PH-K-S), the same as the trigger board's J1 (since 2026-11-30; it was an 8-way XH, B8B-XH-A).
 - **Arc current:**
   - J8 (JST XH-2) takes a current transformer on the M5 OUT cable.
   - Signal chain: 10 Ω burden, 100 Ω, BAV99 clamp, then comparator U14A (TLV3202) at 0.21 V → TIM2_CH1 (PA15).
@@ -46,7 +47,7 @@ Filed by Claude (Drive-connected room, Spark Gap thread), 2026-11-30. Spec of re
 - **Every RevB part keeps its RevB place**, taken from the routed RevB board. Exceptions:
   - C16 and C17 swapped, so U7 pin 3 can get out.
   - D1 and D2 moved 1 mm in y.
-  - J5 back near its RevB place (y 28).
+  - J5 back near its RevB place (y 28). Since 2026-11-30 it is a PH-8 with pin 1 where the XH's pin 1 was. J5's nets inside a box round it were taken up and joined again by `maze_route.py`; no other copper moved (`pcb/base_revC_work/j5_ph.sh`).
 - **Tab widened (Recommended, told to Danny on 2026-11-29):**
   - y −40 … +40, from x 20; it was −29 … +29.8.
   - The board's outer box goes from 125 × 72 to 125 × 80. The new parts would not fit otherwise.
@@ -73,7 +74,7 @@ Filed by Claude (Drive-connected room, Spark Gap thread), 2026-11-30. Spec of re
   - J8 is marked CT (0.8 mm text).
   - Danny's Chronicles vignette is on the bottom silkscreen in the copper patch he marked. The pour is allowed under it, so it prints on copper, not bare laminate.
 
-## 4. Checks (Established from the files, 2026-11-29)
+## 4. Checks (Established from the files, 2026-11-29; run again 2026-11-30 after the J5 change, with the same results)
 
 - **KiCad DRC** (`base_board_revC_drc.rpt`): 124 items.
   - 118 library-footprint notices (KiCad's own libraries)
@@ -97,8 +98,9 @@ Filed by Claude (Drive-connected room, Spark Gap thread), 2026-11-30. Spec of re
 
 ## 5. Harness
 
-- Base J5 is an 8-way JST **XH** (2.5 mm). The trigger board's J1 is now an 8-way JST **PH** (2.0 mm), so the lead has different housings at its two ends.
-- The base board could change to PH as well if Danny wants matching ends (Open; it would change J5's footprint and its cover cut-out).
+- Both ends of the lead are 8-way JST PH (2.0 mm): base J5 and trigger J1 (Danny 2026-11-30 14:48).
+- JST's PH datasheet gives 2 A per contact on AWG 24 wire and 100 V. The lead's heaviest load is the 15 V feed to the trigger board's charger: 2.66 W / 15 V ≈ 0.18 A (Derived), plus the trigger board's logic. Its contacts are all within 15 V of each other.
+- Still to choose (Open): the lead's length and wire. The housings are PHR-8 at both ends.
 
 ## 6. Files (Drive: `build1_drawings_2026-11-09/`)
 
@@ -107,7 +109,7 @@ Filed by Claude (Drive-connected room, Spark Gap thread), 2026-11-30. Spec of re
   - netlist, BOM (with Datasheet column) and CPL
   - Gerbers and drills (`fab_base_revC/`), DRC report, renders
   - the scripts that made them
-- `SparkGap_build1_PCBWay-order_2026-11-29.zip`: base board RevC's order package (Gerbers zip, PCBWay BOM with datasheets, centroid, assembly PDFs). The trigger board's will be added when it is finished.
+- `SparkGap_build1_PCBWay-order_2026-11-29.zip`: both RevC boards' order packages (Gerbers zip, PCBWay BOM with datasheets, centroid, assembly PDFs) and the order note `note_build1-pcbway-order_2026-11-29.md`.
 
 ## 7. Open
 
@@ -118,5 +120,5 @@ Filed by Claude (Drive-connected room, Spark Gap thread), 2026-11-30. Spec of re
   - trigger-link protocol
   - the internal trigger rate setting
   - the gap-management loop (see `note_build1-gap-feedback-proposal_2026-11-30.md`)
-- Matching harness housings (§5).
-- The tab cover and printed base have been redrawn for RevC: the tab cover is at file revision 1, the base at file revision 2, with the cover inserts at y ±44.5.
+- The lead between the boards: length, wire, crimping (§5).
+- The tab cover and printed base have been redrawn for RevC: the base at file revision 3 (cover inserts at y ±44.5; J5's pocket for the PH since 2026-11-30), the tab cover at file revision 2 (J5's cut-out for the PH).

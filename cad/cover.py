@@ -2,6 +2,7 @@
 File revision 1 (2026-11-29): for base board RevC (tab y -40..+40); cut-outs added for J8 (CT lead), J9 (USB-C) and U15
 (fibre receiver, its port over the edge); four posts; the deck label reads SEAT (the isolated side sits at the seat's
 potential; revision 0 wrongly said BUSBAR).
+File revision 2 (2026-11-30): J5's cut-out follows the board's J5, now a JST PH-8 (Danny 14:48 "Y").
 
     python3 cover.py  ->  out/tab_cover.step / .stl, tab_cover_sheet.png / .pdf
 
@@ -153,7 +154,7 @@ def sheet(s, vol, ck):
     notes = [
         "SPARK GAP MODULE  build 1   TAB COVER   1 off",
         "Danny 2026-11-26 08:41: \"Cover\". Design: Claude (Recommended).",
-        "File revision 1 (2026-11-29): base board RevC.",
+        "File revision 2 (2026-11-30): J5 cut-out for the JST PH-8.",
         "",
         "Material: ASA or PETG; 0.2 mm layers, 3 perimeters, 30 % infill.",
         f"  Volume {vol / 1000:.1f} cm³. Print it deck-top face DOWN: no supports.",
@@ -171,7 +172,7 @@ def sheet(s, vol, ck):
         "  0.5 mm into the deck over the isolated side.",
         "",
         "Fixing: 4 × M3 × 8 socket cap through the corner bosses into",
-        "  M3 × 5.7 heat-set inserts in the base top (base file revision 2).",
+        "  M3 × 5.7 heat-set inserts in the base top (base file revision 3).",
         "  They sit outside the top plate's 100 mm circle, so a screwdriver",
         "  reaches them with the stack built.",
         "",
@@ -184,7 +185,7 @@ def sheet(s, vol, ck):
         "Files: tab_cover.step / .stl from cad/cover.py; cut-outs and",
         "  posts from the board's courtyards (pcb/export_base_pockets.py),",
         "  all other numbers from frame.py. Status: Recommended",
-        "  (Claude, 2026-11-26; revision 1 2026-11-29); nothing measured.",
+        "  (Claude, 2026-11-26; revisions 2026-11-29, -30); nothing measured.",
     ]
     for i, line in enumerate(notes):
         nx.text(0, 1 - i * 0.0245, line, fontsize=8.2, weight="bold" if i == 0 else "normal", va="top")

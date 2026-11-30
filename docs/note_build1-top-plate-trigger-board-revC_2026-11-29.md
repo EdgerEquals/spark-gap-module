@@ -7,7 +7,7 @@
 - **Established from the files:** DRC, the HV spacing check and the fab outputs (§5).
 - Nothing measured.
 
-Filed by Claude (Drive-connected room, Spark Gap thread). **File revision 1 (2026-11-30, 14:40 AWST):** routing finished, checks run, fab outputs and the PCBWay package made. File revision 0 (12:30, work in progress) is in Archive as `note_build1-top-plate-trigger-board-revC_2026-11-29_rev0.md`.
+Filed by Claude (Drive-connected room, Spark Gap thread). **File revision 1 (2026-11-30, 14:40 AWST):** routing finished, checks run, fab outputs and the PCBWay package made. File revision 0 (12:30, work in progress) is in Archive as `note_build1-top-plate-trigger-board-revC_2026-11-29_rev0.md`. **File revision 2 (2026-11-30, 15:10):** the base board's J5 is now an 8-way JST PH as well, so the lead has the same housing at both ends (Danny 14:48 "Y"; §2, §7). File revision 1 is in Archive as `note_build1-top-plate-trigger-board-revC_2026-11-29_rev1.md`.
 
 RevB's note, `note_build1-top-plate-trigger-board-revB_2026-11-10.md`, stays as the record of RevB. RevC replaces RevB for ordering once it is finished. How the sensing works is in `note_build1-gap-feedback-proposal_2026-11-30.md`.
 
@@ -41,7 +41,7 @@ RevB's note, `note_build1-top-plate-trigger-board-revB_2026-11-10.md`, stays as 
     - pin 4 takes TOUCH_SW
 - **J1:** an 8-way JST PH (B8B-PH-K-S, 2.0 mm pitch), the same length as RevB's 6-way XH, and centred on RevB's J1.
   - Pins 7 and 8 are new: CMD in, DATA out.
-  - The base board's J5 is an 8-way XH, so the lead has different housings at its two ends.
+  - The base board's J5 is an 8-way PH too, since 2026-11-30 (Danny 14:48), so the lead has PHR-8 housings at both ends.
 - **BOM:** every line has its datasheet link; none missing.
 
 ## 3. Placement (`pcb/layout_trigger_board_revC.py place`)
@@ -109,6 +109,6 @@ RevB's note, `note_build1-top-plate-trigger-board-revB_2026-11-10.md`, stays as 
 ## 7. Open
 
 - Danny's go-ahead on the order and the quantities.
-- The lead between the boards: J1 here is PH-8, the base board's J5 is XH-8 (base board note §5).
+- The lead between the boards: PH-8 at both ends; its length and wire (base board note §5).
 - Firmware for U30 (programmed through TP9–TP13).
 - The 3D viewer and the parts list, updated for RevC.

@@ -18,7 +18,7 @@ The project's documents of record live in Danny's Google Drive (`Current/`). The
 
 | Folder | Contents |
 |---|---|
-| `docs/` | Snapshots of the build-1 documents: the spec (Revision 1, file revision 16); the base board, trigger board and PCBWay-order notes; the gap-feedback proposal; the decisions list (now folded into the spec) |
+| `docs/` | Snapshots of the build-1 documents: the spec (Revision 1, file revision 17); the base board, trigger board and PCBWay-order notes; the gap-feedback proposal; the decisions list (now folded into the spec) |
 | `pcb/` | Both boards, in all their revisions. Each has a KiCad 7 board and project, a SKiDL netlist script (`gen_*.py`), a layout script (`layout_*.py`), BOM (with a datasheet link on every line), CPL, DRC reports, fab outputs (`fab_*`) and checks. Also: the project's footprints (`SparkGap.pretty/`), and the grid router written for this project (`maze_route.py`, `maze_astar_nb.py`). |
 | `cad/` | CadQuery models and drawing sheets for every mechanical part: carrier, hubs, differential screw, cone and seat, barrier plate, motor housing, printed base, tab cover, gaskets, and the stack section. Exports are in `cad/out/` (STEP, STL, DXF). |
 | `viewer/` | The 3D exploded-assembly viewer: its build script, part list and model. |

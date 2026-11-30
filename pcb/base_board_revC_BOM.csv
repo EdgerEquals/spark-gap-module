@@ -18,7 +18,7 @@ J1,1,12V_IN,Connector_Molex:Molex_Micro-Fit_3.0_43045-0412_2x02_P3.00mm_Vertical
 J2,1,HOST_2x4,Connector_IDC:IDC-Header_2x04_P2.54mm_Vertical,Amphenol T821108A1S100CEU,https://docs.rs-online.com/dca0/A700000008624026.pdf
 J3,1,MOTOR_28BYJ48,Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical,JST B5B-XH-A,https://www.jst-mfg.com/product/pdf/eng/eXH.pdf
 J4,1,SENSE,Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,JST B3B-XH-A,https://www.jst-mfg.com/product/pdf/eng/eXH.pdf
-J5,1,TRIG_BOARD_ISO,Connector_JST:JST_XH_B8B-XH-A_1x08_P2.50mm_Vertical,JST B8B-XH-A,https://www.jst-mfg.com/product/pdf/eng/eXH.pdf
+J5,1,TRIG_BOARD_ISO,Connector_JST:JST_PH_B8B-PH-K_1x08_P2.00mm_Vertical,JST B8B-PH-K-S,https://www.jst-mfg.com/product/pdf/eng/ePH.pdf
 J6,1,SWD,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,Wurth 61300511121 (fit by hand),https://www.digikey.gr/en/products/detail/w%C3%BCrth-elektronik/61300511121/4846831
 J7,1,SPARE_ADC,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,Wurth 61300411121 (not fitted),https://be.farnell.com/wurth-elektronik/61300411121/header-2-54mm-pin-tht-vertical/dp/2356155
 J8,1,ARC_CT,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,JST B2B-XH-A,https://www.jst-mfg.com/product/pdf/eng/eXH.pdf

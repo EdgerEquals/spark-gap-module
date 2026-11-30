@@ -1,6 +1,6 @@
 # Spark Gap Module, build 1: PCBWay order package for both RevC boards (2026-11-29)
 
-Filed by Claude (Drive-connected room, Spark Gap thread), 2026-11-30, 14:35 AWST. Status words as in PROTOCOL §4. Nothing here is measured.
+Filed by Claude (Drive-connected room, Spark Gap thread), 2026-11-30, 14:35 AWST. Status words as in PROTOCOL §4. Nothing here is measured. **File revision 1 (2026-11-30, 15:10):** the base board's J5 is now an 8-way JST PH, matching the trigger board's J1 (Danny 14:48 "Y"); the base board's Gerbers and BOM were written again (§3, §5). File revision 0 is in Archive as `note_build1-pcbway-order_2026-11-29_rev0.md`.
 
 **Nothing has been ordered.** The order is on hold until both boards are right (Danny, 2026-11-29 20:24: "I want he best outcome, fine to hold sending until we have it all right."). Both boards are now finished on Claude's side. Lifting the hold, and the quantities, are Danny's.
 
@@ -61,7 +61,7 @@ J9 on the base board (USB-C, surface contacts and through-hole shell legs) is co
 ## 3. Checks done
 
 **Fab outputs (Established, from the files, 2026-11-30).**
-- Base board: as filed on 2026-11-29 (Gerbers 2026-11-29). The package was written again today with one change to the script (below); its BOM and centroid came out identical to the filed ones.
+- Base board: the Gerbers, drills and CPL were written again at 14:54 AWST on 2026-11-30, after J5 became a PH-8. In the BOM only J5's line changed (B8B-PH-K-S, PH datasheet); the centroid did not change (J5 is through-hole).
 - Trigger board: the Gerbers, drills and CPL were written at 13:36 AWST, after the last change to the board.
 - Each board's Gerbers and centroid share one origin. The outlines read 125 × 80 mm and Ø100 mm. The trigger board's Gerber job file says 6 copper layers and 3.2 mm.
 - Every centroid row is on the right face and lands on its own paste pads. The farthest nearest-pad distances are what the packages should give: base board 4.69 mm (U8, U10, SOIC-16 wide), 4.19 mm (U2, LQFP-32); trigger board 4.77 mm (U32, wide SMDIP), 4.25 mm (L1, pads on 8.5 mm centres), 2.88 mm (U30, TSSOP-20).
@@ -69,7 +69,7 @@ J9 on the base board (USB-C, surface contacts and through-hole shell legs) is co
 - **Script change today (`pcbway_package.py`):** a part counts as surface-mount only if it has a pasted SMD pad. Before this, T1–T5 counted as "SMD+THT" because of their unpasted HV-pad extension, and went into the centroid. The base board's output did not change.
 
 **KiCad DRC (Established).**
-- Base board (report 2026-11-29): no unconnected pads and no copper errors. It reports 118 library-path notices, 4 starved thermals, and 2 silkscreen-to-edge items where U15 overhangs the edge on purpose.
+- Base board (report 2026-11-30, after the J5 change; the same items as on 2026-11-29): no unconnected pads and no copper errors. It reports 118 library-path notices, 4 starved thermals, and 2 silkscreen-to-edge items where U15 overhangs the edge on purpose.
 - Trigger board (report 2026-11-30, `trigger_board_revC_drc.rpt`), with the 2 oz rules in `trigger_board_revC.kicad_dru` (outer: 8 mil space, 7 mil track, 7 mil via ring):
   - no unconnected pads; no clearance, track, ring, hole or dangling-track errors
   - it reports 199 library-path notices, 13 silkscreen-over-copper and 11 silkscreen-overlap items (reference designators against footprint outlines; PCBWay clips silkscreen off pads), and the 2 courtyard overlaps RevB had (gas ports P1 and P2 against the seat, which are holes)
@@ -99,7 +99,7 @@ Unchanged from the RevB note §4. The seat (X1) and the HV harness (DH1–DH5, R
 
 - Danny's go-ahead (the hold of 2026-11-29 20:24) and the quantities.
 - ZS1052 AC(H) availability, shown by PCBWay's parts quote. If PCBWay can't source them, order as Combo and supply T1–T5.
-- The lead between the boards: base J5 is an 8-way JST XH, trigger J1 an 8-way JST PH, so the two ends take different housings (Open: base board note §5).
+- The lead between the boards: 8-way JST PH at both ends since 2026-11-30 (Danny 14:48); its length and wire are still to choose (base board note §5).
 - Not needed for the PCB order, but needed before the module runs: the CT and its clip, the plastic fibre with its connector and clip, and the firmware.
 
 ## 6. Credits

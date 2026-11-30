@@ -14,3 +14,4 @@ Positions record (Claude):
 
 **Folded into spec file revision 16 (2026-11-30, 14:50), with the 13:18 "Y".**
 - 2026-11-30 14:44 / 14:48 (J5 PH-8): filed directly in spec file revision 17.
+- 2026-11-30 15:07 / 15:27 (lead length, quantities): filed directly in spec file revision 18.

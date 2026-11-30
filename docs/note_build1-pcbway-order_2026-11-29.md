@@ -1,8 +1,8 @@
 # Spark Gap Module, build 1: PCBWay order package for both RevC boards (2026-11-29)
 
-Filed by Claude (Drive-connected room, Spark Gap thread), 2026-11-30, 14:35 AWST. Status words as in PROTOCOL §4. Nothing here is measured. **File revision 1 (2026-11-30, 15:10):** the base board's J5 is now an 8-way JST PH, matching the trigger board's J1 (Danny 14:48 "Y"); the base board's Gerbers and BOM were written again (§3, §5). File revision 0 is in Archive as `note_build1-pcbway-order_2026-11-29_rev0.md`.
+Filed by Claude (Drive-connected room, Spark Gap thread), 2026-11-30, 14:35 AWST. Status words as in PROTOCOL §4. Nothing here is measured. **File revision 1 (2026-11-30, 15:10):** the base board's J5 is now an 8-way JST PH, matching the trigger board's J1 (Danny 14:48 "Y"); the base board's Gerbers and BOM were written again (§3, §5). File revision 0 is in Archive as `note_build1-pcbway-order_2026-11-29_rev0.md`. **File revision 2 (2026-11-30, 15:30):** quantities set: 2 assembled of each board (Danny 15:27: "Depends on cost I suppose but yeah let's go with 2"), from PCBWay's minimum of 5 bare boards (§2, §5). File revision 1 is in Archive as `note_build1-pcbway-order_2026-11-29_rev1.md`.
 
-**Nothing has been ordered.** The order is on hold until both boards are right (Danny, 2026-11-29 20:24: "I want he best outcome, fine to hold sending until we have it all right."). Both boards are now finished on Claude's side. Lifting the hold, and the quantities, are Danny's.
+**Nothing has been ordered.** The order is on hold until both boards are right (Danny, 2026-11-29 20:24: "I want he best outcome, fine to hold sending until we have it all right."). Both boards are now finished on Claude's side. Lifting the hold is Danny's, once the quote shows the cost; the quantities are set (§2).
 
 This note replaces `note_build1-pcbway-order_2026-11-26.md` (RevB) for ordering. That note stays as the record of the RevB package.
 
@@ -27,7 +27,7 @@ This note replaces `note_build1-pcbway-order_2026-11-26.md` (RevB) for ordering.
 |---|---|---|
 | Board type | Single pieces | Single pieces |
 | Size | 125 × 80 mm | 100 × 100 mm (round, Ø100) |
-| Quantity | Danny's choice | Danny's choice |
+| Quantity | 5 (PCBWay's smallest PCB order) | 5 |
 | Layers | 2 | **6** (Danny, 2026-11-30 11:52) |
 | Material | FR-4 (standard) | FR-4 (standard) |
 | Thickness | 1.6 mm | **3.2 mm** |
@@ -43,6 +43,7 @@ This note replaces `note_build1-pcbway-order_2026-11-26.md` (RevB) for ordering.
 
 | Field | Base board RevC | Trigger board RevC |
 |---|---|---|
+| Boards to assemble | **2** (Danny 2026-11-30 15:27, depending on cost) | **2** |
 | Service | Turnkey | Turnkey (Combo if PCBWay cannot source the ZS1052 AC(H): then Danny supplies T1–T5) |
 | Sides | Top only | **Both sides** |
 | Unique parts / SMD parts / through-hole parts | 51 / 94 / 9 | 47 / 180 (79 top, 101 bottom) / 6 |
@@ -97,9 +98,9 @@ Unchanged from the RevB note §4. The seat (X1) and the HV harness (DH1–DH5, R
 
 ## 5. Still open before ordering
 
-- Danny's go-ahead (the hold of 2026-11-29 20:24) and the quantities.
+- Danny's go-ahead (the hold of 2026-11-29 20:24), once the quote shows the cost. Quantities: 2 assembled of each (Danny 2026-11-30 15:27: "Depends on cost I suppose but yeah let's go with 2"); the other 3 of each come bare.
 - ZS1052 AC(H) availability, shown by PCBWay's parts quote. If PCBWay can't source them, order as Combo and supply T1–T5.
-- The lead between the boards: 8-way JST PH at both ends since 2026-11-30 (Danny 14:48); its length and wire are still to choose (base board note §5).
+- The lead between the boards: 8-way JST PH at both ends since 2026-11-30 (Danny 14:48); 220 mm housing to housing, 26 AWG, pin n to pin n (Recommended: base board note §5).
 - Not needed for the PCB order, but needed before the module runs: the CT and its clip, the plastic fibre with its connector and clip, and the firmware.
 
 ## 6. Credits

@@ -2,7 +2,7 @@
 
 **Status: Recommended (Claude's design), with Derived numbers. Nothing measured. Not ordered: the PCBWay order is on hold until both boards are right (Danny, 2026-11-29 20:24).**
 
-Filed by Claude (Drive-connected room, Spark Gap thread), 2026-11-30. Spec of record: `00_SPEC_build1_rev1_2026-11-09.md` (file revision 17). **File revision 1 (2026-11-30, 15:10 AWST):** J5 is now an 8-way JST PH, the same housing as the trigger board's J1, after Danny's "Y" at 14:48 (§1, §2, §3, §5). The printed base (file revision 3) and the tab cover (file revision 2) follow it. File revision 0 is in Archive as `note_build1-base-board-revC_2026-11-29_rev0.md`. RevB's note, `note_build1-base-board-revB_2026-11-25.md`, stays as the record of RevB; RevC replaces RevB for ordering.
+Filed by Claude (Drive-connected room, Spark Gap thread), 2026-11-30. Spec of record: `00_SPEC_build1_rev1_2026-11-09.md` (file revision 17). **File revision 1 (2026-11-30, 15:10 AWST):** J5 is now an 8-way JST PH, the same housing as the trigger board's J1, after Danny's "Y" at 14:48 (§1, §2, §3, §5). The printed base (file revision 3) and the tab cover (file revision 2) follow it. File revision 0 is in Archive as `note_build1-base-board-revC_2026-11-29_rev0.md`. **File revision 2 (2026-11-30, 15:30):** the lead's length and wire worked out, at Danny's "Work out the length" (15:07) (§5, §7). File revision 1 is in Archive as `note_build1-base-board-revC_2026-11-29_rev1.md`. RevB's note, `note_build1-base-board-revB_2026-11-25.md`, stays as the record of RevB; RevC replaces RevB for ordering.
 
 ## 1. Why (Danny's words, AWST, 2026-11-29)
 
@@ -100,7 +100,13 @@ Filed by Claude (Drive-connected room, Spark Gap thread), 2026-11-30. Spec of re
 
 - Both ends of the lead are 8-way JST PH (2.0 mm): base J5 and trigger J1 (Danny 2026-11-30 14:48).
 - JST's PH datasheet gives 2 A per contact on AWG 24 wire and 100 V. The lead's heaviest load is the 15 V feed to the trigger board's charger: 2.66 W / 15 V ≈ 0.18 A (Derived), plus the trigger board's logic. Its contacts are all within 15 V of each other.
-- Still to choose (Open): the lead's length and wire. The housings are PHR-8 at both ends.
+- **Length (Recommended; Derived from the drawings, 2026-11-30): 220 mm, housing face to housing face.**
+  - Route: from trigger J1 straight out over the top plate's rim, down the outside of the stack, along the tab cover to base J5.
+  - Path about 180 mm: 16 mm over the rim, 87 mm down, 8 mm onto the cover, 67 mm across to J5 (the two connectors are 61 mm apart in plan). The PH pair stands 8 mm when mated, so the wires leave the plugs at z ≈ 99 (top plate top face at 90.7) and z ≈ 8. Bends taken at 5 mm radius.
+  - The other 40 mm lets each plug come straight up without strain.
+  - Keep it off the plate's edge past RH1 and the 20 kV parts, and clear of the arc cables, which leave on +X.
+- **Wire (Recommended):** 26 AWG (the PH crimp, SPH-002T-P0.5S, takes AWG 30–24); PHR-8 housings at both ends; pin n to pin n.
+- **A bench lead (Recommended):** a second lead about 350 mm long, for work with the stack lifted off and set beside the base while the trigger board stays connected.
 
 ## 6. Files (Drive: `build1_drawings_2026-11-09/`)
 
@@ -120,5 +126,5 @@ Filed by Claude (Drive-connected room, Spark Gap thread), 2026-11-30. Spec of re
   - trigger-link protocol
   - the internal trigger rate setting
   - the gap-management loop (see `note_build1-gap-feedback-proposal_2026-11-30.md`)
-- The lead between the boards: length, wire, crimping (§5).
+- The lead between the boards: crimp it (length and wire Recommended in §5).
 - The tab cover and printed base have been redrawn for RevC: the base at file revision 3 (cover inserts at y ±44.5; J5's pocket for the PH since 2026-11-30), the tab cover at file revision 2 (J5's cut-out for the PH).

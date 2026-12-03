@@ -26,3 +26,16 @@ Positions record (Claude):
 - 2026-12-02 22:22 "Send": told Gloria the existing PCBWay account is dannyksmith@gmail.com and asked her to be the sales rep on it; Danny places the inquiry in the cart (message 1a23722c5ce796bc).
 - 2026-12-02 22:42 "I picked blue board white silkscreen" (base board, in the PCBWay cart inquiry; answering "Tell me which colours you choose"): base board solder mask blue, silkscreen white. Supersedes green / white in order note file revision 2 for the base board. Trigger board colour: Open.
 - 2026-12-02 22:46–23:00 AWST: Danny placed the base board inquiry in the PCBWay cart himself (iPhone, account dannyksmith@gmail.com); Claude guided field by field. PCB W746001AS3Y10: 2 layers, 125 × 80 mm, 1.6 mm, FR-4 TG150-160, 6/6 mil, 0.3 mm hole, blue / white, HASL lead-free (ENIG-swap tick), tented vias, 1 oz, qty 5, 3–4 days, $36.55. Assembly T-3Y11W746001A: Turnkey, top side, qty 2, no function test, no firmware loading, no conformal coating (Danny asked 22:50; Claude answered No), assembly $88.00, components $0.00 until review. Form estimate US$122.06 (shipping $28.95 cancelled by an order discount; member 2% −$2.49; duties and GST excluded; shipping country was set to United States and was to be changed to Australia). Files: 1a Gerbers, 1b BOM, 1c centroid, 1d assembly top PDF (126,737 bytes). Status: Under Review. Cart shows the service rep as Grace Yao, not Gloria Pan. Nothing paid.
+- 2026-12-02 23:00 → 2026-12-03 17:41: the first trigger board cart entry was lost overnight (Danny 17:41 "I lost that second quote last night"); re-entered from the top 17:41–19:00.
+- 2026-12-03 18:59–19:16 AWST, trigger board PCB price checks on PCBWay's form (5 bare boards, 100 × 100 mm, FR-4, 6/6 mil, 0.3 mm hole, HASL lead-free, tented; Danny read them off; 19:08 "That was only for you for a price reference"):
+
+  | Layers | Thickness | Outer copper | PCB price (5) | Build |
+  |---|---|---|---|---|
+  | 6 | 3.2 mm | 2 oz | $581.07 | 11–12 days |
+  | 6 | 3.2 mm | 1 oz | $579.36 | 10–11 days |
+  | 6 | 1.6 mm | 2 oz | $174.23 | not read |
+  | 4 | 1.6 mm | 2 oz | $153.36 | 4–5 days |
+
+  Assembly labour $29 for 2 (promotion, from $405.97); DHL to Australia $34.15 less a $30 order discount; parts, duties and GST not included. Thickness is about $407 of the 3.2 mm price; 2 oz copper about $2; 6 layers against 4 about $21. Not saved to the cart.
+- 2026-12-03 19:10 "So let's pause for a moment. Do we need 6 layers? And 3.2mm? We can redesign, that's cheap and this is being built for production. What options do we have ?" → Claude listed four options: (1) keep 6L 3.2 mm; (2) split: circuit on a 1.6 mm board, a separate plain lid takes the clamp, gasket and seat; (3) option 2 plus move the gap sensing to the base board and go 4 layers; (4) one board at 2.0 or 2.4 mm.
+- 2026-12-03 19:13 "I'm thinking no 2 and 3. I think it was a mistake to put the sensing at the top no?" → Claude answered No: the divider, arc comparator and touch-off measure across the gap and must float at the seat; the trigger board already does, with its isolation paid for by the trigger coils. The mistake was making the sensing board also the 3.2 mm lid. Claude agrees with option 2 and disagrees with option 3 (Recommended: sensing stays at the top). Open: Danny's decision.

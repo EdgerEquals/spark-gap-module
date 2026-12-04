@@ -1,10 +1,10 @@
 """Dimensioned part sheet: brass cone and seat (turned), printed carrier. Half-profiles about the axis."""
-import sys
+import os, sys
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import Polygon as MPoly
-sys.path.insert(0, "/home/claude/sg"); sys.path.insert(0, "/home/claude/sg/cad")
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import frame as F
 import carrier as C
 
@@ -52,7 +52,7 @@ for sgn in (1, -1):        # two halves: the 2.2 mm bore runs right through
 hdim(ax, -R, R, hgt + 0.6, "Ø12.00 -0.02/-0.05 (into 12.1 plated hole, soldered)")
 hdim(ax, -mouth, mouth, -1.0, "csk mouth Ø10.40, 90° ±0.25° incl.")
 vdim(ax, R + 0.8, 0, hgt, f"{hgt:.1f}")
-ax.text(-R, hgt - 1.6, "top 1.0 above plate\nplate 3.2\n3.0 below plate", fontsize=7.5, ha="left")
+ax.text(-R, hgt - 1.6, f"top 1.0 above plate\nplate {F.TOP_PLATE_T:.2f} (RevD)\n3.0 below plate", fontsize=7.5, ha="left")
 ax.text(0.2, mouth + 1.0, "Ø2.2 through\n(alumina sleeve,\n1.0 W pin)", fontsize=7.5)
 ax.set_title("SEAT  brass CZ121 (or C110), turned\ncsk coaxial with OD within 0.02; Ra 0.8 in csk", fontsize=9)
 ax.set_xlim(-9, 9); ax.set_ylim(-3, 10); ax.set_aspect("equal"); ax.axis("off")

@@ -1,12 +1,12 @@
 """Half-section (XZ plane) of the build-1 stack from the CAD parts plus simple placeholder solids.
 Draws to section.png / section.svg with key dimensions. Status: Recommended layout, Derived numbers."""
-import sys, math
+import os, sys, math
 import cadquery as cq
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import Polygon as MPoly
-sys.path.insert(0, "/home/claude/sg"); sys.path.insert(0, "/home/claude/sg/cad")
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import frame as F
 import carrier as C
 
@@ -23,7 +23,9 @@ barrier = B.solid().translate((0, 0, F.Z_BARRIER_BOT))          # drawn 2026-11-
 lug_out = ring(10.0, 5.3, F.Z_BARRIER_BOT - 1.0, 1.0).translate((F.LUG_OUT_R, 0, 0))
 braid = (cq.Workplane('XY').box(F.BRAID_PAD[1] - F.BRAID_PAD[0], F.BRAID_PAD[3] - F.BRAID_PAD[2], 0.3)
          .translate(((F.BRAID_PAD[0] + F.BRAID_PAD[1]) / 2, 0, F.Z_BARRIER_TOP + 0.15)))
-top_plate = ring(F.TOP_PLATE_OD_REVB, F.SEAT_OD, F.Z_TOP_PLATE_BOT, F.TOP_PLATE_T)   # trigger board RevB: 100 mm
+top_plate = ring(F.TOP_PLATE_OD_REVB, F.SEAT_OD, F.Z_TOP_PLATE_BOT, F.TOP_PLATE_T)   # trigger board RevD: 100 mm, 1.68 mm
+import backer as BK
+backer = BK.solid().translate((0, 0, F.Z_BACKER_BOT))                                    # printed backer (RevD)
 # RevB trigger board, schematic: five ZS1052 coils (body 16 x 8 x 8, KiCad footprint note) on a 41.5 mm axis radius.
 # Coil T3's pin end is on the section plane at 180 deg; its long axis is tangential, so the cut shows its 8 mm width.
 coil = (cq.Workplane("XY").box(8.0, 16.0, 8.0).translate((-(F.TRIG_COIL_R - 1.5 + 4.0), 0, F.Z_TOP_PLATE_TOP + 4.0)))
@@ -48,7 +50,7 @@ cyl = HS.solid()          # drawn 2026-11-26: the y = 0 cut passes through the 0
 # motor (offset body) and standoffs
 motor = cq.Workplane("XY").circle(F.MOT_BODY_D / 2).extrude(F.MOT_BODY_H).translate((0, -F.MOT_SHAFT_OFFSET, 1.0))
 shaft = ring(F.MOT_SHAFT_D, 0, F.Z_MOTOR_FACE, F.MOT_SHAFT_ABOVE_FACE)
-bolt = ring(3.0, 0, F.Z_TOP_PLATE_TOP + F.WASHER_T - F.CLAMP_BOLT_L, F.CLAMP_BOLT_L).translate((F.GLASS_CLAMP_R, 0, 0))   # M3 x 62 under the head, on a washer
+bolt = ring(3.0, 0, F.Z_BACKER_TOP + F.CLAMP_WASHER_T - F.CLAMP_BOLT_L, F.CLAMP_BOLT_L).translate((F.GLASS_CLAMP_R, 0, 0))   # M3 x 71 under the head, DIN 9021 washer on the backer
 insert = ring(4.6, 3.0, F.CYL_H - 6.0, 5.7).translate((F.GLASS_CLAMP_R, 0, 0))
 PIN_TIP_Z = C.CONE_APEX - 0.4          # recessed 0.4 mm into the apex bore, 0.55 mm above the cone's flat
 pin = ring(F.TRIG_PIN_D, 0, PIN_TIP_Z, 8.0)
@@ -59,7 +61,7 @@ ITEMS = [
     ("", mag_in, "#d32f2f"), ("barrier 1.5 brass", barrier, "#c9a227"), ("PTFE washer", ptfe, "#eeeeee"),
     ("inner hub", C.inner_hub(), "#ffcc80"), ("differential screw 0.5/0.4", screw, "#546e7a"), ("brass inserts M3 / M2", ins_m3, "#c9a227"), ("", ins_m2, "#c9a227"), ("guide sleeve", C.guide_sleeve(), "#90caf9"),
     ("carrier", C.carrier(), "#ffe082"), ("cone (brass)", C.cone(), "#c9a227"), ("glass 25x50", glass, "#b3e5fc"),
-    ("gaskets (FKM)", gasket_lo, "#455a64"), ("", gasket_hi, "#455a64"), ("clamp spacer (brass tube)", spacer, "#d4a017"), ("top plate 3.2 FR-4", top_plate, "#2e7d32"),
+    ("gaskets (FKM)", gasket_lo, "#455a64"), ("", gasket_hi, "#455a64"), ("clamp spacer (brass tube)", spacer, "#d4a017"), ("trigger board RevD 1.68 FR-4", top_plate, "#2e7d32"), ("printed backer", backer, "#9e9e9e"),
     ("seat (brass)", C.seat(), "#c9a227"), ("W trigger pin", pin, "#212121"), ("M3 clamp bolt", bolt, "#546e7a"),
     ("heat-set insert", insert, "#c9a227"), ("ZS1052 trigger coil (T3 of 5)", coil, "#6d4c41"),
     ("M5 IN lug (BANK+)", lug_in, "#c9a227"),
@@ -115,10 +117,10 @@ ax.plot([-30.0, -12.0, -0.6], [F.Z_TOP_PLATE_TOP + 17.0, F.Z_TOP_PLATE_TOP + 9.0
 ax.annotate("HV leads (20 kV silicone) from the five standing HV diodes\njoin at the pin top (out of plane; potted in RTV)",
             xy=(-12.0, F.Z_TOP_PLATE_TOP + 9.0), xytext=(-52, F.Z_TOP_PLATE_TOP + 8.5), fontsize=7, color="#b71c1c",
             arrowprops=dict(arrowstyle="-", color="#b71c1c", lw=0.5))
-ax.annotate(f"top plate RevB, {F.TOP_PLATE_OD_REVB:.0f} mm", xy=(F.TOP_PLATE_OD_REVB / 2, F.Z_TOP_PLATE_BOT),
+ax.annotate(f"trigger board RevD, {F.TOP_PLATE_OD_REVB:.0f} mm, {F.TOP_PLATE_T:.2f} thick; printed backer {F.BACKER_T:.0f} on top", xy=(F.TOP_PLATE_OD_REVB / 2, F.Z_TOP_PLATE_BOT),
             xytext=(30, F.Z_TOP_PLATE_TOP + 6), fontsize=7, arrowprops=dict(arrowstyle="-", lw=0.5))
 ax.set_title("Spark Gap Module build 1: half-section on the motor axis plane (y = 0)\n"
-             "Recommended layout, Derived dimensions, Claude 2026-11-10 (top plate RevB), barrier, housing, base, tab cover and gaskets drawn 2026-11-26. Items marked CONFIRM in frame.py are unmeasured.",
+             "Recommended layout, Derived dimensions, Claude 2026-11-10; barrier, housing, base, tab cover and gaskets drawn 2026-11-26; trigger board RevD (1.68 mm) and printed backer 2026-12-04. Items marked CONFIRM in frame.py are unmeasured.",
              fontsize=9)
 ax.legend(handles=legend, loc="upper right", fontsize=7, frameon=True)
 ax.set_xlabel("x (mm)"); ax.set_ylabel("z (mm)")

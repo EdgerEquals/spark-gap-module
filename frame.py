@@ -108,16 +108,33 @@ TUBE_ID_NOM = TUBE_OD - 2 * TUBE_WALL_NOM        # 21.0
 GASKET_T = 1.0                                   # FKM, compressed thickness, set by the clamp spacers (2026-11-26; was silicone)
 Z_TUBE_BOT = Z_BARRIER_TOP + GASKET_T            # 36.5
 Z_TUBE_TOP = Z_TUBE_BOT + TUBE_L                 # 86.5
-TOP_PLATE_T = 3.2                                # FR-4
+TOP_PLATE_T = 1.68                               # FR-4, trigger board RevD: six layers on the specified stack (5 x 0.28 dielectric,
+                                                 # 2 oz outer, 1 oz inner), ordered as 1.6 mm; Danny 2026-12-04 12:31. RevB/RevC: 3.2
 Z_TOP_PLATE_BOT = Z_TUBE_TOP + GASKET_T          # 87.5
-Z_TOP_PLATE_TOP = Z_TOP_PLATE_BOT + TOP_PLATE_T  # 90.7
+Z_TOP_PLATE_TOP = Z_TOP_PLATE_BOT + TOP_PLATE_T  # 89.18 (RevD; 90.7 with the 3.2 mm RevC)
 # gaskets and clamp (Claude 2026-11-26, Recommended)
 GASKET_OD, GASKET_ID = 26.0, 22.0                # FKM rings, standard 26 and 22 mm hollow punches
 GASKET_FREE_T = 1.5                              # FKM sheet 1.5 mm, 70-75 Shore A; squeezed to GASKET_T (33 %)
 SPACER_OD, SPACER_ID = 5.0, 4.1                  # brass tube 5.0 x 0.45 over each M3 clamp bolt: a hard stop
 SPACER_L = TUBE_L + 2 * GASKET_T                 # 52.0; cut each to the measured tube length + 2.0
-CLAMP_BOLT_L = 62.0                              # M3 socket cap, under-head length (cut from M3 x 65), M3 washer under the head
+CLAMP_BOLT_L = 71.0                              # M3 socket cap, under-head length (cut from M3 x 75), DIN 9021 washer under the head on
+                                                 # the backer (RevD). RevC: 62.0 (cut from M3 x 65) on the 3.2 mm plate
 WASHER_T = 0.5
+# printed backer on the trigger board's top face (Danny 2026-12-04 12:19 idea, 12:23 "Y", 12:31 "Y" to pockets): it takes the
+# gasket's lift that the 1.6 mm board cannot (cad/lid_plate_check.py), bearing on the board over the gasket; pocketed over the
+# top-side parts; brass sleeves at the six bolts carry the bolt load on metal (Claude, Recommended)
+BACKER_T = 10.0                                  # printed PC or PA-CF; 10 mm PC is about 2.5x the 3.2 mm FR-4's bending stiffness
+BACKER_R = 17.0                                  # disc over the gasket (r 11..13); inside the M5 lug's terminal and the coils
+BACKER_BOSS_R = 5.0                              # bosses round the six clamp bolts, under the DIN 9021 washers
+BACKER_SLEEVE_OD, BACKER_SLEEVE_ID = 5.0, 4.1    # same brass tube as the clamp spacers, cut to BACKER_T
+BACKER_CORE_R = 4.0                              # through bore over the seat for the trigger pin's lead and its potting
+BACKER_FILLET_R, BACKER_FILLET_H = 7.25, 1.2     # counterbore underneath: the seat (r 6.0) stands 1.0 above the board, fillet to r 6.5
+BACKER_PORT_D = 3.4                              # the gas-port tubes (3.0) pass up through the backer
+BACKER_PORT_CB_D, BACKER_PORT_CB_H = 5.6, 1.0    # counterbore underneath for the tube's epoxy fillet
+BACKER_POCKET_CLR, BACKER_POCKET_EXTRA = 0.3, 0.5   # pocket = courtyard + 0.3; depth = part height + 0.5
+CLAMP_WASHER_T, CLAMP_WASHER_OD = 0.8, 9.0       # DIN 9021 M3 (3.2 x 9 x 0.8) on the backer: bears on the sleeve and the boss
+Z_BACKER_BOT = Z_TOP_PLATE_TOP                   # the backer sits on the board's top face
+Z_BACKER_TOP = Z_BACKER_BOT + BACKER_T           # 99.18
 
 # ---------------- electrodes ----------------
 SEAT_OD = 12.0                   # brass insert, 90 deg countersink facing down

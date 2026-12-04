@@ -6,7 +6,9 @@
   - six brass tube spacers 5.0 x 0.45 on the six M3 clamp bolts, each cut to the glass tube's measured length + 2.0:
     the top plate bottoms on them, so each gasket ends at 1.0 mm (33 % squeeze) whatever the bolt torque, and the
     glass never carries more than the gasket force
-  - clamp bolts: M3 socket cap, 62 mm under the head (cut from M3 x 65), with an M3 washer
+  - clamp bolts: M3 socket cap, 71 mm under the head (cut from M3 x 75), with a DIN 9021 washer on the printed backer
+    (file revision 1, 2026-12-04: trigger board RevD is 1.68 mm with the 10 mm backer on top, cad/backer.py; was 62 mm
+    from M3 x 65 on the 3.2 mm plate)
 All numbers from frame.py (and carrier.py for the guide sleeve). Status: Recommended (Claude's design); nothing measured.
 """
 import os, sys, math
@@ -39,7 +41,7 @@ def checks():
     out["gasket OD inside the top plate's keep-out r 14.5 by (mm)"] = F.GASKET_KEEPOUT_R - rg_o
     out["spacer to the glass OD (mm)"] = F.GLASS_CLAMP_R - F.SPACER_OD / 2 - F.TUBE_OD / 2
     out["spacer inside the top plate's 5.51 mm bolt keep-out by (mm)"] = 5.51 - F.SPACER_OD / 2
-    tip = F.Z_TOP_PLATE_TOP + F.WASHER_T - F.CLAMP_BOLT_L
+    tip = F.Z_BACKER_TOP + F.CLAMP_WASHER_T - F.CLAMP_BOLT_L          # RevD: the bolt head sits on the printed backer
     out["clamp bolt tip above the collar hole floor (mm)"] = tip - (F.CYL_H - F.HOUSING_CLAMP_HOLE_L)
     out["clamp bolt thread in the 5.7 insert (mm)"] = F.CYL_H - tip
     # stack: barrier top + spacer = top plate bottom
@@ -84,7 +86,7 @@ def sheet(ck):
         R(F.PORT_R - 1.5, F.PORT_R + 1.5, F.Z_TOP_PLATE_BOT, F.Z_TOP_PLATE_TOP, "white")
         R(F.GLASS_CLAMP_R - F.SPACER_OD / 2, F.GLASS_CLAMP_R - F.SPACER_ID / 2, F.Z_BARRIER_TOP, F.Z_BARRIER_TOP + F.SPACER_L, "#c9a227", hatch="///")
         R(F.GLASS_CLAMP_R + F.SPACER_ID / 2, F.GLASS_CLAMP_R + F.SPACER_OD / 2, F.Z_BARRIER_TOP, F.Z_BARRIER_TOP + F.SPACER_L, "#c9a227", hatch="///")
-        tip = F.Z_TOP_PLATE_TOP + F.WASHER_T - F.CLAMP_BOLT_L
+        tip = F.Z_BACKER_TOP + F.CLAMP_WASHER_T - F.CLAMP_BOLT_L          # RevD: the bolt head sits on the printed backer
         R(F.GLASS_CLAMP_R - 1.5, F.GLASS_CLAMP_R + 1.5, tip, F.Z_TOP_PLATE_TOP + F.WASHER_T, "#546e7a")
         R(F.GLASS_CLAMP_R - 3.5, F.GLASS_CLAMP_R + 3.5, F.Z_TOP_PLATE_TOP, F.Z_TOP_PLATE_TOP + F.WASHER_T, "#9e9e9e")
         R(F.GLASS_CLAMP_R - 2.75, F.GLASS_CLAMP_R + 2.75, F.Z_TOP_PLATE_TOP + F.WASHER_T, F.Z_TOP_PLATE_TOP + F.WASHER_T + 3.0, "#546e7a")
@@ -122,8 +124,9 @@ def sheet(ck):
         "  six spacers and each gasket ends at exactly 1.0 mm (33 % squeeze from 1.5) whatever the torque.",
         "  Uneven tightening can no longer tilt the top plate or crack the glass.",
         "",
-        "Clamp bolts: 6 × M3 socket cap, 62 mm under the head (cut from M3 × 65; A2 stainless or brass),",
-        "  M3 washer under each head. They run top plate → spacer → barrier → collar insert.",
+        "Clamp bolts: 6 × M3 socket cap, 71 mm under the head (cut from M3 × 75; A2 stainless or brass),",
+        "  DIN 9021 washer (3.2 × 9 × 0.8) under each head, on the printed backer. They run backer sleeve →",
+        "  top plate → spacer → barrier → collar insert (RevD, cad/backer.py).",
     ]
     right = [
         "Assembly: barrier on the collar (tab over the 0° groove) → PTFE washer, inner hub, guide sleeve →",

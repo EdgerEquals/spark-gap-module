@@ -13,9 +13,9 @@ Parts (all dims from frame.py; Recommended, Claude 2026-11-09):
   cone           turned brass: 90 deg point, 1.5 mm flat tip, 10 mm band (braid soldered here), 5 mm shank
 Z positions are absolute stack heights (Z = 0 at the base PCB top).
 """
-import sys, math
+import os, sys, math
 import cadquery as cq
-sys.path.insert(0, "/home/claude/sg")
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import frame as F
 
 # ---------------------------------------------------------------- numbers

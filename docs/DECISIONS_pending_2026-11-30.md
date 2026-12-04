@@ -53,3 +53,4 @@ Positions record (Claude):
 **After spec file revision 19:**
 - 2026-12-04 13:59 "Maybe purple" / "They do clear. Does it cost more do you know?" → Claude: yes, purple and clear both cost extra (PCBWay's solder-mask page; the amount isn't published, the form shows it); gloss black does not.
 - 2026-12-04 14:02 "Let's stick to purple for now and in check out I'll check the price": **trigger board RevD solder mask purple** (silkscreen white, the form's default), subject to the price at checkout. Order note §2 to follow at the next revision.
+- 2026-12-04 16:36 "What could did we do that board, this should be the same" (Claude's reading of the dictation: "What colour did we do that board? This should be the same", that is, the trigger board to match the base board): **trigger board RevD solder mask blue, silkscreen white**, the same as the base board. Supersedes purple (14:02). Blue is a standard colour with no extra charge.

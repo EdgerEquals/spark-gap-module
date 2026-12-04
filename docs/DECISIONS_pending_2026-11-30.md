@@ -49,3 +49,7 @@ Positions record (Claude):
 - 2026-12-04 12:31 "Y" (answering "Shall I do it with pockets in the backer and leave the parts where they are?"): **Adopted.** The backer is pocketed over the top-side parts; no part moves; RevD carries RevC's copper on a specified 1.6 mm six-layer stack with every dielectric at 0.25 mm or more. Supersedes "the centre parts moved out" in the 12:23 entry.
 
 **Folded into spec file revision 19 (2026-12-04):** every entry above from 2026-11-30 16:18 to 2026-12-04 12:31. Nothing is waiting to be folded.
+
+**After spec file revision 19:**
+- 2026-12-04 13:59 "Maybe purple" / "They do clear. Does it cost more do you know?" → Claude: yes, purple and clear both cost extra (PCBWay's solder-mask page; the amount isn't published, the form shows it); gloss black does not.
+- 2026-12-04 14:02 "Let's stick to purple for now and in check out I'll check the price": **trigger board RevD solder mask purple** (silkscreen white, the form's default), subject to the price at checkout. Order note §2 to follow at the next revision.

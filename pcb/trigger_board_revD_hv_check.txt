@@ -1,0 +1,20 @@
+HV_SEC1 pad to other copper: 10.03 mm (ISO_GND); to bolt centres: 22.64 mm; to the board edge: 5.00 mm
+HV_SEC2 pad to other copper: 10.03 mm (ISO_GND); to bolt centres: 22.64 mm; to the board edge: 5.00 mm
+HV_SEC3 pad to other copper: 10.03 mm (ISO_GND); to bolt centres: 22.64 mm; to the board edge: 5.00 mm
+HV_SEC4 pad to other copper: 10.03 mm (ISO_GND); to bolt centres: 22.64 mm; to the board edge: 5.00 mm
+HV_SEC5 pad to other copper: 10.03 mm (ISO_GND); to bolt centres: 22.64 mm; to the board edge: 5.00 mm
+300 V nets, worst spacing: 1.00 mm (BOOST_SW - ISO_GND)
+busbar sense ring + chain to any other net: 1.00 mm (ISO_GND)
+chain nodes to non-chain nets, worst: 1.00 mm (GAP_CH6 - ISO_GND)
+copper to bolt centres (keep-out 5.5), the X4 ring excluded: 5.51 mm
+X4 ring: bolt it sits on [0.0, 19.0]; BUSBAR_SENSE copper to the other bolt centres: 10.49 mm
+non-ground copper in the bank strip: bottom [] ; top ['ISO_15V']
+top crossings lie between r 15.66 and 16.19 mm (window 15.5..19.5)
+bottom ground copper in the strip: 498 of 499 mm2
+dielectrics: 0.28 / 0.28 / 0.28 / 0.28 / 0.28 mm; board 1.68 mm (copper and dielectric)
+300 V nets (as one group) to other copper: worst through-board spacing 0.28 mm (B.Cu to TB_3V3 on In4.Cu, 0.00 in plan, 0.28 through); needed 0.25 mm -> OK
+HV_SEC1 (20 kV pad) to other copper: worst through-board spacing 10.03 mm (F.Cu to ISO_GND on In1.Cu, 10.03 in plan, 0.28 through); needed 10.0 mm -> OK
+HV_SEC2 (20 kV pad) to other copper: worst through-board spacing 10.03 mm (In4.Cu to ISO_GND on B.Cu, 10.03 in plan, 0.28 through); needed 10.0 mm -> OK
+HV_SEC3 (20 kV pad) to other copper: worst through-board spacing 10.03 mm (F.Cu to ISO_GND on In1.Cu, 10.03 in plan, 0.28 through); needed 10.0 mm -> OK
+HV_SEC4 (20 kV pad) to other copper: worst through-board spacing 10.03 mm (F.Cu to ISO_GND on In1.Cu, 10.03 in plan, 0.28 through); needed 10.0 mm -> OK
+HV_SEC5 (20 kV pad) to other copper: worst through-board spacing 10.03 mm (In4.Cu to ISO_GND on B.Cu, 10.03 in plan, 0.28 through); needed 10.0 mm -> OK

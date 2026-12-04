@@ -19,7 +19,7 @@ from openpyxl.utils import get_column_letter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REV = sys.argv[1] if len(sys.argv) > 1 else "revB"
-DATE = {"revB": "2026-11-26", "revC": "2026-11-29"}[REV]
+DATE = {"revB": "2026-11-26", "revC": "2026-11-29", "revD": "2026-12-04"}[REV]
 OUT = os.path.join(HERE, "..", "pkg", "SparkGap_build1_PCBWay-order_" + DATE)
 
 MAKERS = [("Samsung", "Samsung Electro-Mechanics"), ("Vishay", "Vishay"), ("Littelfuse", "Littelfuse"), ("Wurth", "Würth Elektronik"),
@@ -120,6 +120,8 @@ BOARDS["trigger_board_revC"]["customer"] = BOARDS["trigger_board_revB"]["custome
     ("X4", "Busbar sense ring, exposed copper on the bottom face round bolt hole H2", "Board feature, not a part: leave it bare (no solder, no "
      "part, no coating). The customer's clamp spacer sits on it."),
 ]
+# RevD (Claude 2026-12-04): RevC's copper and parts on a specified 1.6 mm stack (Danny 2026-12-04 12:31).
+BOARDS["trigger_board_revD"] = dict(BOARDS["trigger_board_revC"], title="Trigger board RevD (top plate, 1.6 mm)", fab="fab_trigger_revD")
 for k in [k for k in BOARDS if not k.endswith(REV)]:
     del BOARDS[k]
 

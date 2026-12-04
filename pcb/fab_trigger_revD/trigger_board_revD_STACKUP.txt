@@ -1,0 +1,20 @@
+Spark Gap Module build 1 - trigger board RevD - required layer stack (6 layers, FR-4, about 1.7 mm)
+
+Every dielectric must be at least 0.25 mm thick after lamination. The board carries 300 V
+nets over the ground plane, and IPC-2221 (6.3, Table 6-1, B1, 301-500 V) needs 0.25 mm through the board.
+Please do not use 2116 or 1080 single-ply prepreg between any two layers.
+
+  L1  F_Cu    (.gtl)  2 oz finished
+      prepreg         0.28 mm nominal (0.25 mm minimum after lamination)
+  L2  In1_Cu  (.g2)   1 oz   solid plane
+      core            0.28 mm nominal (0.25 mm minimum)
+  L3  In2_Cu  (.g3)   1 oz
+      prepreg         0.28 mm nominal (0.25 mm minimum after lamination)
+  L4  In3_Cu  (.g4)   1 oz
+      core            0.28 mm nominal (0.25 mm minimum)
+  L5  In4_Cu  (.g5)   1 oz
+      prepreg         0.28 mm nominal (0.25 mm minimum after lamination)
+  L6  B_Cu    (.gbl)  2 oz finished
+
+Finished thickness about 1.68 mm (ordered as 1.6 mm, +/-10 %). Any equivalent build is fine
+provided no dielectric is under 0.25 mm. Please confirm the stack you will use before production.

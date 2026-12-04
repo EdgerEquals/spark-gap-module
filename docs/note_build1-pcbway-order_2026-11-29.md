@@ -26,13 +26,13 @@ Revisions 0–2 are in Archive as `note_build1-pcbway-order_2026-11-29_rev0.md` 
 
 | Box on PCBWay's form | Base board RevC | Trigger board RevD |
 |---|---|---|
-| Gerber | `1a_base_board_revC_gerbers.zip` (226,611 bytes) | `2a_trigger_board_revD_gerbers.zip`: includes the stack sheet `trigger_board_revD_STACKUP.txt` |
-| BOM | `1b_base_board_revC_PCBWay_BOM.xlsx` (13,812) | `2b_trigger_board_revD_PCBWay_BOM.xlsx` |
-| Centroid / pick-and-place | `1c_base_board_revC_PCBWay_centroid.csv` (2,627) | `2c_trigger_board_revD_PCBWay_centroid.csv` |
-| Assembly other files | `1d_base_board_revC_assembly_top.pdf` (126,737) | `2d_trigger_board_revD_assembly_top.pdf`, `2e_trigger_board_revD_assembly_bottom.pdf` |
+| Gerber | `1a_base_board_revC_gerbers.zip` (226,611 bytes) | `2a_trigger_board_revD_gerbers.zip` (450,855): includes the stack sheet `trigger_board_revD_STACKUP.txt` |
+| BOM | `1b_base_board_revC_PCBWay_BOM.xlsx` (13,812) | `2b_trigger_board_revD_PCBWay_BOM.xlsx` (15,019) |
+| Centroid / pick-and-place | `1c_base_board_revC_PCBWay_centroid.csv` (2,627) | `2c_trigger_board_revD_PCBWay_centroid.csv` (5,463) |
+| Assembly other files | `1d_base_board_revC_assembly_top.pdf` (126,737) | `2d_trigger_board_revD_assembly_top.pdf` (81,057), `2e_trigger_board_revD_assembly_bottom.pdf` (81,818) |
 
 - The RevC trigger files 2a–2e are in Archive, unchanged; their names say revC.
-- The trigger board's byte counts are in the upload log (§6).
+- Every byte count above was confirmed on Drive after upload (2026-12-04).
 
 **Where they come from:**
 

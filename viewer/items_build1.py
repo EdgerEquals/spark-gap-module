@@ -69,7 +69,7 @@ ITEMS = [
     (30, "Spring, about Ø6 OD × 0.3 wire, free length about 9", 1, "Spring steel", "Bought; between the bridge and the carrier so both threads stay loaded one way (no backlash).", "Buy", "Recommended", []),
     (31, "Carrier insert, M2 × 4.0 heat-set", 1, "Brass", "Bought; pressed into the carrier's Ø3.2 hole.", "Buy", "Recommended",
      ["Carrier insert M2 × 4.0 brass"]),
-    (32, "Carrier", 1, "PA12 (MJF), or PA-CF", "Printed by MJF: OD 18.4 for a 21.0 mm tube bore, 14.5 long; keyway 2.2 × 1.3 on +X, braid groove 2.6 × 1.2 on −X, Ø5.1 × 4.5 cone socket. Inside the argon: dry before sealing.", "Make (print)", "Recommended",
+    (32, "Carrier", 1, "PA12, unfilled (Danny 2026-12-07 16:27; no carbon fill)", "Printed by PCBWay, MJF: OD 18.4 for a 21.0 mm tube bore, 14.5 long; keyway 2.2 × 1.3 on +X, braid groove 2.6 × 1.2 on −X, Ø5.1 × 4.5 cone socket. Inside the argon: dry before sealing.", "Make (print)", "Recommended",
      ["Carrier"]),
     (33, "Cone electrode", 1, "Brass CZ121 (copper C110 as the comparison)", "Turned on a lathe: 90° point, Ø1.5 flat tip, Ø10 band with a braid groove, Ø5 × 4.0 shank; Ra 0.8 on the arc surfaces.", "Make (lathe)", "Adopted",
      ["Cone (brass)"]),

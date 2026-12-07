@@ -3,7 +3,7 @@
     python3 carrier.py  ->  STEP + STL for each part, and a combined section STEP
 
 Parts (all dims from frame.py; Recommended, Claude 2026-11-09):
-  carrier        printed (PA12 MJF suggested): keyed, M3 brass heat-set insert at the bottom, cone socket on top,
+  carrier        printed in unfilled PA12 by MJF (Danny 2026-12-07 16:27; no carbon fill near the arc): keyed, M3 brass heat-set insert at the bottom, cone socket on top,
                  braid groove opposite the keyway, spring counterbore underneath
   guide_sleeve   printed: sits on the barrier inside the glass, key rib for the carrier, bearing ring for the
                  inner hub, two O-ring grooves (light grip on the glass: stops the sleeve turning, centres it),

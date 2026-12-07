@@ -61,7 +61,7 @@ def group(gid, name):
 def add(name, shape, group, mat, color, kind="plastic", clear=False, check=True):
     PARTS.append({"n": name, "shape": shape, "g": group, "m": mat, "c": color, "k": kind, "t": clear, "check": check})
 
-PRINTED = "ASA or PETG, printed"
+PRINTED = "ASA, printed by PCBWay (FDM)"
 BRASS, STEEL = "brass", "steel (A2 stainless)"
 # ---------------------------------------------------------------- groups
 group("base", "Base and cover")

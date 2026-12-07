@@ -1,7 +1,7 @@
 """Spark Gap Module, build 1: PRINTED BACKER on the trigger board RevD's top face. Claude, 2026-12-04.
 Danny 2026-12-04 12:19 ("Can't we relieve the board from stress by gluing it ... to a printed piece? That piece can be as
 thick as we want"), 12:23 "Y" (backer on a 1.6 mm board), 12:31 "Y" (pockets over the parts; no part moves).
-Status: Recommended (Claude's design). Nothing printed or measured.
+Status: Recommended (Claude's design); material PC, printed by PCBWay (Danny 2026-12-07 16:13). Nothing printed or measured.
 
     python3 backer.py  ->  out/backer.step / .stl, backer_sheet.png / .pdf; prints the checks
 
@@ -126,7 +126,7 @@ def checks():
         return abs(w[np.argmin(abs(r - bb))])
     Db = D(20000, F.TOP_PLATE_T, 0.15)
     for E, lab in ((1500, "printed PC, short term (E 1.5 GPa)"), (750, "printed PC, long term (E 0.75 GPa, creep allowance)"),
-                   (4000, "printed PA-CF (E 4 GPa in plane)")):
+                   ):
         Dt = Db + D(E, T, 0.35)
         out[f"lift at the gasket, {lab}, 450 / 750 N (um)"] = f"{lift(Dt, 450) * 1000:.0f} / {lift(Dt, 750) * 1000:.0f}"
     out["for reference: 3.2 mm FR-4 plate alone, 450 / 750 N (um)"] = \
@@ -202,7 +202,7 @@ def sheet(s, ck):
     a2.text(r_b, zt + 4.2, "M3 × 71 socket cap (cut from M3 × 75)\nDIN 9021 washer 3.2 × 9 × 0.8", fontsize=6, ha="center")
     a2.text(r_b + 3.4, zb + T / 2, "brass sleeve\n5.0 × 0.45 × 10.0\n(spacer tube)", fontsize=6, va="center")
     a2.text(r_b + 3.4, zp - 3, "clamp spacer\n(below the board)", fontsize=6, va="center")
-    a2.text(F.BACKER_R - 4, zb + T / 2, f"backer {T:.0f}\nPC or PA-CF", fontsize=7, ha="center", va="center")
+    a2.text(F.BACKER_R - 4, zb + T / 2, f"backer {T:.0f}\nPC", fontsize=7, ha="center", va="center")
     a2.text(0.3, F.Z_SEAT_FACE - 1.2, "seat", fontsize=6)
     a2.text(F.TUBE_OD / 2 + 0.3, zp - 4, "glass", fontsize=6, color="#0277bd")
     a2.annotate(f"top z {zt:.2f}", xy=(F.BACKER_R + 1, zt), xytext=(F.BACKER_R + 1.5, zt + 1.5), fontsize=6, arrowprops=dict(arrowstyle="-", lw=0.4))
@@ -211,8 +211,8 @@ def sheet(s, ck):
     # notes and checks
     a3 = fig.add_axes([0.50, 0.02, 0.48, 0.46]); a3.axis("off")
     notes = [
-        "MATERIAL: PC or PA-CF (PA12-CF / PA6-CF), 100 % infill. Not PLA or PETG: the seat warms in use",
-        "  (temperature not yet measured, Open). Dry the filament; bake the part before the first argon flush.",
+        "MATERIAL: polycarbonate (PC), 100 % infill, printed by PCBWay (Danny 2026-12-07 16:13). An insulator:",
+        "  no carbon-filled grade (CF is ESD-dissipative; the backer spans BANK+ to BUSBAR). Bake before the first flush.",
         "PRINT: top face down on the bed, so the pockets and counterbores print open, without supports.",
         "  Underside flat within 0.1 mm: check on glass with a feeler gauge.",
         "FIT: conformal-coat the board first (after the seat and the HV harness are on), then fit the backer.",

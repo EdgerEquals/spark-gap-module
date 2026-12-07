@@ -155,7 +155,7 @@ add("Base board RevC, FR-4 1.6", bbs, "bb", "FR-4 1.6 mm, blue mask", "#1565c0",
 board_parts("base", -bbt, bbt, "bb")
 tbs, tbt = board_solid("trigger", F.Z_TOP_PLATE_BOT)
 add("Trigger board RevD (top plate), FR-4 1.68", tbs, "tb", "FR-4 1.68 mm (ordered 1.6), six layers on a specified stack, blue mask", "#1565c0", "pcb")
-add("Printed backer (on the trigger board)", BK.solid().translate((0, 0, F.Z_BACKER_BOT)), "tb", "PC or PA-CF, printed, 100 % infill (material Open)", "#9e9e9e")
+add("Printed backer (on the trigger board)", BK.solid().translate((0, 0, F.Z_BACKER_BOT)), "tb", "polycarbonate (PC), printed solid by PCBWay", "#9e9e9e")
 add("Backer sleeves, brass tube 5.0 × 0.45 × 10.0 (×6)",
     union_all([ring(F.BACKER_SLEEVE_OD, F.BACKER_SLEEVE_ID, F.Z_BACKER_BOT, F.BACKER_T, *polar(F.GLASS_CLAMP_R, a)) for a in F.GLASS_CLAMP_ANGLES]),
     "tb", BRASS, "#d4a017", "brass")

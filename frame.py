@@ -123,7 +123,7 @@ WASHER_T = 0.5
 # printed backer on the trigger board's top face (Danny 2026-12-04 12:19 idea, 12:23 "Y", 12:31 "Y" to pockets): it takes the
 # gasket's lift that the 1.6 mm board cannot (cad/lid_plate_check.py), bearing on the board over the gasket; pocketed over the
 # top-side parts; brass sleeves at the six bolts carry the bolt load on metal (Claude, Recommended)
-BACKER_T = 10.0                                  # printed PC by PCBWay (Danny 2026-12-07 16:13); about 2.5x the 3.2 mm FR-4 plate in bending
+BACKER_T = 10.0                                  # printed PC-FR (UL 94 V-0) by PCBWay (Danny 2026-12-07 16:13, 16:19); about 2.5x the 3.2 mm FR-4 plate in bending
 BACKER_R = 17.0                                  # disc over the gasket (r 11..13); inside the M5 lug's terminal and the coils
 BACKER_BOSS_R = 5.0                              # bosses round the six clamp bolts, under the DIN 9021 washers
 BACKER_SLEEVE_OD, BACKER_SLEEVE_ID = 5.0, 4.1    # same brass tube as the clamp spacers, cut to BACKER_T

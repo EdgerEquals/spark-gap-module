@@ -59,3 +59,4 @@ Positions record (Claude):
 - 2026-12-07 (Claude, to check): the carrier's item lists "PA12 (MJF), or PA-CF". Check it against the same insulation reasoning before ordering prints (Open).
 - 2026-12-07 16:19 "Fr" (answering "PC or PC-FR?"): **Backer: PC-FR (flame-retardant polycarbonate, UL 94 V-0), printed solid by PCBWay.**
 - 2026-12-07 16:27 "Y" (answering "Carrier in plain PA12?"): **Carrier: unfilled PA12, printed by MJF (PCBWay).** PA-CF is dropped from the list: carbon fill would put a dissipative part beside the arc and could shed fibre dust into the argon.
+- 2026-12-07 16:30 "Y" (answering "All three in PA12 by MJF?": guide sleeve, inner hub, outer hub): **Guide sleeve, inner hub and outer hub: unfilled PA12, printed by MJF (PCBWay).**

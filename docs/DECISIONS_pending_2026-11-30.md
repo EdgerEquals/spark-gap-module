@@ -61,3 +61,10 @@ Positions record (Claude):
 - 2026-12-07 16:27 "Y" (answering "Carrier in plain PA12?"): **Carrier: unfilled PA12, printed by MJF (PCBWay).** PA-CF is dropped from the list: carbon fill would put a dissipative part beside the arc and could shed fibre dust into the argon.
 - 2026-12-07 16:30 "Y" (answering "All three in PA12 by MJF?": guide sleeve, inner hub, outer hub): **Guide sleeve, inner hub and outer hub: unfilled PA12, printed by MJF (PCBWay).**
 - 2026-12-07 16:36 "Y" (answering "Base, tab cover and housing all in ASA?"): **Printed base, tab cover and motor housing: ASA, printed by PCBWay (FDM).** (The drawing sheets say "ASA or PETG"; ASA is one of those, and the sheets are updated at the next filing.)
+- 2026-12-04 17:17 AWST (found 2026-12-07 16:40, unread): Grace Yao (service52@pcbway.com) to dannyksmith@gmail.com, "Questions for BOM list of SMT inquiry T-3Y11W746001A", with PCBWay's quotation BOM (`docs/pcbway/T-3Y11W746001A-2units-1b_base_board_revC_PCBWay_BOM(2026-12-04).xls`). Her notes:
+  - D1: "Original Part number is incomplete, we will supply Complete part SS14-E3/61T, pls confirm."
+  - U15 HFBR-2526ETZ: "It's out of stock. Please recommend substitutes or you can supply this part to us."
+  - J7: do not place (as asked).
+  - They corrected several part numbers to the makers' full form (for example RC0603FR-076.8KL to RC0603FR-076K8L). Some lines show 7–10 workdays.
+  - Their unit prices for the other 50 lines come to about US$87.86 a board, US$175.73 for two (Claude's arithmetic from their sheet; U15 and J7 not priced).
+- Supported (2026-12-07): HFBR-2526ETZ is obsolete (DigiKey: "Obsolete and no longer manufactured"). Broadcom's recommended substitute, AFBR-2529Z, is a digital (TTL, inverted) Versatile Link receiver. It would keep the arc timing but not the light-amount peak reading in the gap-feedback circuit (note §2d), so it is not a drop-in replacement. AFBR-2529SIZ adds an average-power monitor output. Open: U15's replacement, and whether the base board changes.

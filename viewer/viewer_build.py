@@ -2,6 +2,8 @@
 model file (same binary format as the Knob Module CAD viewer). Claude, 2026-11-26.
 File revision 1 (2026-11-29): item numbers, exploded offsets and balloon anchors from items_build1.py; bolts, nuts and
 inserts split so each explodes on its own.
+File revision 2 (2026-12-07): base board RevC and trigger board RevD (1.68 mm, six layers) from pcb/export_viewer_boards.py;
+the printed backer (cad/backer.py) with its six brass sleeves; clamp bolts M3 x 71 on DIN 9021 washers on the backer.
 
     python3 viewer_build.py  ->  model.bin, model.txt (base64 of gzip), clashes.txt
 
@@ -21,6 +23,7 @@ import housing as HS
 import base as BS
 import cover as CV
 import base_pockets as BP
+import backer as BK
 from OCP.BRepMesh import BRepMesh_IncrementalMesh
 from OCP.TopExp import TopExp_Explorer
 from OCP.TopAbs import TopAbs_FACE, TopAbs_EDGE, TopAbs_REVERSED
@@ -62,12 +65,12 @@ PRINTED = "ASA or PETG, printed"
 BRASS, STEEL = "brass", "steel (A2 stainless)"
 # ---------------------------------------------------------------- groups
 group("base", "Base and cover")
-group("bb", "Base board RevB")
+group("bb", "Base board RevC")
 group("motor", "Stepper and magnets")
 group("housing", "Motor housing")
 group("cell", "Gas cell and clamp")
 group("gap", "Gap mechanism")
-group("tb", "Trigger board RevB")
+group("tb", "Trigger board RevD and backer")
 group("term", "M5 terminals")
 
 # ---------------------------------------------------------------- base and cover
@@ -88,11 +91,13 @@ add("Mounting inserts M3 × 5.7 under the base (×4)",
 
 # ---------------------------------------------------------------- boards (from pcb/export_viewer_boards.py)
 BOARDS = json.load(open(os.path.join(SG, "cad", "viewer_boards.json")))
-SKIP = ("MountingHole", "TestPoint", "BOLT_M3_KEEPOUT", "HV_BLEED_PAD", "LUG_M5", "PORT_3mm", "SEAT_12mm")
+SKIP = ("MountingHole", "TestPoint", "BOLT_M3_KEEPOUT", "HV_BLEED_PAD", "LUG_M5", "PORT_3mm", "SEAT_12mm", "SPACER_RING")
 def pkg(fp):
     """(nominal height mm, colour, source of the height)."""
     table = [("Murata_MGJ6", 28.12, "#1b1b1b", "MGJ6 data sheet body height"),
-             ("JST_XH", 7.0, "#f5f0e1", "JST XH header height"),
+             ("JST_XH", 7.0, "#f5f0e1", "JST XH header height"), ("JST_PH", 6.0, "#f5f0e1", "nominal, JST PH vertical header"),
+             ("HFBR", 10.0, "#424242", "nominal, Versatile Link housing"), ("USB_C", 7.0, "#9e9e9e", "nominal"),
+             ("SMDIP", 3.9, "#263238", "nominal"), ("TSSOP", 1.2, "#263238", "JEDEC MO-153 maximum"),
              ("Micro-Fit", 9.5, "#212121", "nominal"), ("IDC-Header", 8.9, "#212121", "nominal"),
              ("PinHeader", 8.5, "#212121", "nominal (2.5 body + 6.0 pin)"),
              ("ZS1052", 8.0, "#6d4c41", "nominal, as in the section drawing"),
@@ -132,14 +137,28 @@ def board_parts(key, zbot, t, gid):
             z0, z1 = zbot - h, zbot
         val = p["val"] if p["val"] and p["val"] != p["fp"] else ""
         name = f'{p["ref"]} {val} ({p["fp"].split("_")[0] if not p["fp"].startswith(("C_", "R_", "L_", "D_", "LED_")) else p["fp"].replace("_", " ", 1).split("Metric")[0].strip()})'.replace("  ", " ")
-        add(name, box(p["x0"], p["x1"], p["y0"], p["y1"], z0, z1), gid,
-            f'envelope: courtyard box, {h:g} mm high ({src}); {"bottom" if p["side"] == "B" else "top"} side; {p["fp"]}', col, "part")
+        pts = []
+        for q in p.get("poly", []):
+            if not pts or math.hypot(q[0] - pts[-1][0], q[1] - pts[-1][1]) > 1e-3:
+                pts.append(tuple(q))
+        if len(pts) > 1 and math.hypot(pts[0][0] - pts[-1][0], pts[0][1] - pts[-1][1]) <= 1e-3:
+            pts.pop()
+        if len(pts) >= 3:   # the courtyard itself, so rotated parts are not inflated to their bounding box (2026-12-07)
+            env = cq.Workplane("XY").polyline(pts).close().extrude(z1 - z0).translate((0, 0, z0))
+        else:
+            env = box(p["x0"], p["x1"], p["y0"], p["y1"], z0, z1)
+        add(name, env, gid,
+            f'envelope: courtyard, {h:g} mm high ({src}); {"bottom" if p["side"] == "B" else "top"} side; {p["fp"]}', col, "part")
 
 bbs, bbt = board_solid("base", -BOARDS["base"]["thickness"])
-add("Base board RevB, FR-4 1.6", bbs, "bb", "FR-4 1.6 mm", "#2e7d32", "pcb")
+add("Base board RevC, FR-4 1.6", bbs, "bb", "FR-4 1.6 mm, blue mask", "#1565c0", "pcb")
 board_parts("base", -bbt, bbt, "bb")
 tbs, tbt = board_solid("trigger", F.Z_TOP_PLATE_BOT)
-add("Trigger board RevB (top plate), FR-4 3.2", tbs, "tb", "FR-4 3.2 mm, four layers", "#2e7d32", "pcb")
+add("Trigger board RevD (top plate), FR-4 1.68", tbs, "tb", "FR-4 1.68 mm (ordered 1.6), six layers on a specified stack, blue mask", "#1565c0", "pcb")
+add("Printed backer (on the trigger board)", BK.solid().translate((0, 0, F.Z_BACKER_BOT)), "tb", "PC or PA-CF, printed, 100 % infill (material Open)", "#9e9e9e")
+add("Backer sleeves, brass tube 5.0 × 0.45 × 10.0 (×6)",
+    union_all([ring(F.BACKER_SLEEVE_OD, F.BACKER_SLEEVE_ID, F.Z_BACKER_BOT, F.BACKER_T, *polar(F.GLASS_CLAMP_R, a)) for a in F.GLASS_CLAMP_ANGLES]),
+    "tb", BRASS, "#d4a017", "brass")
 board_parts("trigger", F.Z_TOP_PLATE_BOT, tbt, "tb")
 
 # ---------------------------------------------------------------- stepper and magnetic drive
@@ -188,11 +207,12 @@ add("O-rings 18 × 1.0 FKM (×2)", orings[0].union(orings[1]), "cell", "FKM", "#
 add("Clamp spacers, brass tube 5.0 × 0.45 × 52.0 (×6)",
     union_all([ring(F.SPACER_OD, F.SPACER_ID, F.Z_BARRIER_TOP, F.SPACER_L, *polar(F.GLASS_CLAMP_R, a)) for a in F.GLASS_CLAMP_ANGLES]),
     "cell", BRASS, "#d4a017", "brass")
-tip = F.Z_TOP_PLATE_TOP + F.WASHER_T - F.CLAMP_BOLT_L
-add("Clamp bolts M3 × 62 socket cap (×6)",
-    union_all([ring(2.9, 0, tip, F.CLAMP_BOLT_L, *polar(F.GLASS_CLAMP_R, a)).union(ring(5.5, 0, F.Z_TOP_PLATE_TOP + F.WASHER_T, 3.0, *polar(F.GLASS_CLAMP_R, a)))
+top = F.Z_BACKER_TOP + F.CLAMP_WASHER_T
+tip = top - F.CLAMP_BOLT_L
+add("Clamp bolts M3 × 71 socket cap (×6)",
+    union_all([ring(2.9, 0, tip, F.CLAMP_BOLT_L, *polar(F.GLASS_CLAMP_R, a)).union(ring(5.5, 0, top, 3.0, *polar(F.GLASS_CLAMP_R, a)))
                for a in F.GLASS_CLAMP_ANGLES]), "cell", STEEL, "#546e7a", "steel")
-add("M3 washers (×6)", union_all([ring(7.0, 3.2, F.Z_TOP_PLATE_TOP, F.WASHER_T, *polar(F.GLASS_CLAMP_R, a)) for a in F.GLASS_CLAMP_ANGLES]),
+add("DIN 9021 washers M3 (×6)", union_all([ring(F.CLAMP_WASHER_OD, 3.2, F.Z_BACKER_TOP, F.CLAMP_WASHER_T, *polar(F.GLASS_CLAMP_R, a)) for a in F.GLASS_CLAMP_ANGLES]),
     "cell", STEEL, "#90a4ae", "steel")
 add("Braid solder on the barrier pad", box(F.BRAID_PAD[0], F.BRAID_PAD[1], F.BRAID_PAD[2], F.BRAID_PAD[3], F.Z_BARRIER_TOP, F.Z_BARRIER_TOP + 0.3),
     "cell", "solder fillet, 0.3 max", "#8d6e63")
@@ -204,7 +224,7 @@ add("Fixed nut: M3 × 5.7 brass insert in the sleeve bridge", ring(C.M3_INSERT_D
     "gap", BRASS, "#c9a227", "brass")
 add("Carrier insert M2 × 4.0 brass", ring(C.INSERT_D + 0.4, 2.0, C.Z_CARRIER_BOT + 0.5, C.INSERT_L), "gap", BRASS, "#c9a227", "brass")
 add("Cone (brass)", C.cone(), "gap", BRASS, "#c9a227", "brass")
-add("Seat (brass, soldered in the top plate)", C.seat(), "gap", BRASS, "#c9a227", "brass")
+add("Seat (brass, soldered in the trigger board)", C.seat(), "gap", BRASS, "#c9a227", "brass")
 add("W trigger pin Ø1", ring(F.TRIG_PIN_D, 0, C.CONE_APEX - 0.4, 8.0), "gap", "tungsten, in an alumina sleeve", "#212121", "steel")
 
 # ---------------------------------------------------------------- arc terminals
@@ -215,9 +235,9 @@ add("M5 OUT bolt", ring(5.0, 0, F.Z_BARRIER_BOT - 6.5, 8.0, lo, 0)
 add("M5 OUT nut", ring(8.5, 0, F.Z_BARRIER_TOP, 5.0, lo, 0), "term", STEEL, "#78909c", "steel")
 li = F.LUG_IN_R
 add("M5 IN lug (BANK+) on the top plate", ring(10.0, 5.3, F.Z_TOP_PLATE_TOP, 1.0, li, 0), "term", "copper ring terminal (barrel not drawn)", "#b87333", "brass")
-add("M5 IN bolt", ring(5.0, 0, F.Z_TOP_PLATE_BOT - 5.8, 10.0, li, 0)
-    .union(hexprism(8.0, F.Z_TOP_PLATE_BOT - 4.0, 4.0, li, 0).cut(ring(5.0, 0, F.Z_TOP_PLATE_BOT - 6, 6, li, 0))), "term", STEEL, "#78909c", "steel")
-add("M5 IN nut", ring(8.5, 0, F.Z_TOP_PLATE_TOP + 1.0, 5.0, li, 0), "term", STEEL, "#78909c", "steel")
+add("M5 IN bolt, M5 × 10 hex", ring(5.0, 0, F.Z_TOP_PLATE_BOT, 10.0, li, 0)
+    .union(hexprism(8.0, F.Z_TOP_PLATE_BOT - 3.5, 3.5, li, 0)), "term", STEEL, "#78909c", "steel")
+add("M5 IN nut", hexprism(8.0, F.Z_TOP_PLATE_TOP + 1.0, 4.0, li, 0).cut(ring(5.0, 0, F.Z_TOP_PLATE_TOP, 6.0, li, 0)), "term", STEEL, "#78909c", "steel")
 
 # ---------------------------------------------------------------- clash check
 def vol(shape):
@@ -400,7 +420,7 @@ def write(path_bin, path_txt):
                      "nt": len(T), "pi": pi, "i32": i32, "ne": len(E), "pe": pe, "bb": [round(v, 3) for v in p["bbf"]], "vol": round(p["vol"], 2),
                      "it": p.get("it", 0), "ex": [round(ex[1], 3), round(ex[2], 3), round(ex[0], 3)],          # frame -> viewer (y, z, x)
                      "an": [round(an[1], 3), round(an[2], 3), round(an[0], 3)] if an else None, "main": p.get("main", False)})
-    meta = {"version": "build 1", "branch": "spec file rev 14", "commit": "2026-11-29", "built": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()),
+    meta = {"version": "build 1", "branch": "spec file rev 19", "commit": "2026-12-07", "built": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()),
             "triangles": ntri}
     items = [{"no": i[0], "name": i[1], "qty": i[2], "mat": i[3], "make": i[4], "src": i[5], "st": i[6], "drawn": bool(i[7])} for i in IT.ITEMS]
     hdr = json.dumps({"meta": meta, "groups": GROUPS, "parts": recs, "items": items}, separators=(",", ":")).encode()

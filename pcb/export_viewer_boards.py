@@ -1,12 +1,14 @@
 """Write cad/viewer_boards.json for the 3D viewer: each board's outline (with cut-outs), large holes, and every part's
-courtyard box, side, reference, value and footprint. Frame coordinates (x = x_kicad - 100, y = 100 - y_kicad). Claude 2026-11-26; RevC boards 2026-11-29.
+courtyard box, side, reference, value and footprint. Frame coordinates (x = x_kicad - 100, y = 100 - y_kicad). Claude 2026-11-26; RevC boards 2026-11-29;
+base board RevC and trigger board RevD 2026-12-07 (repo-relative paths).
     python3 export_viewer_boards.py   (KiCad 7 pcbnew)
 """
-import json, pcbnew
+import json, os, pcbnew
+HERE = os.path.dirname(os.path.abspath(__file__))
 fx = lambda v: round(v / 1e6 - 100.0, 3)
 fy = lambda v: round(100.0 - v / 1e6, 3)
 out = {}
-for key, path in (("base", "/home/claude/sg/pcb/base_board_revC.kicad_pcb"), ("trigger", "/home/claude/sg/pcb/trigger_board_revC.kicad_pcb")):
+for key, path in (("base", os.path.join(HERE, "base_board_revC.kicad_pcb")), ("trigger", os.path.join(HERE, "trigger_board_revD.kicad_pcb"))):
     b = pcbnew.LoadBoard(path)
     poly = pcbnew.SHAPE_POLY_SET(); b.GetBoardPolygonOutlines(poly)
     outlines = []
@@ -31,11 +33,14 @@ for key, path in (("base", "/home/claude/sg/pcb/base_board_revC.kicad_pcb"), ("t
             bb = cy.BBox()
         else:
             bb = fp.GetBoundingBox(False, False)
-        parts.append({"ref": fp.GetReference(), "val": fp.GetValue(), "fp": fp.GetFPID().GetLibItemName().wx_str(), "side": side,
+        poly_pts = []
+        if cy.OutlineCount():
+            oo = cy.Outline(0); poly_pts = [(fx(oo.CPoint(i).x), fy(oo.CPoint(i).y)) for i in range(oo.PointCount())]
+        parts.append({"ref": fp.GetReference(), "val": fp.GetValue(), "fp": fp.GetFPID().GetLibItemName().wx_str(), "side": side, "poly": poly_pts,
                       "x0": fx(bb.GetLeft()), "x1": fx(bb.GetRight()), "y0": fy(bb.GetBottom()), "y1": fy(bb.GetTop()),
                       "rot": round(fp.GetOrientationDegrees(), 1)})
     out[key] = {"thickness": round(b.GetDesignSettings().GetBoardThickness() / 1e6, 3), "outlines": outlines, "drills": drills, "parts": parts}
-json.dump(out, open("/home/claude/sg/cad/viewer_boards.json", "w"))
+json.dump(out, open(os.path.join(HERE, "..", "cad", "viewer_boards.json"), "w"))
 for k, v in out.items():
     xs = [p[0] for o in v["outlines"] for p in o["outer"]]; ys = [p[1] for o in v["outlines"] for p in o["outer"]]
     print(k, "t", v["thickness"], "outlines", len(v["outlines"]), "holes", sum(len(o["holes"]) for o in v["outlines"]), "drills", len(v["drills"]),

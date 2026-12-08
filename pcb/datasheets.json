@@ -66,5 +66,8 @@
  "USB4115-03-C": "https://gct.co/files/drawings/usb4115.pdf",
  "HFBR-2526ETZ": "https://docs.broadcom.com/doc/AV02-2590EN",
  "AQV258H5A": "https://www3.panasonic.biz/ac/e/control/relay/photomos/he1a_aqv25_h/rating-performance/index.jsp",
- "B8B-PH-K-S": "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
+ "B8B-PH-K-S": "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf",
+ "IF-D91B": "https://datasheet.sic-components.com/ifd91b-1809.pdf",
+ "OPA356AIDBVR": "https://www.ti.com/lit/gpn/opa356",
+ "CL10C1R5BB8NNNC": "https://product.samsungsem.com/mlcc/CL10C1R5BB8NNN.do"
 }

@@ -2,7 +2,7 @@
 model file (same binary format as the Knob Module CAD viewer). Claude, 2026-11-26.
 File revision 1 (2026-11-29): item numbers, exploded offsets and balloon anchors from items_build1.py; bolts, nuts and
 inserts split so each explodes on its own.
-File revision 2 (2026-12-07): base board RevC and trigger board RevD (1.68 mm, six layers) from pcb/export_viewer_boards.py;
+File revision 3 (2026-12-08): base board RevD (D7 IF-D91B at U15's place). File revision 2 (2026-12-07): base board RevC and trigger board RevD (1.68 mm, six layers) from pcb/export_viewer_boards.py;
 the printed backer (cad/backer.py) with its six brass sleeves; clamp bolts M3 x 71 on DIN 9021 washers on the backer.
 
     python3 viewer_build.py  ->  model.bin, model.txt (base64 of gzip), clashes.txt
@@ -65,7 +65,7 @@ PRINTED = "ASA, printed by PCBWay (FDM)"
 BRASS, STEEL = "brass", "steel (A2 stainless)"
 # ---------------------------------------------------------------- groups
 group("base", "Base and cover")
-group("bb", "Base board RevC")
+group("bb", "Base board RevD")
 group("motor", "Stepper and magnets")
 group("housing", "Motor housing")
 group("cell", "Gas cell and clamp")
@@ -96,7 +96,8 @@ def pkg(fp):
     """(nominal height mm, colour, source of the height)."""
     table = [("Murata_MGJ6", 28.12, "#1b1b1b", "MGJ6 data sheet body height"),
              ("JST_XH", 7.0, "#f5f0e1", "JST XH header height"), ("JST_PH", 6.0, "#f5f0e1", "nominal, JST PH vertical header"),
-             ("HFBR", 10.0, "#424242", "nominal, Versatile Link housing"), ("USB_C", 7.0, "#9e9e9e", "nominal"),
+             ("HFBR", 10.0, "#424242", "nominal, Versatile Link housing"), ("IF-D91B", 10.41, "#1b1b1b", "IF-D91B data sheet, C max"),
+             ("USB_C", 7.0, "#9e9e9e", "nominal"),
              ("SMDIP", 3.9, "#263238", "nominal"), ("TSSOP", 1.2, "#263238", "JEDEC MO-153 maximum"),
              ("Micro-Fit", 9.5, "#212121", "nominal"), ("IDC-Header", 8.9, "#212121", "nominal"),
              ("PinHeader", 8.5, "#212121", "nominal (2.5 body + 6.0 pin)"),
@@ -151,7 +152,7 @@ def board_parts(key, zbot, t, gid):
             f'envelope: courtyard, {h:g} mm high ({src}); {"bottom" if p["side"] == "B" else "top"} side; {p["fp"]}', col, "part")
 
 bbs, bbt = board_solid("base", -BOARDS["base"]["thickness"])
-add("Base board RevC, FR-4 1.6", bbs, "bb", "FR-4 1.6 mm, blue mask", "#1565c0", "pcb")
+add("Base board RevD, FR-4 1.6", bbs, "bb", "FR-4 1.6 mm, blue mask", "#1565c0", "pcb")
 board_parts("base", -bbt, bbt, "bb")
 tbs, tbt = board_solid("trigger", F.Z_TOP_PLATE_BOT)
 add("Trigger board RevD (top plate), FR-4 1.68", tbs, "tb", "FR-4 1.68 mm (ordered 1.6), six layers on a specified stack, blue mask", "#1565c0", "pcb")

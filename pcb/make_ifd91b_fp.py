@@ -36,7 +36,7 @@ L.append(f'  (fp_text user "board edge: body front face" (at 0 {FRONT - 0.8:.3f}
 L.append(f'  (fp_text user "fibre axis 6.98 above board" (at 0 {NUT_TIP_NOM + 4:.3f}) (layer "F.Fab") (effects (font (size 0.6 0.6) (thickness 0.08))) (tstamp {t()}))')
 # Silk: the outline on the board only (front face to back of tab), offset 0.15 outside
 o = 0.15
-silk = [(-BW - o, FRONT), (BW + o, FRONT), (BW + o, STEP + o), (VW + o, STEP + o), (VW + o, TAB_BACK + o),
+silk = [(-BW - o, FRONT + 0.3), (BW + o, FRONT + 0.3), (BW + o, STEP + o), (VW + o, STEP + o), (VW + o, TAB_BACK + o),
         (-VW - o, TAB_BACK + o), (-VW - o, STEP + o), (-BW - o, STEP + o)]
 for a, b in zip(silk[1:], silk[2:] + silk[:1]):      # leave the front edge open (it sits on the board edge)
     line(a, b, "F.SilkS", 0.12)

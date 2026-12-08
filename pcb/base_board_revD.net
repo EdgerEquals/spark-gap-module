@@ -2,7 +2,7 @@
   (version "D")
   (design
     (source "gen_base_board_revD.py")
-    (date "12/08/2026 12:54 PM")
+    (date "12/08/2026 01:14 PM")
     (tool "SKiDL (3.0.0)")
     (sheet
       (number 1)
@@ -55,16 +55,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "YlnfiPrKPg")
+          (name "SKiDL Tag") "jYawBNx1W0")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "189caabd-ec41-588f-84a2-d7317d173dd1"))
+      (tstamps "6eac5740-e7d1-5043-8881-4f9da007950b"))
     (comp
       (ref "C10")
       (value "100nF")
@@ -78,16 +78,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "imhnjS8S9A")
+          (name "SKiDL Tag") "FS5JxOZ3Wf")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "559b790a-d60a-55c4-bf97-40c9e73dc100"))
+      (tstamps "bcfe7ffb-73fd-5ea0-89ad-9d739bd1419f"))
     (comp
       (ref "C11")
       (value "470pF")
@@ -101,16 +101,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "8UPC4PzY73")
+          (name "SKiDL Tag") "Pzi6VFDUxT")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "7de328c7-9ba8-588f-8e19-97847405f52d"))
+      (tstamps "c7b40fd4-c2f4-5722-a210-78705dbe7484"))
     (comp
       (ref "C12")
       (value "100nF")
@@ -124,16 +124,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "G9m__bPdsa")
+          (name "SKiDL Tag") "gdJp6TyqdA")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "055ca213-8b9e-5b04-9395-467a8894e198"))
+      (tstamps "5e0ef276-3926-54ca-b33b-f2198d4340ed"))
     (comp
       (ref "C13")
       (value "10uF")
@@ -147,16 +147,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "xRnpUK2Zo4")
+          (name "SKiDL Tag") "NbsrOhV6NM")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "dd28582c-5c6f-5891-86d0-338f0bccbf64"))
+      (tstamps "bba59d71-eb3c-5be4-9585-5d53cedac2c5"))
     (comp
       (ref "C14")
       (value "4.7uF")
@@ -170,16 +170,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "aggGjkI9ar")
+          (name "SKiDL Tag") "otikzC_NL7")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "33ad5745-eeba-5854-abc8-5ff216163051"))
+      (tstamps "a864c3cc-7191-5d61-b989-6609df804343"))
     (comp
       (ref "C15")
       (value "1uF")
@@ -193,16 +193,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "RmRBHdgG08")
+          (name "SKiDL Tag") "08U_Xtg9LA")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "f06e2aee-7103-50df-8b55-c41ae4f3b82e"))
+      (tstamps "ebbc446f-acd8-5ff3-ba3c-88277ba312b4"))
     (comp
       (ref "C16")
       (value "1uF")
@@ -216,16 +216,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "IGhMv8FJrt")
+          (name "SKiDL Tag") "e6Jj8S_9u5")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "24640789-fa9c-5856-9734-507564f830dc"))
+      (tstamps "3a14ec2f-33b1-5b34-b908-b5d3cd17ecdf"))
     (comp
       (ref "C17")
       (value "4.7uF")
@@ -239,16 +239,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "0DV82mIFfh")
+          (name "SKiDL Tag") "e3jqkS51oR")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "8034314f-0d33-5001-af3e-ca779ee81794"))
+      (tstamps "e18e9922-2fca-5068-adb6-0468725a3c09"))
     (comp
       (ref "C18")
       (value "100nF")
@@ -262,16 +262,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "cybLYL6Dp7")
+          (name "SKiDL Tag") "uiC7brytWM")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "be28d41d-36b1-5c35-a75f-1a91d415e4f3"))
+      (tstamps "dcfc00b4-0d7e-5f09-ae54-eb3c0b00baef"))
     (comp
       (ref "C19")
       (value "1uF")
@@ -285,16 +285,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "24r4kjW3eV")
+          (name "SKiDL Tag") "uyQr0wLTHF")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "d9b61a05-253f-5289-b617-7e5378dcde91"))
+      (tstamps "5177b1e7-5275-51d5-bf31-ffbad238f079"))
     (comp
       (ref "C2")
       (value "10uF")
@@ -308,16 +308,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "QLeRRb19Ab")
+          (name "SKiDL Tag") "f42r8_bz5t")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "a6dd4251-440c-5fe8-ac81-e56720d0f6b0"))
+      (tstamps "0f41df75-b953-5a82-acf8-683cdef72a04"))
     (comp
       (ref "C20")
       (value "100nF")
@@ -331,16 +331,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "xKaB3Ah_c1")
+          (name "SKiDL Tag") "trdKXqZ6w9")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "138669ab-72e8-5c43-b947-e438d98bd4a6"))
+      (tstamps "f3e6ff27-7163-5978-9085-513939d83e29"))
     (comp
       (ref "C21")
       (value "1uF")
@@ -354,16 +354,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "qOxNW2semE")
+          (name "SKiDL Tag") "1F0KE_AGeU")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "5c4c5f3c-3ce3-5ef8-b263-46a83133c764"))
+      (tstamps "a0994d6a-b6e8-56bc-a139-ec06c6000ba4"))
     (comp
       (ref "C22")
       (value "100nF")
@@ -377,16 +377,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "JwKBg7WQ7u")
+          (name "SKiDL Tag") "nS_fjmRIo6")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "8cfd119e-51f8-5541-bc93-ebb6bbd12dd2"))
+      (tstamps "c83e5e23-0872-5152-9dda-f28c8c196327"))
     (comp
       (ref "C23")
       (value "100nF")
@@ -400,16 +400,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "IdeTjfZN5U")
+          (name "SKiDL Tag") "M9gynZSScM")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "80052451-ebe2-5605-a268-dccf3b1dd12e"))
+      (tstamps "d12f2fcc-ac0b-53d0-9975-07c5a8ebee3b"))
     (comp
       (ref "C24")
       (value "100nF")
@@ -423,16 +423,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "tELITpMjIw")
+          (name "SKiDL Tag") "jc3bIJkv4J")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "ad8c783b-2782-5e54-b116-806808b87ea2"))
+      (tstamps "9c3281ea-0a7a-5509-b406-00a57b23b392"))
     (comp
       (ref "C25")
       (value "100nF")
@@ -446,39 +446,39 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "fWQSecW3NU")
+          (name "SKiDL Tag") "MDkBh96HuP")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "ec595cd0-47b7-5876-830b-96e6d001a91d"))
+      (tstamps "5d2db352-ad89-5eb9-a43f-e7256c1bec61"))
     (comp
       (ref "C26")
       (value "1uF")
       (description "")
-      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
           (name "Description"))
         (field
-          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "LNWAwNDkdm")
+          (name "SKiDL Tag") "9fLcDzJOES")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "2d7a7768-40d4-5c1e-8ba2-7c65705cb54b"))
+      (tstamps "4443dbc0-31a1-5bdf-8b7b-bc0c766b4f07"))
     (comp
       (ref "C27")
       (value "100nF")
@@ -492,16 +492,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "1VYkKuicYh")
+          (name "SKiDL Tag") "Vq97dvhiKl")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "13844c35-ef15-5978-96a5-cc2e918de242"))
+      (tstamps "8a1085fa-2c46-5b7e-90b8-793571920f90"))
     (comp
       (ref "C28")
       (value "100nF")
@@ -515,16 +515,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "jkAGM_croY")
+          (name "SKiDL Tag") "1bVIOG6raj")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "1f1e65e5-fdf9-5ced-bbad-0c5ec527ff43"))
+      (tstamps "b9dfefab-15c5-5022-967e-8bb2ac167aa6"))
     (comp
       (ref "C29")
       (value "1.5pF")
@@ -538,16 +538,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "qaDZw0Syl4")
+          (name "SKiDL Tag") "dbdgDIvhr9")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "7dd99482-199a-5abc-ab5a-094b97097ffd"))
+      (tstamps "abf1b44b-f14d-5038-b76c-b9e7f0358771"))
     (comp
       (ref "C3")
       (value "1uF")
@@ -561,16 +561,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "5mdEAp5Jx8")
+          (name "SKiDL Tag") "cioh18Tbfb")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "8f77d949-abaa-50b3-a01a-352cd2fe98e1"))
+      (tstamps "329e4cb4-ff88-52f4-8991-a8055e739866"))
     (comp
       (ref "C30")
       (value "10nF")
@@ -584,16 +584,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "_VKyZP0bNz")
+          (name "SKiDL Tag") "pSy5jIfsbQ")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "80c9ef69-a857-5b3b-91f8-0affb4e4bab0"))
+      (tstamps "e2c49320-de4b-58f9-af63-7634778448c6"))
     (comp
       (ref "C31")
       (value "4.7uF")
@@ -607,16 +607,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "FR8fcyvwcZ")
+          (name "SKiDL Tag") "cMs93ktJos")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "f2739f5f-151a-5e4f-aaea-5f51e9570a02"))
+      (tstamps "0722e3f4-17fb-58e1-8940-c2ddbe4416cb"))
     (comp
       (ref "C32")
       (value "100nF")
@@ -630,16 +630,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "FR0aemC8iO")
+          (name "SKiDL Tag") "ydrkVMkH4A")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "78737b58-eee7-50fe-97d1-d96149da998a"))
+      (tstamps "9be48489-2429-59fd-b818-bbfa6032fad6"))
     (comp
       (ref "C33")
       (value "100nF")
@@ -653,16 +653,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "4BH16JxA_s")
+          (name "SKiDL Tag") "fXx9JJ6pyx")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "d6b41367-7645-5fca-a3af-1eb353c6c755"))
+      (tstamps "bd847e31-8bcb-52db-9233-fce1375d03d3"))
     (comp
       (ref "C34")
       (value "100nF")
@@ -676,16 +676,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "EtPN_A55Lu")
+          (name "SKiDL Tag") "tnU_j9PyLj")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "b9e58dad-d937-5b94-a476-2ee79fb1e056"))
+      (tstamps "66b599d9-4553-546a-a029-5e4e08be0c85"))
     (comp
       (ref "C35")
       (value "100nF")
@@ -699,16 +699,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "q3XCwsF9kg")
+          (name "SKiDL Tag") "EE8Dv0Lvcl")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "db0fc335-2c5d-561b-941a-3f4de592e3fd"))
+      (tstamps "aac14a29-a72a-5976-98b1-d2dc480c751c"))
     (comp
       (ref "C4")
       (value "4.7uF")
@@ -722,16 +722,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "bw37f3ROiA")
+          (name "SKiDL Tag") "D8MAOfNebs")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "553d3dc2-ab89-5660-b61f-c4b99ab0f2c5"))
+      (tstamps "19d29527-054f-54ed-b7a7-a40a30292a38"))
     (comp
       (ref "C5")
       (value "100nF")
@@ -745,16 +745,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "xBAdcvaMuF")
+          (name "SKiDL Tag") "r1paVs9cZe")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "a516e5c2-9264-542d-8404-6406b45983fa"))
+      (tstamps "7174f92f-f530-5790-9042-9ee4c4130602"))
     (comp
       (ref "C6")
       (value "4.7uF")
@@ -768,16 +768,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "78mPXDuebT")
+          (name "SKiDL Tag") "IuA_VmqN3A")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "89b8988f-ce5a-58e5-b5c7-a042f42443f2"))
+      (tstamps "9953c06b-8034-5683-8d88-171c5059c8fc"))
     (comp
       (ref "C7")
       (value "100nF")
@@ -791,16 +791,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "LqbIjaoRGy")
+          (name "SKiDL Tag") "RP_A4Hw7ej")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "c3fe150f-5e12-5b81-a7b6-7e9cb92a613e"))
+      (tstamps "085f7254-5954-5a63-940e-2931a2c3467f"))
     (comp
       (ref "C8")
       (value "100nF")
@@ -814,16 +814,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "duxAa9YARE")
+          (name "SKiDL Tag") "CpgOmQExgn")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "4ae70c12-e739-5ecb-b3df-bc57119394c6"))
+      (tstamps "216cef37-2331-5e3f-b432-907667a84f63"))
     (comp
       (ref "C9")
       (value "100nF")
@@ -837,16 +837,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "QlLYKyGvib")
+          (name "SKiDL Tag") "l4yb1tTVKm")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:91"))
+          (name "SKiDL Line") "gen_base_board_revD.py:95"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "8caa78d3-41dd-554a-b35d-5503005536f5"))
+      (tstamps "a717461c-97dc-5aa7-bca1-42a3b4c3cf9c"))
     (comp
       (ref "D1")
       (value "SS14")
@@ -860,16 +860,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "lTORcGtMKA")
+          (name "SKiDL Tag") "5mE9jSA6h5")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:157"))
+          (name "SKiDL Line") "gen_base_board_revD.py:161"))
       (libsource
         (lib "Device")
         (part "D_Schottky"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "17819048-f96f-53d8-a7ec-611b0d5e8768"))
+      (tstamps "8b956cf5-b7aa-5f99-92ea-2e631bfc92b3"))
     (comp
       (ref "D2")
       (value "SMAJ15A")
@@ -883,16 +883,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "sHqZ9X33vc")
+          (name "SKiDL Tag") "OV93OQpFxO")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:162"))
+          (name "SKiDL Line") "gen_base_board_revD.py:166"))
       (libsource
         (lib "Device")
         (part "D_TVS"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "311e4bdd-b013-53ac-a3b8-0e0eaf8528f0"))
+      (tstamps "4214d0bc-6ccc-55cf-9d01-ad2962a0c1e4"))
     (comp
       (ref "D3")
       (value "GRN")
@@ -906,16 +906,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "t6hYs8fA4e")
+          (name "SKiDL Tag") "ZNcJuGER7y")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:172"))
+          (name "SKiDL Line") "gen_base_board_revD.py:176"))
       (libsource
         (lib "Device")
         (part "LED"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "9428b967-6742-5198-824e-5877cecb44bf"))
+      (tstamps "1b20df67-3d76-5f25-92a9-a13a53aa3dc1"))
     (comp
       (ref "D4")
       (value "BLU")
@@ -929,16 +929,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "icxHkOsN3i")
+          (name "SKiDL Tag") "FJRP62IfAV")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:231"))
+          (name "SKiDL Line") "gen_base_board_revD.py:235"))
       (libsource
         (lib "Device")
         (part "LED"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "fd066a7d-2d17-515c-91bc-c3051f11210d"))
+      (tstamps "b66c5b40-e0c5-5515-8938-1d912a168e40"))
     (comp
       (ref "D5")
       (value "BAV99")
@@ -952,16 +952,16 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "Wfe7qGwu7S")
+          (name "SKiDL Tag") "rK5zL6q6Zw")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:95"))
+          (name "SKiDL Line") "gen_base_board_revD.py:99"))
       (libsource
         (lib "NO_LIB")
         (part "BAV99"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "d434ff5c-cd4b-5306-92d7-8a7989f113f2"))
+      (tstamps "f31a0b87-5e14-5575-83f0-b29372f07b33"))
     (comp
       (ref "D6")
       (value "BAT54")
@@ -975,16 +975,16 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "EBd9Kn52tX")
+          (name "SKiDL Tag") "dZAKJ925X0")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:95"))
+          (name "SKiDL Line") "gen_base_board_revD.py:99"))
       (libsource
         (lib "NO_LIB")
         (part "BAT54"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "f6235975-d01a-52e9-864c-3bb54c387492"))
+      (tstamps "1fac0bfb-3afc-53b4-9ff0-3449e3b8cfd1"))
     (comp
       (ref "D7")
       (value "IF-D91B")
@@ -998,16 +998,16 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "tof5ma4TCp")
+          (name "SKiDL Tag") "Iy_W4N73Za")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:95"))
+          (name "SKiDL Line") "gen_base_board_revD.py:99"))
       (libsource
         (lib "NO_LIB")
         (part "IF-D91B"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "93a0b489-cfd3-50b8-a3b9-ce934176fa46"))
+      (tstamps "e7009814-421d-5d95-8923-c8a56265f794"))
     (comp
       (ref "F1")
       (value "1.10A")
@@ -1021,16 +1021,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "yJHKQjiCwi")
+          (name "SKiDL Tag") "b958RO6c2K")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:159"))
+          (name "SKiDL Line") "gen_base_board_revD.py:163"))
       (libsource
         (lib "Device")
         (part "Polyfuse"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "bd141f47-f039-5e36-b40b-2b32587b2169"))
+      (tstamps "888756b8-82f4-5f62-be18-fa0a6b6a031d"))
     (comp
       (ref "FB1")
       (value "600R@100MHz")
@@ -1044,16 +1044,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "G5gevlwILL")
+          (name "SKiDL Tag") "DDw7_HuU01")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:285"))
+          (name "SKiDL Line") "gen_base_board_revD.py:289"))
       (libsource
         (lib "Device")
         (part "FerriteBead_Small"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "89ee383b-0b92-5416-909c-885c540e21b3"))
+      (tstamps "147a641f-ea47-52ce-a7ff-ac538ba57cbc"))
     (comp
       (ref "H1")
       (value "CYL_FIX")
@@ -1067,16 +1067,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "6MJQZlX43j")
+          (name "SKiDL Tag") "tTMt3I5qlX")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:415"))
+          (name "SKiDL Line") "gen_base_board_revD.py:423"))
       (libsource
         (lib "Mechanical")
         (part "MountingHole"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "5fbf3bb4-47a8-5d48-83db-c32e95ff24dd"))
+      (tstamps "aeea072e-6d6d-5be1-8030-769bc2790006"))
     (comp
       (ref "H2")
       (value "CYL_FIX")
@@ -1090,16 +1090,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "b_wzHlb0NO")
+          (name "SKiDL Tag") "L_ZxDjKbYZ")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:415"))
+          (name "SKiDL Line") "gen_base_board_revD.py:423"))
       (libsource
         (lib "Mechanical")
         (part "MountingHole"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "19d8947b-3403-5027-86d5-5ab6071cc097"))
+      (tstamps "94d619ad-fc88-530f-ae70-37f934c2bade"))
     (comp
       (ref "H3")
       (value "CYL_FIX")
@@ -1113,16 +1113,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "142k5UFIWd")
+          (name "SKiDL Tag") "qwHtTk6ZE5")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:415"))
+          (name "SKiDL Line") "gen_base_board_revD.py:423"))
       (libsource
         (lib "Mechanical")
         (part "MountingHole"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "a82be4a5-7596-57e5-b95e-415933716502"))
+      (tstamps "05a8e14e-9b51-542c-85a7-d3ac40d5855a"))
     (comp
       (ref "H4")
       (value "CYL_FIX")
@@ -1136,16 +1136,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "i2ihvg00e3")
+          (name "SKiDL Tag") "syEKwy97zS")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:415"))
+          (name "SKiDL Line") "gen_base_board_revD.py:423"))
       (libsource
         (lib "Mechanical")
         (part "MountingHole"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "1a3adc53-35a0-5de4-bc5e-e4990273c647"))
+      (tstamps "30c652d9-a99e-5968-be48-f1d8813abffb"))
     (comp
       (ref "H5")
       (value "MOTOR_STANDOFF")
@@ -1159,16 +1159,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "b1pbaEDpqZ")
+          (name "SKiDL Tag") "rpvfYs3HBS")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:415"))
+          (name "SKiDL Line") "gen_base_board_revD.py:423"))
       (libsource
         (lib "Mechanical")
         (part "MountingHole"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "a6f08418-5f15-5589-8767-21a7186ee015"))
+      (tstamps "e571a7f4-4a46-586d-865f-95cbbdd4c6c3"))
     (comp
       (ref "H6")
       (value "MOTOR_STANDOFF")
@@ -1182,16 +1182,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "3e3108kDnB")
+          (name "SKiDL Tag") "0IKpaXURzs")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:415"))
+          (name "SKiDL Line") "gen_base_board_revD.py:423"))
       (libsource
         (lib "Mechanical")
         (part "MountingHole"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "e630bb6f-2070-5830-b279-ddcbd87bd7d4"))
+      (tstamps "53a0f6d9-11e5-5137-9b17-5dc760302d83"))
     (comp
       (ref "J1")
       (value "12V_IN")
@@ -1205,16 +1205,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "Jf8QHmBiGC")
+          (name "SKiDL Tag") "8rjHKApuqN")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:122"))
+          (name "SKiDL Line") "gen_base_board_revD.py:126"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_02x02_Top_Bottom"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "13004b0f-fc2e-5bba-bf3f-e3545d266598"))
+      (tstamps "74f9bc45-4647-5f05-b0ac-08b671a7ebbe"))
     (comp
       (ref "J2")
       (value "HOST_2x4")
@@ -1228,16 +1228,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "TkMlkT_Qfz")
+          (name "SKiDL Tag") "ekKBaui4s9")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:127"))
+          (name "SKiDL Line") "gen_base_board_revD.py:131"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_02x04_Odd_Even"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "e51d9272-4ec3-5948-b7a1-717625c620a1"))
+      (tstamps "269142dc-6ce8-5841-bf02-9764d4d174d4"))
     (comp
       (ref "J3")
       (value "MOTOR_28BYJ48")
@@ -1251,16 +1251,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "EskBkJU6oC")
+          (name "SKiDL Tag") "cnNTTtbDSz")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:134"))
+          (name "SKiDL Line") "gen_base_board_revD.py:138"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_01x05"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "77ab5dc2-73d3-509b-8766-01cfed91820a"))
+      (tstamps "42367637-113b-51ab-9259-407ac5dd6ca3"))
     (comp
       (ref "J4")
       (value "SENSE")
@@ -1274,16 +1274,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "JhsLicm8NY")
+          (name "SKiDL Tag") "mZHJWa4rEV")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:139"))
+          (name "SKiDL Line") "gen_base_board_revD.py:143"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_01x03"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "0da7c409-87df-51ed-bfd4-ff2e2440d834"))
+      (tstamps "86529419-0f24-5194-999b-22bcd5ab82df"))
     (comp
       (ref "J5")
       (value "TRIG_BOARD_ISO")
@@ -1297,16 +1297,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "0nDdPH7p6O")
+          (name "SKiDL Tag") "Yux_RfBdke")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:145"))
+          (name "SKiDL Line") "gen_base_board_revD.py:149"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_01x08"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "1adc504c-39a4-59e3-be24-d30f1b85982b"))
+      (tstamps "f2411ead-b583-580d-a111-be2fe7798aec"))
     (comp
       (ref "J6")
       (value "SWD")
@@ -1320,16 +1320,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "2yQeAT4Aec")
+          (name "SKiDL Tag") "f5xv1vijV8")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:151"))
+          (name "SKiDL Line") "gen_base_board_revD.py:155"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_01x05"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "d402f735-4896-562c-af27-ea8220c7c941"))
+      (tstamps "8c61f783-d8ac-581f-941d-c78aad2861b9"))
     (comp
       (ref "J7")
       (value "SPARE_ADC")
@@ -1343,16 +1343,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "rH0DYOiElI")
+          (name "SKiDL Tag") "ZpwCAM8u3c")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:200"))
+          (name "SKiDL Line") "gen_base_board_revD.py:204"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_01x04"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "66238e78-a965-5ed5-8f62-b7f1fc864733"))
+      (tstamps "52112ba8-8aaa-5cd6-adc1-31347313ed4b"))
     (comp
       (ref "J8")
       (value "ARC_CT")
@@ -1366,16 +1366,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "E1_F_0gN0x")
+          (name "SKiDL Tag") "x8mHL0ay7e")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:330"))
+          (name "SKiDL Line") "gen_base_board_revD.py:334"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_01x02"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "d26dccb2-1d41-581d-abeb-ca30edbb36c1"))
+      (tstamps "abda5f21-79ac-519b-a16a-0f7462841f4a"))
     (comp
       (ref "J9")
       (value "USB_C_Receptacle")
@@ -1389,16 +1389,16 @@
         (field
           (name "Datasheet") "https://www.usb.org/sites/default/files/documents/usb_type-c.zip")
         (field
-          (name "SKiDL Tag") "3PlICrtRoK")
+          (name "SKiDL Tag") "G8sFk7RLEr")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:375"))
+          (name "SKiDL Line") "gen_base_board_revD.py:383"))
       (libsource
         (lib "Connector")
         (part "USB_C_Receptacle"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "82ca1dff-e03e-5d46-878c-20598220d2fa"))
+      (tstamps "237c126e-e6bc-5eaf-93dc-5d404d814a82"))
     (comp
       (ref "Q1")
       (value "2N7002")
@@ -1412,16 +1412,16 @@
         (field
           (name "Datasheet") "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF")
         (field
-          (name "SKiDL Tag") "DA2VN13oXv")
+          (name "SKiDL Tag") "lzHcabJmU1")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:235"))
+          (name "SKiDL Line") "gen_base_board_revD.py:239"))
       (libsource
         (lib "Transistor_FET")
         (part "2N7002"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "09aa58b8-7ff9-56b8-ade5-d66073ffac51"))
+      (tstamps "ebdcabed-f2c3-5ca9-a730-c9139a8c8b9a"))
     (comp
       (ref "R1")
       (value "1k")
@@ -1435,16 +1435,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "VvZusIKVAQ")
+          (name "SKiDL Tag") "g7IKhXd6ji")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "e17edded-28b2-5e86-a0a2-a824b894542c"))
+      (tstamps "3a9cfbdb-b01a-5c9f-a87a-207d1e126fc2"))
     (comp
       (ref "R10")
       (value "100k")
@@ -1458,16 +1458,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "6BtUpRo93A")
+          (name "SKiDL Tag") "nb9lXDhBR0")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "405bfe27-c1a0-5109-9378-e33cd4a59128"))
+      (tstamps "53c5cdd8-7fc2-5578-8000-522815aff2a8"))
     (comp
       (ref "R11")
       (value "100R")
@@ -1481,16 +1481,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "DTm8kEZHzf")
+          (name "SKiDL Tag") "n0lqrPY8Oc")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "b56bb1e0-6419-5b6f-854f-d664d0a87085"))
+      (tstamps "9b600b6f-61f0-5ed3-8fcb-c684f12acd99"))
     (comp
       (ref "R12")
       (value "100k")
@@ -1504,16 +1504,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "3bGWftiSuu")
+          (name "SKiDL Tag") "0IgbsVuac6")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "dcf7042f-f229-5206-96e4-1b7cfd9ee248"))
+      (tstamps "ade19593-6802-53ed-9692-592722dc7b8b"))
     (comp
       (ref "R13")
       (value "10k")
@@ -1527,16 +1527,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "QVeMZQ75P_")
+          (name "SKiDL Tag") "yuIMMBPRJm")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "a2900967-310d-5844-9c60-42bd646c85da"))
+      (tstamps "d756f13f-858d-5927-a414-535b4c36fb0b"))
     (comp
       (ref "R14")
       (value "100k")
@@ -1550,16 +1550,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "LlJoOEY0BJ")
+          (name "SKiDL Tag") "elF79BESMb")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "46295610-cb4e-503c-9fba-e039792af15b"))
+      (tstamps "d5d08a46-aae6-55ab-b0bf-b9c1490eec1c"))
     (comp
       (ref "R15")
       (value "100k")
@@ -1573,16 +1573,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "lo6pxX0gPg")
+          (name "SKiDL Tag") "R5gtWqMtxh")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "7fe74c85-da7d-5be7-b353-721806145e34"))
+      (tstamps "f560e46d-8da1-5035-87f5-89cd01c2c5f2"))
     (comp
       (ref "R16")
       (value "100k")
@@ -1596,16 +1596,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "OAf5Q5kJE_")
+          (name "SKiDL Tag") "9spi9LtE87")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "284eec27-f797-56c0-8a7a-2f8449468b58"))
+      (tstamps "b0bfe4a9-3c54-5566-9bf3-104026785c04"))
     (comp
       (ref "R17")
       (value "100k")
@@ -1619,16 +1619,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "RHdzg2e4J2")
+          (name "SKiDL Tag") "NX3Y8yi9ij")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "d80f0539-39da-597a-bce0-491dd7387ae9"))
+      (tstamps "c6c9d1b9-be7e-59c5-a8ab-902bd56a7180"))
     (comp
       (ref "R18")
       (value "100k")
@@ -1642,16 +1642,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "VRPt6qCy2M")
+          (name "SKiDL Tag") "kFH9wWcnf2")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "49cc47c9-b039-5d4a-9dd6-2c713bc5de39"))
+      (tstamps "b2a7bdfe-f27e-5f56-af6f-4c43d30dbe30"))
     (comp
       (ref "R19")
       (value "10k")
@@ -1665,16 +1665,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "tYSzz46mDX")
+          (name "SKiDL Tag") "xuUEIBhEqv")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "336b4f32-8767-520d-b3d3-f3e28996fb12"))
+      (tstamps "5749ca9e-7afc-58b5-b7a2-6869d64e0d45"))
     (comp
       (ref "R2")
       (value "100k")
@@ -1688,16 +1688,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "9KjvKW0A1B")
+          (name "SKiDL Tag") "1KFBZiYguN")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "073740f5-2cb2-5050-8cca-4d50260bff16"))
+      (tstamps "7a2a7dba-7cf2-501c-97d3-c8ee42bd3c78"))
     (comp
       (ref "R20")
       (value "10R")
@@ -1711,16 +1711,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "XUBWJhfAew")
+          (name "SKiDL Tag") "tgvuHrjaxC")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:333"))
+          (name "SKiDL Line") "gen_base_board_revD.py:337"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "0e7fdfd0-7071-59bd-bc51-7d7170c89e34"))
+      (tstamps "47a1f1db-969d-5e13-8410-60aee5434903"))
     (comp
       (ref "R21")
       (value "100R")
@@ -1734,16 +1734,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "hsuo3oNJUJ")
+          (name "SKiDL Tag") "LK6paJWtWV")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "fd586d1b-e898-5805-8d52-bcc53c8405ac"))
+      (tstamps "4bf1973c-7b70-5bcd-93c4-bf56f4dd41a7"))
     (comp
       (ref "R22")
       (value "100k")
@@ -1757,16 +1757,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "NIVL7JgF8n")
+          (name "SKiDL Tag") "4yClThSyyP")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "54d27165-e5a6-5004-8f92-7631af585111"))
+      (tstamps "a8b8d5ac-fdff-5764-845d-7127e84d89c2"))
     (comp
       (ref "R23")
       (value "6.8k")
@@ -1780,16 +1780,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "jQZPMmMTao")
+          (name "SKiDL Tag") "bZ6sNtNQ5h")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "96cf1e95-5b05-5319-9691-3f1b3372abe4"))
+      (tstamps "08eb16eb-84e0-5c85-a663-40904d93d42a"))
     (comp
       (ref "R24")
       (value "4.7R")
@@ -1803,19 +1803,19 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "mZ93v5o58B")
+          (name "SKiDL Tag") "axBlxpZBpU")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:347"))
+          (name "SKiDL Line") "gen_base_board_revD.py:351"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "4996669d-5f01-56ad-8a30-7cc50d53b05b"))
+      (tstamps "44579a5b-44c1-530a-83b1-864ac0a45e86"))
     (comp
       (ref "R25")
-      (value "56k")
+      (value "51k")
       (description "")
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
@@ -1826,16 +1826,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "6GJVTExtRs")
+          (name "SKiDL Tag") "NBTabU2XKr")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "cfd81ba3-094d-5bd8-a9c3-ca10c6f403dc"))
+      (tstamps "47a52eaa-4ef2-5f1b-9e88-00a94eb7cb6e"))
     (comp
       (ref "R26")
       (value "10k")
@@ -1849,16 +1849,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "DDO3LJfQca")
+          (name "SKiDL Tag") "YrAMOjjaSh")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "7d09e040-341b-5b44-ae7e-d1e11bd6b595"))
+      (tstamps "841b39cc-7c1d-556e-85dd-1d11a5838ed8"))
     (comp
       (ref "R27")
       (value "10k")
@@ -1872,19 +1872,19 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "rcJLWihlaC")
+          (name "SKiDL Tag") "p9Wsqas1aW")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "f41e529b-53ae-5745-be11-625d4f9c99f1"))
+      (tstamps "484072fc-217b-5600-a7b8-12b9250b43e0"))
     (comp
       (ref "R28")
-      (value "100k")
+      (value "3.9k")
       (description "")
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
@@ -1895,39 +1895,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "i81LAKp2bE")
+          (name "SKiDL Tag") "DpBZ5YF4Bv")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "208ca679-2f92-5f02-a297-fe440632c7e0"))
-    (comp
-      (ref "R29")
-      (value "27k")
-      (description "")
-      (footprint "Resistor_SMD:R_0603_1608Metric")
-      (fields
-        (field
-          (name "Description"))
-        (field
-          (name "Footprint") "Resistor_SMD:R_0603_1608Metric")
-        (field
-          (name "Datasheet") "~")
-        (field
-          (name "SKiDL Tag") "zOKVfFhOhA")
-        (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
-      (libsource
-        (lib "Device")
-        (part "R"))
-      (sheetpath
-        (names "/")
-        (tstamps "/"))
-      (tstamps "ba939268-e4cc-5b4d-bd49-f7f77624e275"))
+      (tstamps "d5c4af65-cba1-59e2-be03-12cdc785b067"))
     (comp
       (ref "R3")
       (value "22k")
@@ -1941,16 +1918,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "yp1XLdxNL2")
+          (name "SKiDL Tag") "rA2QRMIVoK")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "e5433116-f190-5005-971e-8ebb705ecc3c"))
+      (tstamps "6a947e66-3dea-577f-b536-f35c758207eb"))
     (comp
       (ref "R30")
       (value "1M")
@@ -1964,16 +1941,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "FtKKTpRS9s")
+          (name "SKiDL Tag") "ysBWgNPGET")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "5466ef65-a205-5eea-a14f-d71c1a49630a"))
+      (tstamps "7ef97744-2887-5259-811f-6ad5127a6a1a"))
     (comp
       (ref "R31")
       (value "5.1k")
@@ -1987,16 +1964,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "xUsBCX4BXG")
+          (name "SKiDL Tag") "C88NNlTkKs")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "9aa58bf8-ee4c-5ed4-8783-924e39e7ec94"))
+      (tstamps "0aff827a-90f7-54f4-ad89-a1587ebb0daf"))
     (comp
       (ref "R32")
       (value "5.1k")
@@ -2010,16 +1987,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "BJmHeX78iH")
+          (name "SKiDL Tag") "hGsbZOQ1Xj")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "a4551074-66ac-5fae-b3ba-f92defb658e9"))
+      (tstamps "8ae4ba5e-d318-53fa-82c7-3f94ceace7e2"))
     (comp
       (ref "R33")
       (value "27R")
@@ -2033,16 +2010,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "GjPJmZld27")
+          (name "SKiDL Tag") "qSWjLyubdC")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "752879fc-5a46-508c-beb4-66834ab85718"))
+      (tstamps "a69a72a6-3fec-5b63-ba49-513f99df6cc3"))
     (comp
       (ref "R34")
       (value "27R")
@@ -2056,16 +2033,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "rFHQgvRW7a")
+          (name "SKiDL Tag") "K6ENkgu0rk")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "bc4a39ca-2305-55f9-8d72-01e1aeb0be34"))
+      (tstamps "aab08d75-009c-5e2c-81af-12f3f7045294"))
     (comp
       (ref "R35")
       (value "100k")
@@ -2079,16 +2056,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "2J3D87yJdU")
+          (name "SKiDL Tag") "Cko0LOlBX8")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "2931f500-9346-5b9b-9e4f-f21bb81b50d1"))
+      (tstamps "49ef3dfc-0332-5898-bb55-dd180974d029"))
     (comp
       (ref "R36")
       (value "1k")
@@ -2102,16 +2079,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "O0ppKGGAek")
+          (name "SKiDL Tag") "geubkKujmZ")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:362"))
+          (name "SKiDL Line") "gen_base_board_revD.py:370"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "63c74e8c-d74b-5374-af85-c4512079f118"))
+      (tstamps "91a68d08-a778-5791-b51b-36611d73e6a2"))
     (comp
       (ref "R4")
       (value "1k")
@@ -2125,16 +2102,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "bFIkE9v8nA")
+          (name "SKiDL Tag") "xmB5iYouGt")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "11eab914-deda-50d3-be52-a9b0ce39cf34"))
+      (tstamps "491b6cf6-4d4f-570a-a8a7-b6388614cd3c"))
     (comp
       (ref "R5")
       (value "10k")
@@ -2148,16 +2125,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "ou1LWFnsT3")
+          (name "SKiDL Tag") "uYleueIdEr")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "e0980b3b-1d1d-5ed7-b81c-cce9b7e02328"))
+      (tstamps "f4b8a2b3-d5a0-5f69-b20d-adcb7c16fc76"))
     (comp
       (ref "R6")
       (value "100R")
@@ -2171,16 +2148,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "cE6e2HAWuG")
+          (name "SKiDL Tag") "ayppt1j9aJ")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "394c0eaa-5b86-549f-b503-897f55e1e075"))
+      (tstamps "697192be-7c2d-5de5-9398-22c4ff05e95a"))
     (comp
       (ref "R7")
       (value "100R")
@@ -2194,16 +2171,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "NHBHpPX_ug")
+          (name "SKiDL Tag") "A9pWEMc7vj")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "08e0d30c-5fe6-5668-8ca2-a0f4c0f9594c"))
+      (tstamps "b6236448-b105-510e-ac60-e355e9e6c31a"))
     (comp
       (ref "R8")
       (value "10k")
@@ -2217,16 +2194,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "AHxdyiimWv")
+          (name "SKiDL Tag") "zrX6Or6u2R")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "d00e2a28-6fbc-5b7d-84b6-f86c595c66a9"))
+      (tstamps "3a8c06f5-5a03-5e9d-a4ec-2ee77357f647"))
     (comp
       (ref "R9")
       (value "1k")
@@ -2240,16 +2217,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "aZGmY4YC1n")
+          (name "SKiDL Tag") "S4zZARNYT2")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:82"))
+          (name "SKiDL Line") "gen_base_board_revD.py:86"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "b9ed64c5-84e4-5c93-9a11-c93b4ee7d7a5"))
+      (tstamps "76914628-1311-5c06-8f37-5fdd14201d59"))
     (comp
       (ref "TP1")
       (value "TRIG_BUF")
@@ -2263,16 +2240,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "8XbSk5QZvd")
+          (name "SKiDL Tag") "B_8leTD9lr")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:418"))
+          (name "SKiDL Line") "gen_base_board_revD.py:426"))
       (libsource
         (lib "Connector")
         (part "TestPoint"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "95faf940-3b3e-503d-91e0-dfbf94feec87"))
+      (tstamps "a8e422e1-6052-5321-9ae8-c443dda4a8b6"))
     (comp
       (ref "TP2")
       (value "TRIG_PULSE")
@@ -2286,16 +2263,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "EFPGt5yfk1")
+          (name "SKiDL Tag") "rDfeT0AliR")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:418"))
+          (name "SKiDL Line") "gen_base_board_revD.py:426"))
       (libsource
         (lib "Connector")
         (part "TestPoint"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "58a39f7c-bfe1-5100-b955-b26eb0ed97a4"))
+      (tstamps "1210f6fd-55a5-51bc-95a9-8bcb45fdb8b1"))
     (comp
       (ref "TP3")
       (value "TRIG_ISO")
@@ -2309,16 +2286,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "K6saK6WqAS")
+          (name "SKiDL Tag") "gMvCygsJTT")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:418"))
+          (name "SKiDL Line") "gen_base_board_revD.py:426"))
       (libsource
         (lib "Connector")
         (part "TestPoint"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "84607d13-3699-53ff-8d6e-9104ceb4336e"))
+      (tstamps "d814db01-aef9-5037-aa3b-5139ce44fc15"))
     (comp
       (ref "TP4")
       (value "ISO_GND")
@@ -2332,16 +2309,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "XKXcw0Tba5")
+          (name "SKiDL Tag") "Kb0pHB5zqu")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:418"))
+          (name "SKiDL Line") "gen_base_board_revD.py:426"))
       (libsource
         (lib "Connector")
         (part "TestPoint"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "f59956b9-9c29-5659-908e-d00e39c45083"))
+      (tstamps "82d11d7c-1e7c-57b6-9f31-d971a4abe950"))
     (comp
       (ref "TP5")
       (value "GND")
@@ -2355,16 +2332,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "Vzh27i3Zrf")
+          (name "SKiDL Tag") "a90Wm6Aftn")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:418"))
+          (name "SKiDL Line") "gen_base_board_revD.py:426"))
       (libsource
         (lib "Connector")
         (part "TestPoint"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "273b66e4-8117-5523-ab4a-fe0f38efec39"))
+      (tstamps "0728b27c-a77d-579e-8df7-6b3534e4bb44"))
     (comp
       (ref "TP6")
       (value "+12V")
@@ -2378,16 +2355,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "iVzk9U8dI6")
+          (name "SKiDL Tag") "4bKidEQNeu")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:418"))
+          (name "SKiDL Line") "gen_base_board_revD.py:426"))
       (libsource
         (lib "Connector")
         (part "TestPoint"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "1736929d-3e0c-537d-aa12-da6699739c28"))
+      (tstamps "ae4e79ca-b6e1-52dc-9fee-dcbc74246b32"))
     (comp
       (ref "TP7")
       (value "SPARE_PA9")
@@ -2401,16 +2378,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "UOaEguarqL")
+          (name "SKiDL Tag") "0koJ3WN_Ji")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:206"))
+          (name "SKiDL Line") "gen_base_board_revD.py:210"))
       (libsource
         (lib "Connector")
         (part "TestPoint"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "d2b0b399-8a48-53da-9a3f-d934123f9b02"))
+      (tstamps "85963af6-a86a-5042-b2c8-6b8467c2a596"))
     (comp
       (ref "TP8")
       (value "SPARE_PA10")
@@ -2424,16 +2401,16 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "fNFnkCsBWb")
+          (name "SKiDL Tag") "i47lQHsIjU")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:206"))
+          (name "SKiDL Line") "gen_base_board_revD.py:210"))
       (libsource
         (lib "Connector")
         (part "TestPoint"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "5da71540-5ab2-59a8-a7ea-f07241835991"))
+      (tstamps "3a94288a-e56b-54d6-83b1-2eb1156f6839"))
     (comp
       (ref "U1")
       (value "MCP1792x-3302xCB")
@@ -2447,16 +2424,16 @@
         (field
           (name "Datasheet") "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP1792-Family-Data-Sheet-DS20006229D.pdf")
         (field
-          (name "SKiDL Tag") "UQdkWkx0vk")
+          (name "SKiDL Tag") "jcrXfr_nU8")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:168"))
+          (name "SKiDL Line") "gen_base_board_revD.py:172"))
       (libsource
         (lib "Regulator_Linear")
         (part "MCP1792x-3302xCB"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "0508bc00-3300-54cf-9af7-3c2e9593f7ef"))
+      (tstamps "a1316883-9c31-5101-b267-842dbaabeee0"))
     (comp
       (ref "U10")
       (value "Si8642BD-B-IS")
@@ -2470,16 +2447,16 @@
         (field
           (name "Datasheet") "https://www.silabs.com/documents/public/data-sheets/si864x-datasheet.pdf")
         (field
-          (name "SKiDL Tag") "RNFFQXeKIU")
+          (name "SKiDL Tag") "4TcrQCFlUL")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:317"))
+          (name "SKiDL Line") "gen_base_board_revD.py:321"))
       (libsource
         (lib "Isolator")
         (part "Si8642BD-B-IS"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "880af500-a093-5484-994c-894a9b399792"))
+      (tstamps "fcd57abd-acb6-5d60-860f-3e86332aae26"))
     (comp
       (ref "U11")
       (value "FT230XS")
@@ -2493,16 +2470,16 @@
         (field
           (name "Datasheet") "https://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT230X.pdf")
         (field
-          (name "SKiDL Tag") "tvgcA0Enrc")
+          (name "SKiDL Tag") "4j1sPU5QUi")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:392"))
+          (name "SKiDL Line") "gen_base_board_revD.py:400"))
       (libsource
         (lib "Interface_USB")
         (part "FT230XS"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "c8b8b4f3-bdec-5916-ba11-74aa88c14c38"))
+      (tstamps "04862780-c9c8-54a6-bfb3-3d05f01a7777"))
     (comp
       (ref "U12")
       (value "USBLC6-2SC6")
@@ -2516,16 +2493,16 @@
         (field
           (name "Datasheet") "https://www.st.com/resource/en/datasheet/usblc6-2.pdf")
         (field
-          (name "SKiDL Tag") "9NL9ke5OJ_")
+          (name "SKiDL Tag") "hBEG08Bzag")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:388"))
+          (name "SKiDL Line") "gen_base_board_revD.py:396"))
       (libsource
         (lib "Power_Protection")
         (part "USBLC6-2SC6"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "dd04a99a-3338-56b0-bb4d-e53345731c25"))
+      (tstamps "94415aa7-0574-5ea4-94df-b61515181ed9"))
     (comp
       (ref "U13")
       (value "Si8642BB-B-IS1")
@@ -2539,16 +2516,16 @@
         (field
           (name "Datasheet") "https://www.silabs.com/documents/public/data-sheets/si864x-datasheet.pdf")
         (field
-          (name "SKiDL Tag") "ya3aDmkXpa")
+          (name "SKiDL Tag") "s8lgtHzpW6")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:401"))
+          (name "SKiDL Line") "gen_base_board_revD.py:409"))
       (libsource
         (lib "Isolator")
         (part "Si8642BB-B-IS1"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "8e756aa0-ffdc-5f7b-b530-7dcde0d74be5"))
+      (tstamps "4d23473f-b292-5a25-8b3a-46ac294885db"))
     (comp
       (ref "U14")
       (value "TLV3202")
@@ -2562,16 +2539,16 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "ZVhWVKtHCc")
+          (name "SKiDL Tag") "8mZYVBuvmx")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:95"))
+          (name "SKiDL Line") "gen_base_board_revD.py:99"))
       (libsource
         (lib "NO_LIB")
         (part "TLV3202"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "b79a1960-d331-573e-9731-e432346d0050"))
+      (tstamps "5d979de2-877b-5071-ab50-b6ef3ad37ccd"))
     (comp
       (ref "U17")
       (value "OPA356")
@@ -2585,16 +2562,16 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "vqPQTIuYUi")
+          (name "SKiDL Tag") "E0M4p9GWyT")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:95"))
+          (name "SKiDL Line") "gen_base_board_revD.py:99"))
       (libsource
         (lib "NO_LIB")
         (part "OPA356"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "330fcbf3-27d5-57d2-9060-8a514867db38"))
+      (tstamps "268b2876-5e6a-56c9-85d5-a6787c56b4b1"))
     (comp
       (ref "U2")
       (value "STM32G071KBTx")
@@ -2608,16 +2585,16 @@
         (field
           (name "Datasheet") "https://www.st.com/resource/en/datasheet/stm32g071kb.pdf")
         (field
-          (name "SKiDL Tag") "wOxc4CW6Kt")
+          (name "SKiDL Tag") "AAcRsA1OuA")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:176"))
+          (name "SKiDL Line") "gen_base_board_revD.py:180"))
       (libsource
         (lib "MCU_ST_STM32G0")
         (part "STM32G071KBTx"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "06774f41-6668-559c-b273-2c67cc2ecd18"))
+      (tstamps "4a562d03-767d-52b7-9c01-da9ca144da39"))
     (comp
       (ref "U3")
       (value "ULN2003A")
@@ -2631,16 +2608,16 @@
         (field
           (name "Datasheet") "http://www.ti.com/lit/ds/symlink/uln2003a.pdf")
         (field
-          (name "SKiDL Tag") "E2ANYevNKn")
+          (name "SKiDL Tag") "75roWy0HxJ")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:240"))
+          (name "SKiDL Line") "gen_base_board_revD.py:244"))
       (libsource
         (lib "Transistor_Array")
         (part "ULN2003A"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "b7f4910a-1e62-56bf-ba9a-0b5e01d95d47"))
+      (tstamps "f17a604f-f9cd-5bb0-87c8-a247d8c81e45"))
     (comp
       (ref "U4")
       (value "74LVC1G17")
@@ -2654,16 +2631,16 @@
         (field
           (name "Datasheet") "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf")
         (field
-          (name "SKiDL Tag") "EipM3VR_hN")
+          (name "SKiDL Tag") "6ChLOmzS7M")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:252"))
+          (name "SKiDL Line") "gen_base_board_revD.py:256"))
       (libsource
         (lib "74xGxx")
         (part "74LVC1G17"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "78096fd6-cc14-50a8-a586-1a5b3e65856b"))
+      (tstamps "091ee805-4d5d-530e-9d4c-72334e9a3d15"))
     (comp
       (ref "U5")
       (value "74LVC1G123")
@@ -2677,16 +2654,16 @@
         (field
           (name "Datasheet") "http://www.ti.com/lit/ds/symlink/sn74lvc1g123.pdf")
         (field
-          (name "SKiDL Tag") "b_nWikgF0R")
+          (name "SKiDL Tag") "kPialcxTlg")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:256"))
+          (name "SKiDL Line") "gen_base_board_revD.py:260"))
       (libsource
         (lib "74xGxx")
         (part "74LVC1G123"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "44bdffff-92bf-58fb-9567-ba441b36ca67"))
+      (tstamps "d4f5fa93-4f7a-58b7-aae6-9fca5e02dd3f"))
     (comp
       (ref "U6")
       (value "MGJ6D121505SC")
@@ -2700,16 +2677,16 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "vu2MkVw7kl")
+          (name "SKiDL Tag") "UsDP0SVrcl")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:276"))
+          (name "SKiDL Line") "gen_base_board_revD.py:280"))
       (libsource
         (lib "NO_LIB")
         (part "MGJ6D121505SC"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "ddc453cb-daec-5a26-b9e7-95541938b74f"))
+      (tstamps "f7f09595-1509-5dac-932c-39b3d92551ff"))
     (comp
       (ref "U7")
       (value "MCP1792x-3302xCB")
@@ -2723,16 +2700,16 @@
         (field
           (name "Datasheet") "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP1792-Family-Data-Sheet-DS20006229D.pdf")
         (field
-          (name "SKiDL Tag") "K3M7AqX9Ta")
+          (name "SKiDL Tag") "CkXCXlRrej")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:294"))
+          (name "SKiDL Line") "gen_base_board_revD.py:298"))
       (libsource
         (lib "Regulator_Linear")
         (part "MCP1792x-3302xCB"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "fb16109e-7186-531c-8224-6ed4ef8678b3"))
+      (tstamps "b50fc5bd-6921-5cfc-ba03-df65b93b3e11"))
     (comp
       (ref "U8")
       (value "Si8641BD-B-IS")
@@ -2746,16 +2723,16 @@
         (field
           (name "Datasheet") "https://www.silabs.com/documents/public/data-sheets/si864x-datasheet.pdf")
         (field
-          (name "SKiDL Tag") "VCFJqQokW_")
+          (name "SKiDL Tag") "6UWhUU7gbn")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:299"))
+          (name "SKiDL Line") "gen_base_board_revD.py:303"))
       (libsource
         (lib "Isolator")
         (part "Si8641BD-B-IS"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "82f7e529-ce2f-59a3-b3c4-1e717e082c30"))
+      (tstamps "a15e8d45-843b-5782-a978-d3f45e08c1f9"))
     (comp
       (ref "U9")
       (value "74LVC1G32")
@@ -2769,16 +2746,16 @@
         (field
           (name "Datasheet") "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf")
         (field
-          (name "SKiDL Tag") "dWnSM8fuG_")
+          (name "SKiDL Tag") "5tVLfEQqIg")
         (field
-          (name "SKiDL Line") "gen_base_board_revD.py:312"))
+          (name "SKiDL Line") "gen_base_board_revD.py:316"))
       (libsource
         (lib "74xGxx")
         (part "74LVC1G32"))
       (sheetpath
         (names "/")
         (tstamps "/"))
-      (tstamps "3b8b2c84-8b01-5e4d-81fc-8135b66e5591")))
+      (tstamps "9c01d8f7-27a9-58ac-bc68-1be05f5cd91d")))
   (nets
     (net
       (code 1)
@@ -2962,9 +2939,6 @@
         (pin "2"))
       (node
         (ref "R25")
-        (pin "1"))
-      (node
-        (ref "R28")
         (pin "1"))
       (node
         (ref "U17")
@@ -3273,9 +3247,6 @@
         (ref "R26")
         (pin "2"))
       (node
-        (ref "R29")
-        (pin "2"))
-      (node
         (ref "R3")
         (pin "2"))
       (node
@@ -3561,11 +3532,11 @@
         (ref "C28")
         (pin "1"))
       (node
-        (ref "R25")
-        (pin "2"))
-      (node
         (ref "R26")
         (pin "1"))
+      (node
+        (ref "R28")
+        (pin "2"))
       (node
         (ref "U17")
         (pin "3")))
@@ -3573,10 +3544,10 @@
       (code 36)
       (name "LIGHT_TH")
       (node
-        (ref "R28")
+        (ref "R25")
         (pin "2"))
       (node
-        (ref "R29")
+        (ref "R28")
         (pin "1"))
       (node
         (ref "U14")

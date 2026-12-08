@@ -6,11 +6,12 @@ RevD (Claude, 2026-12-08; Adopted): RevC with the arc-light receiver replaced. B
 (PCBWay could not source it, 2026-12-04). Danny 2026-12-08 12:47 "Yes. Go ahead with the IF-D91B and the OPA356 on
 3.3 V, and put the positive input at about 0.5 V." and 12:51 "Yes — connect it directly.":
   * D7 Industrial Fiber Optics IF-D91B: PIN photodiode in a connector-less 1 mm POF housing (bare fibre, locking nut).
-  * U17 TI OPA356 transimpedance amplifier on +3V3_FIBRE (3.3 V through 4.7 R, filtered). + input at LIGHT_REF, about
-    0.49 V (56k/10k, 100 nF). Output LIGHT_OUT rests at about 0.5 V and rises with light, to about 3.2 V at most, so it
+  * U17 TI OPA356 transimpedance amplifier on +3V3_FIBRE (3.3 V through 4.7 R, filtered). + input at LIGHT_REF, 0.50 V
+    (one chain 51k / 3.9k / 10k from +3V3_FIBRE, 100 nF). Output LIGHT_OUT rests at about 0.5 V and rises with light, to about 3.2 V at most, so it
     cannot drive the 3.3 V comparator or ADC past their rails.
   * Gain resistor 10k and feedback capacitor 1.5 pF C0G: a starting point (estimate), changed after the first sparks.
-  * DC coupled: U14B reads LIGHT_OUT directly against LIGHT_TH about 0.69 V (100k/27k from +3V3_FIBRE).
+  * DC coupled: U14B reads LIGHT_OUT directly against LIGHT_TH 0.70 V, from the same chain, so the threshold
+    tracks the rest level.
     The 10 nF coupling capacitor and the 0.10 V rest network are gone (they would pull U14's input about 1.2 V
     below ground at the end of a large flash).
   * Peak detector fed from LIGHT_OUT through 1k (BAT54 into 10 nF, 1M decay): for flashes shorter than about 10 us it
@@ -78,13 +79,16 @@ FP = {
 }
 
 def R(val, mpn=""):
-    code = val.replace("k", "K") if "k" in val else val          # 1k -> 1K, 100R stays 100R
+    # Yageo codes: 1k -> 1K, 100R stays 100R, 3.9k -> 3K9, 4.7R -> 4R7 (RevD; RevC wrote 6.8K, which PCBWay corrected)
+    code = val.replace("k", "K") if "k" in val else val
+    if "." in code:
+        unit = code[-1]; code = code[:-1].replace(".", unit)
     p = Part("Device", "R", value=val, footprint=FP["R"]); p.MPN = mpn or f"Yageo RC0603FR-07{code}L"; return p
 
 CAP_MPN = {("100nF", "0603"): "Samsung CL10B104KB8NNNC", ("1uF", "0805"): "Samsung CL21B105KAFNNNE",
            ("4.7uF", "0805"): "Samsung CL21B475KAFNNNE", ("4.7uF", "1206"): "Samsung CL31B475KAHNNNE",
            ("10uF", "1206"): "Samsung CL31B106KAHNNNE", ("470pF", "0603"): "Samsung CL10C471JB8NNNC",
-           ("10nF", "0603"): "Samsung CL10B103KB8NNNC", ("1.5pF", "0603"): "Samsung CL10C1R5BB8NNNC"}
+           ("10nF", "0603"): "Samsung CL10B103KB8NNNC", ("1.5pF", "0603"): "Samsung CL10C1R5BB8NNNC", ("1uF", "0603"): "Samsung CL10A105KB8NNNC"}
 
 def C(val, fp="C", mpn=""):
     size = {"C": "0603", "C0805": "0805", "C1206": "1206"}[fp]
@@ -345,7 +349,7 @@ c = C("100nF"); c[1] += v3; c[2] += gnd
 v3f, l_in, l_out, l_ref, l_th, l_pkin = (Net("+3V3_FIBRE"), Net("LIGHT_IN"), Net("LIGHT_OUT"), Net("LIGHT_REF"),
                                           Net("LIGHT_TH"), Net("LIGHT_PKIN"))
 r = Part("Device", "R", value="4.7R", footprint=FP["R"]); r.MPN = "Yageo RC0603FR-074R7L"; r.ref = "R24"; v3 & r & v3f
-c = C("1uF", "C0805"); c.ref = "C26"; c[1] += v3f; c[2] += gnd
+c = C("1uF"); c.ref = "C26"; c[1] += v3f; c[2] += gnd
 D7 = custom("IF-D91B", "D", [(1, "A"), (2, "K")], "SparkGap:IF-D91B",
             "Industrial Fiber Optics IF-D91B (PIN photodiode, connector-less 1 mm POF housing)"); D7.ref = "D7"
 D7["A"] += gnd; D7["K"] += l_in                         # photocurrent pulled out of LIGHT_IN: output rises with light
@@ -353,11 +357,15 @@ U17 = custom("OPA356", "U", [(1, "OUT"), (2, "V-"), (3, "+IN"), (4, "-IN"), (5, 
              "TI OPA356AIDBVR (200 MHz GBW CMOS op amp, transimpedance)"); U17.ref = "U17"
 U17["V+"] += v3f; U17["V-"] += gnd; U17["+IN"] += l_ref; U17["-IN"] += l_in; U17["OUT"] += l_out
 c = C("100nF"); c.ref = "C27"; c[1] += v3f; c[2] += gnd  # at U17's V+ pin
-r1, r2 = R("56k"), R("10k"); r1.ref, r2.ref = "R25", "R26"; v3f & r1 & l_ref & r2 & gnd       # LIGHT_REF about 0.49 V
+# one chain sets both levels (RevD layout, 2026-12-08): +3V3_FIBRE - 51k - LIGHT_TH - 3.9k - LIGHT_REF - 10k - GND
+# LIGHT_REF = 3.26 V x 10/64.9 = 0.50 V; LIGHT_TH = 3.26 V x 13.9/64.9 = 0.70 V, so the threshold stays 0.20 V above rest
+r1 = R("51k"); r1.ref = "R25"
+r3 = R("10k"); r3.ref = "R26"
+r2 = R("3.9k"); r2.ref = "R28"
+v3f & r1 & l_th & r2 & l_ref & r3 & gnd
 c = C("100nF"); c.ref = "C28"; c[1] += l_ref; c[2] += gnd             # holds the reference still
 rf = R("10k"); rf.ref = "R27"; rf[1] += l_in; rf[2] += l_out           # gain: 10 mV per uA (starting value, estimate)
 cf = C("1.5pF"); cf.ref = "C29"; cf[1] += l_in; cf[2] += l_out         # sized for the diode's 11 pF plus amplifier and board
-r1, r2 = R("100k"), R("27k"); r1.ref, r2.ref = "R28", "R29"; v3f & r1 & l_th & r2 & gnd       # threshold about 0.69 V, 0.2 V above rest
 U14[5] += l_out; U14[6] += l_th; U14[7] += arc_light
 r = Part("Device", "R", value="1k", footprint=FP["R"], ref="R36"); r.MPN = "Yageo RC0603FR-071KL"
 l_out & r & l_pkin                                     # keeps the peak detector off the timing edge (R36: new ref, so RevC refs hold)

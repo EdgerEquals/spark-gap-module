@@ -2,6 +2,7 @@
 
 One list, numbered bottom-up as the parts stand in the exploded view. `recs` names the viewer records that draw each
 item (empty = not drawn). `layer` sets the explode step the item moves with (see viewer_build.py: EXPLODE).
+File revision 2 (2026-12-08): base board RevD (D7 IF-D91B and U17 OPA356 for U15) and D7's tab screw (item 56).
 File revision 1 (2026-12-07): base board RevC, trigger board RevD, the printed backer and its sleeves, M3 x 71 clamp bolts on
 DIN 9021 washers, the PH-8 lead (spec file revision 19). Every value comes from the spec of record (00_SPEC_build1_rev1_2026-11-09.md), the build-1 notes,
 the drawing sheets in cad/, the PCBWay order note and the board BOMs. Status words as in PROTOCOL §4:
@@ -21,8 +22,8 @@ ITEMS = [
      ["Cover inserts M3 × 5.7 in the base top (×4)"]),
     (6, "Standoff screws under the board, M3", 2, "A2 stainless", "Bought. Up through the base board into the standoffs; the heads sit in the base's two Ø7 pockets. Drawn 5 mm under the head; length not set.", "Buy", "Recommended",
      ["Standoff screws M3 under the board (×2)"]),
-    (7, "Base board RevC, assembled", 1, "FR-4 1.6 mm, 2 layers, 1 oz", "PCBWay: 125 × 80 mm, HASL lead-free, blue mask, white silkscreen (Danny 2026-12-02 22:42), tented vias; Chronicles vignette on the bottom silkscreen. Turnkey assembly, top side only: 94 SMD (J9 included) and 9 through-hole parts, leads cut to 2.5 mm or less; J7 not placed. Inquiry in PCBWay's cart (T-3Y11W746001A), nothing paid.", "PCBWay", "Adopted in part",
-     ["Base board RevC, FR-4 1.6"]),
+    (7, "Base board RevD, assembled", 1, "FR-4 1.6 mm, 2 layers, 1 oz", "PCBWay: 125 × 80 mm, HASL lead-free, blue mask, white silkscreen (Danny 2026-12-02 22:42), tented vias; Chronicles vignette on the bottom silkscreen. Turnkey assembly, top side only: 94 SMD (J9 included) and 9 through-hole parts, leads cut to 2.5 mm or less; J7 not placed. RevD (2026-12-08): the obsolete fibre receiver U15 replaced by D7 (IF-D91B photodiode) and U17 (OPA356 amplifier) (Danny 12:47, 12:51, 13:01). RevD files to replace RevC's in PCBWay inquiry T-3Y11W746001A; nothing paid.", "PCBWay", "Adopted in part",
+     ["Base board RevD, FR-4 1.6"]),
     (8, "Tab cover", 1, "ASA (Danny 2026-12-07 16:36)", "Printed by PCBWay, FDM: 0.2 mm layers, 3 perimeters, 30 % infill; deck-top face down, no supports. Deck 4 mm above the board over the whole tab; cut-outs for J1, J2, J4–J7 and the MGJ6; probe holes over TP1–TP6.", "Make (print)", "Adopted",
      ["Tab cover"]),
     (9, "Cover screws, M3 × 8 socket cap", 4, "A2 stainless", "Bought; through the cover's corner bosses into the cover inserts (item 5).", "Buy", "Recommended",
@@ -110,6 +111,8 @@ ITEMS = [
      ["Printed backer (on the trigger board)"]),
     (55, "Backer sleeves, brass tube 5.0 × 0.45 × 10.0", 6, "Brass (the clamp-spacer tube)", "Cut to 10.0 and pressed into the backer's bosses, flush with its top: the bolt load runs on metal, not plastic.", "Make (cut)", "Recommended",
      ["Backer sleeves, brass tube 5.0 × 0.45 × 10.0 (×6)"]),
+    (56, "D7 tab screw, M2.5 × 8 pan head, with a thin nut (DIN 439, 1.6 mm)", 1, "A2 stainless", "Bought; fitted by Danny after assembly, down through D7's tab and the board, the nut in the printed base's 7 mm pocket under the board. It carries the fibre locking nut's tightening torque (up to 0.4 N·m, IF-D91B data sheet) so the two leads do not. Not drawn.", "Buy", "Adopted (Danny 2026-12-08 13:01; length and nut from the base pocket depth, Claude)",
+     []),
 ]
 
 # explode steps, bottom up. Each step moves as one: it clears every earlier step whose footprint it overlaps,
@@ -120,7 +123,7 @@ UP = [
     {"items": [4], "fixed": 0.0},
     {"items": [5]},
     {"items": [6]},
-    {"items": [7]},
+    {"items": [7, 56]},
     {"items": [8], "free": True},
     {"items": [9], "free": True},
     {"items": [10]},

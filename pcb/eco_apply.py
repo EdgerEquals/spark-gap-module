@@ -12,7 +12,7 @@ Claude, 2026-11-29 (RevC of both build-1 boards).
 import sys, os, json, shutil, pcbnew
 
 LIBS = "/usr/share/kicad/footprints"
-LOCAL = {"SparkGap": "/home/claude/sg/pcb/SparkGap.pretty"}
+LOCAL = {"SparkGap": os.path.join(os.path.dirname(os.path.abspath(__file__)), "SparkGap.pretty")}
 
 def load_fp(fpid):
     lib, name = fpid.split(":")
@@ -29,9 +29,12 @@ def main(old, parts_json, out):
     def net(name):
         if not name or name.startswith("__NOCONNECT"):
             return None
+        if name in nets:
+            return nets[name]
         n = b.FindNet(name)
         if n is None:
-            n = pcbnew.NETINFO_ITEM(b, name); b.Add(n)
+            n = pcbnew.NETINFO_ITEM(b, name); n.thisown = 0; b.Add(n)   # the board owns it (else Python frees it)
+        nets[name] = n
         return n
     have = {fp.GetReference(): fp for fp in b.GetFootprints()}
     want = {p["ref"]: p for p in parts}
@@ -78,17 +81,27 @@ def main(old, parts_json, out):
                 changed_pads.append((ref, pad.GetNumber(), old_name, name))
             elif old_name and (name is None or name.startswith("__NOCONNECT")):
                 changed_pads.append((ref, pad.GetNumber(), old_name, None))
-    # tracks on a changed pad that still carry the old net: delete the whole connected run on that net
-    dead = 0
+    # tracks on a changed pad that still carry the old net: collect them first, then delete in C++ (BOARD.Delete),
+    # so no Python wrapper is left owning a freed item
+    fps_now = {f.GetReference(): f for f in b.GetFootprints()}
+    kill = {}
+    tracks = list(b.GetTracks())
     for ref, num, old_name, new_name in changed_pads:
-        fp = b.FindFootprintByReference(ref)
-        pad = [q for q in fp.Pads() if q.GetNumber() == num][0]
-        for t in list(b.GetTracks()):
-            if t.GetNetname() == old_name and (pad.HitTest(t.GetStart()) if t.GetClass() != "PCB_VIA" else pad.HitTest(t.GetPosition())
-                                                or (t.GetClass() != "PCB_VIA" and pad.HitTest(t.GetEnd()))):
-                b.Remove(t); dead += 1
+        pad = [q for q in fps_now[ref].Pads() if q.GetNumber() == num][0]
+        for t in tracks:
+            if t.GetNetname() != old_name:
+                continue
+            if t.GetClass() == "PCB_VIA":
+                hit = pad.HitTest(t.GetPosition())
+            else:
+                hit = pad.HitTest(t.GetStart()) or pad.HitTest(t.GetEnd())
+            if hit:
+                kill[t.m_Uuid.AsString()] = t
+    for t in kill.values():
+        b.Delete(t)
+    dead = len(kill)
     for ref in removed:
-        b.Remove(have[ref])
+        b.Delete(have[ref])
     b.BuildConnectivity()
     pcbnew.SaveBoard(out, b)
     base_old, base_new = os.path.splitext(old)[0], os.path.splitext(out)[0]

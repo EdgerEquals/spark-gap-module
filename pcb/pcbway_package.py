@@ -19,14 +19,14 @@ from openpyxl.utils import get_column_letter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REV = sys.argv[1] if len(sys.argv) > 1 else "revB"
-DATE = {"revB": "2026-11-26", "revC": "2026-11-29", "revD": "2026-12-04"}[REV]
+DATE = os.environ.get("PKG_DATE") or {"revB": "2026-11-26", "revC": "2026-11-29", "revD": "2026-12-04"}[REV]
 OUT = os.path.join(HERE, "..", "pkg", "SparkGap_build1_PCBWay-order_" + DATE)
 
 MAKERS = [("Samsung", "Samsung Electro-Mechanics"), ("Vishay", "Vishay"), ("Littelfuse", "Littelfuse"), ("Wurth", "Würth Elektronik"),
           ("Bel", "Bel Fuse"), ("Murata", "Murata"), ("Molex", "Molex"), ("Amphenol", "Amphenol FCI"), ("JST", "JST"),
           ("onsemi", "onsemi"), ("Yageo", "Yageo"), ("Skyworks", "Skyworks (Silicon Labs)"), ("TDK", "TDK"), ("Diodes", "Diodes Incorporated"),
           ("Coilcraft", "Coilcraft"), ("ST", "STMicroelectronics"), ("TI", "Texas Instruments"), ("Nexperia", "Nexperia"),
-          ("Excelitas", "Excelitas"), ("Dean Technology", "Dean Technology"), ("Ohmite", "Ohmite"), ("Alpha Wire", "Alpha Wire")]
+          ("Excelitas", "Excelitas"), ("Industrial Fiber Optics", "Industrial Fiber Optics"), ("Dean Technology", "Dean Technology"), ("Ohmite", "Ohmite"), ("Alpha Wire", "Alpha Wire")]
 BY_MPN = [("MCP1792", "Microchip"), ("STM32", "STMicroelectronics"), ("ULN2003", "Texas Instruments"), ("SN74", "Texas Instruments")]
 
 def split_mpn(s):
@@ -122,6 +122,21 @@ BOARDS["trigger_board_revC"]["customer"] = BOARDS["trigger_board_revB"]["custome
 ]
 # RevD (Claude 2026-12-04): RevC's copper and parts on a specified 1.6 mm stack (Danny 2026-12-04 12:31).
 BOARDS["trigger_board_revD"] = dict(BOARDS["trigger_board_revC"], title="Trigger board RevD (top plate, 1.6 mm)", fab="fab_trigger_revD")
+# Base board RevD (Claude 2026-12-08): U15 (HFBR-2526ETZ, obsolete) replaced by D7 IF-D91B + U17 OPA356 (Danny 2026-12-08
+# 12:47, 12:51, 13:01). Run with PKG_DATE=2026-12-08 so it lands in its own dated folder.
+BOARDS["base_board_revD"] = dict(BOARDS["base_board_revC"], title="Base board RevD", fab="fab_base_revD")
+BOARDS["base_board_revD"]["notes"] = {k: v for k, v in BOARDS["base_board_revC"]["notes"].items() if k != "U15"}
+BOARDS["base_board_revD"]["notes"].update({
+    "D7": "Through-hole fibre-optic photodiode (connector-less housing for 1 mm plastic fibre). Seat it flat with its two "
+          "locating pegs in their holes and its nut toward the board edge, as the silkscreen outline. Pin 1 (anode) is the "
+          "SQUARE pad. Leave the 2.7 mm hole through its tab clear: the customer fits an M2.5 screw. No flux into the fibre "
+          "opening; do not wash it. ESD sensitive. No substitute. " + NOTE_TRIM,
+    "U17": "No substitute (OPA356AIDBVR, 200 MHz op amp).",
+    "C29": "1.5 pF C0G (NP0) only: no X7R substitute.",
+})
+BOARDS["base_board_revD"]["customer"] = list(BOARDS["base_board_revC"].get("customer", [])) + [
+    ("D7 tab", "2.7 mm non-plated hole through D7's tab", "Customer fits an M2.5 x 10 screw and nut after assembly. Keep clear."),
+]
 for k in [k for k in BOARDS if not k.endswith(REV)]:
     del BOARDS[k]
 

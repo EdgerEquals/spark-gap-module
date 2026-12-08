@@ -2,8 +2,9 @@ Refs,Qty,Value,Footprint,MPN / description,Datasheet
 C1 C2 C13,3,10uF,Capacitor_SMD:C_1206_3216Metric,Samsung CL31B106KAHNNNE,https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL31B106KAHNNN
 C11,1,470pF,Capacitor_SMD:C_0603_1608Metric,Samsung CL10C471JB8NNNC,https://product.samsungsem.com/mlcc/CL10C471JB8NNN.do
 C14,1,4.7uF,Capacitor_SMD:C_1206_3216Metric,Samsung CL31B475KAHNNNE,https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL31B475KAHNNN
+C26,1,1uF,Capacitor_SMD:C_0603_1608Metric,Samsung CL10A105KB8NNNC,https://product.samsungsem.com/mlcc/CL10A105KB8NNN.do
 C29,1,1.5pF,Capacitor_SMD:C_0603_1608Metric,Samsung CL10C1R5BB8NNNC,https://product.samsungsem.com/mlcc/CL10C1R5BB8NNN.do
-C3 C15 C16 C19 C21 C26,6,1uF,Capacitor_SMD:C_0805_2012Metric,Samsung CL21B105KAFNNNE,https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL21B105KAFNNN
+C3 C15 C16 C19 C21,5,1uF,Capacitor_SMD:C_0805_2012Metric,Samsung CL21B105KAFNNNE,https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL21B105KAFNNN
 C30,1,10nF,Capacitor_SMD:C_0603_1608Metric,Samsung CL10B103KB8NNNC,https://www.lcsc.com/datasheet/C1589.pdf
 C4 C6 C17 C31,4,4.7uF,Capacitor_SMD:C_0805_2012Metric,Samsung CL21B475KAFNNNE,https://product.samsungsem.com/mlcc/CL21B475KAFNNN.do
 C5 C7 C8 C9 C10 C12 C18 C20 C22 C23 C24 C25 C27 C28 C32 C33 C34 C35,18,100nF,Capacitor_SMD:C_0603_1608Metric,Samsung CL10B104KB8NNNC,https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL10B104KB8NNN
@@ -27,15 +28,15 @@ J8,1,ARC_CT,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,JST B2B-XH-A,htt
 J9,1,USB_C_Receptacle,Connector_USB:USB_C_Receptacle_GCT_USB4115-03-C,GCT USB4115-03-C (vertical),https://gct.co/files/drawings/usb4115.pdf
 Q1,1,2N7002,Package_TO_SOT_SMD:SOT-23,onsemi 2N7002LT1G,https://www.onsemi.com/download/data-sheet/pdf/2n7002l-d.pdf
 R1 R4 R9 R36,4,1k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-071KL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
-R2 R10 R12 R14 R15 R16 R17 R18 R22 R28 R35,11,100k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-07100KL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R2 R10 R12 R14 R15 R16 R17 R18 R22 R35,10,100k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-07100KL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
 R20,1,10R,Resistor_SMD:R_1206_3216Metric,Yageo RC1206FR-0710RL,https://www.yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
-R23,1,6.8k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-076.8KL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R23,1,6.8k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-076K8L,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
 R24,1,4.7R,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-074R7L,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
-R25,1,56k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-0756KL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
-R29,1,27k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-0727KL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R25,1,51k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-0751KL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R28,1,3.9k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-073K9L,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
 R3,1,22k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-0722KL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
 R30,1,1M,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-071ML,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
-R31 R32,2,5.1k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-075.1KL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
+R31 R32,2,5.1k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-075K1L,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
 R33 R34,2,27R,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-0727RL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
 R5 R8 R13 R19 R26 R27,6,10k,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-0710KL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L
 R6 R7 R11 R21,4,100R,Resistor_SMD:R_0603_1608Metric,Yageo RC0603FR-07100RL,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L

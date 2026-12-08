@@ -8,7 +8,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 fx = lambda v: round(v / 1e6 - 100.0, 3)
 fy = lambda v: round(100.0 - v / 1e6, 3)
 out = {}
-for key, path in (("base", os.path.join(HERE, "base_board_revC.kicad_pcb")), ("trigger", os.path.join(HERE, "trigger_board_revD.kicad_pcb"))):
+for key, path in (("base", os.path.join(HERE, "base_board_revD.kicad_pcb")), ("trigger", os.path.join(HERE, "trigger_board_revD.kicad_pcb"))):
     b = pcbnew.LoadBoard(path)
     poly = pcbnew.SHAPE_POLY_SET(); b.GetBoardPolygonOutlines(poly)
     outlines = []

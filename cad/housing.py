@@ -191,7 +191,7 @@ def sheet(s, vol, checks):
     mass = vol / 1000 * 1.07
     notes = [
         "SPARK GAP MODULE  build 1   MOTOR HOUSING (printed)   1 off",
-        "Material: ASA or PETG (not PLA: the stepper warms it and the",
+        "Material: ASA (PCBWay, FDM; not PLA: the stepper warms it and the",
         "  inserts carry the clamp load). 0.2 mm layers, walls solid",
         f"  (5 perimeters), 40 % gyroid elsewhere. Volume {vol / 1000:.1f} cm³ (≈ {mass:.0f} g ASA).",
         "Print collar face DOWN on the bed: the barrier seat comes out",

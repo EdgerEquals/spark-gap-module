@@ -1,0 +1,251 @@
+WARNING: KICAD_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/home/claude/spark-gap-module/pcb/<frozen importlib._bootstrap_external>:1027=>/home/claude/spark-gap-module/pcb/<frozen importlib._bootstrap>:488]
+WARNING: KICAD10_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/home/claude/spark-gap-module/pcb/<frozen importlib._bootstrap_external>:1027=>/home/claude/spark-gap-module/pcb/<frozen importlib._bootstrap>:488]
+WARNING: KICAD6_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/home/claude/spark-gap-module/pcb/<frozen importlib._bootstrap_external>:1027=>/home/claude/spark-gap-module/pcb/<frozen importlib._bootstrap>:488]
+WARNING: KICAD7_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/home/claude/spark-gap-module/pcb/<frozen importlib._bootstrap_external>:1027=>/home/claude/spark-gap-module/pcb/<frozen importlib._bootstrap>:488]
+WARNING: KICAD8_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/home/claude/spark-gap-module/pcb/<frozen importlib._bootstrap_external>:1027=>/home/claude/spark-gap-module/pcb/<frozen importlib._bootstrap>:488]
+WARNING: KICAD9_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/home/claude/spark-gap-module/pcb/<frozen importlib._bootstrap_external>:1027=>/home/claude/spark-gap-module/pcb/<frozen importlib._bootstrap>:488]
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: Missing tag on Conn_02x02_Top_Bottom instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:126.
+WARNING: Random tag 8rjHKApuqN generated for Conn_02x02_Top_Bottom.
+WARNING: Missing tag on Conn_02x04_Odd_Even instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:131.
+WARNING: Random tag ekKBaui4s9 generated for Conn_02x04_Odd_Even.
+WARNING: Missing tag on Conn_01x05 instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:138.
+WARNING: Random tag cnNTTtbDSz generated for Conn_01x05.
+WARNING: Missing tag on Conn_01x03 instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:143.
+WARNING: Random tag mZHJWa4rEV generated for Conn_01x03.
+WARNING: Missing tag on Conn_01x08 instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:149.
+WARNING: Random tag Yux_RfBdke generated for Conn_01x08.
+WARNING: Missing tag on Conn_01x05 instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:155.
+WARNING: Random tag f5xv1vijV8 generated for Conn_01x05.
+WARNING: Missing tag on D_Schottky instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:161.
+WARNING: Random tag 5mE9jSA6h5 generated for D_Schottky.
+WARNING: Missing tag on Polyfuse instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:163.
+WARNING: Random tag b958RO6c2K generated for Polyfuse.
+WARNING: Missing tag on D_TVS instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:166.
+WARNING: Random tag OV93OQpFxO generated for D_TVS.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag jYawBNx1W0 generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag f42r8_bz5t generated for C.
+WARNING: Missing tag on MCP1792x-3302xCB instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:172.
+WARNING: Random tag jcrXfr_nU8 generated for MCP1792x-3302xCB.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag cioh18Tbfb generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag D8MAOfNebs generated for C.
+WARNING: Missing tag on LED instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:176.
+WARNING: Random tag ZNcJuGER7y generated for LED.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag g7IKhXd6ji generated for R.
+WARNING: Missing tag on STM32G071KBTx instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:180.
+WARNING: Random tag AAcRsA1OuA generated for STM32G071KBTx.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag r1paVs9cZe generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag IuA_VmqN3A generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag RP_A4Hw7ej generated for C.
+WARNING: Missing tag on Conn_01x04 instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:204.
+WARNING: Random tag ZpwCAM8u3c generated for Conn_01x04.
+WARNING: Missing tag on TestPoint instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:210.
+WARNING: Random tag 0koJ3WN_Ji generated for TestPoint.
+WARNING: Missing tag on TestPoint instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:210.
+WARNING: Random tag i47lQHsIjU generated for TestPoint.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag 1KFBZiYguN generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag rA2QRMIVoK generated for R.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag CpgOmQExgn generated for C.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag xmB5iYouGt generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag uYleueIdEr generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag ayppt1j9aJ generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag A9pWEMc7vj generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag zrX6Or6u2R generated for R.
+WARNING: Missing tag on LED instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:235.
+WARNING: Random tag FJRP62IfAV generated for LED.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag S4zZARNYT2 generated for R.
+WARNING: Missing tag on 2N7002 instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:239.
+WARNING: Random tag lzHcabJmU1 generated for 2N7002.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag nb9lXDhBR0 generated for R.
+WARNING: Missing tag on ULN2003A instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:244.
+WARNING: Random tag 75roWy0HxJ generated for ULN2003A.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag l4yb1tTVKm generated for C.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag n0lqrPY8Oc generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag 0IgbsVuac6 generated for R.
+WARNING: Missing tag on 74LVC1G17 instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:256.
+WARNING: Random tag 6ChLOmzS7M generated for 74LVC1G17.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag FS5JxOZ3Wf generated for C.
+WARNING: Missing tag on 74LVC1G123 instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:260.
+WARNING: Random tag kPialcxTlg generated for 74LVC1G123.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag yuIMMBPRJm generated for R.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag Pzi6VFDUxT generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag gdJp6TyqdA generated for C.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag elF79BESMb generated for R.
+WARNING: Missing tag on MGJ6D121505SC instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:280.
+WARNING: Random tag UsDP0SVrcl generated for MGJ6D121505SC.
+WARNING: Missing tag on FerriteBead_Small instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:289.
+WARNING: Random tag DDw7_HuU01 generated for FerriteBead_Small.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag NbsrOhV6NM generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag otikzC_NL7 generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag 08U_Xtg9LA generated for C.
+WARNING: Missing tag on MCP1792x-3302xCB instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:298.
+WARNING: Random tag CkXCXlRrej generated for MCP1792x-3302xCB.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag e6Jj8S_9u5 generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag e3jqkS51oR generated for C.
+WARNING: Missing tag on Si8641BD-B-IS instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:303.
+WARNING: Random tag 6UWhUU7gbn generated for Si8641BD-B-IS.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag uiC7brytWM generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag uyQr0wLTHF generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag trdKXqZ6w9 generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag 1F0KE_AGeU generated for C.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag R5gtWqMtxh generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag 9spi9LtE87 generated for R.
+WARNING: Missing tag on 74LVC1G32 instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:316.
+WARNING: Random tag 5tVLfEQqIg generated for 74LVC1G32.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag nS_fjmRIo6 generated for C.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag NX3Y8yi9ij generated for R.
+WARNING: Missing tag on Si8642BD-B-IS instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:321.
+WARNING: Random tag 4TcrQCFlUL generated for Si8642BD-B-IS.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag M9gynZSScM generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag jc3bIJkv4J generated for C.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag kFH9wWcnf2 generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag xuUEIBhEqv generated for R.
+WARNING: Missing tag on Conn_01x02 instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:334.
+WARNING: Random tag x8mHL0ay7e generated for Conn_01x02.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:337.
+WARNING: Random tag tgvuHrjaxC generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag LK6paJWtWV generated for R.
+WARNING: Missing tag on BAV99 instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:99.
+WARNING: Random tag rK5zL6q6Zw generated for BAV99.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag 4yClThSyyP generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag bZ6sNtNQ5h generated for R.
+WARNING: Missing tag on TLV3202 instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:99.
+WARNING: Random tag 8mZYVBuvmx generated for TLV3202.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag MDkBh96HuP generated for C.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:351.
+WARNING: Random tag axBlxpZBpU generated for R.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag 9fLcDzJOES generated for C.
+WARNING: Missing tag on IF-D91B instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:99.
+WARNING: Random tag Iy_W4N73Za generated for IF-D91B.
+WARNING: Missing tag on OPA356 instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:99.
+WARNING: Random tag E0M4p9GWyT generated for OPA356.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag Vq97dvhiKl generated for C.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag NBTabU2XKr generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag YrAMOjjaSh generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag DpBZ5YF4Bv generated for R.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag 1bVIOG6raj generated for C.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag p9Wsqas1aW generated for R.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag dbdgDIvhr9 generated for C.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:370.
+WARNING: Random tag geubkKujmZ generated for R.
+WARNING: Missing tag on BAT54 instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:99.
+WARNING: Random tag dZAKJ925X0 generated for BAT54.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag pSy5jIfsbQ generated for C.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag ysBWgNPGET generated for R.
+WARNING: Missing tag on USB_C_Receptacle instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:383.
+WARNING: Random tag G8sFk7RLEr generated for USB_C_Receptacle.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag C88NNlTkKs generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag hGsbZOQ1Xj generated for R.
+WARNING: Missing tag on USBLC6-2SC6 instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:396.
+WARNING: Random tag hBEG08Bzag generated for USBLC6-2SC6.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag qSWjLyubdC generated for R.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag K6ENkgu0rk generated for R.
+WARNING: Missing tag on FT230XS instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:400.
+WARNING: Random tag 4j1sPU5QUi generated for FT230XS.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag cMs93ktJos generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag ydrkVMkH4A generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag fXx9JJ6pyx generated for C.
+WARNING: Missing tag on Si8642BB-B-IS1 instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:409.
+WARNING: Random tag s8lgtHzpW6 generated for Si8642BB-B-IS1.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag tnU_j9PyLj generated for C.
+WARNING: Missing tag on C instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:95.
+WARNING: Random tag EE8Dv0Lvcl generated for C.
+WARNING: Missing tag on R instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:86.
+WARNING: Random tag Cko0LOlBX8 generated for R.
+WARNING: Missing tag on MountingHole instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:423.
+WARNING: Random tag tTMt3I5qlX generated for MountingHole.
+WARNING: Missing tag on MountingHole instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:423.
+WARNING: Random tag L_ZxDjKbYZ generated for MountingHole.
+WARNING: Missing tag on MountingHole instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:423.
+WARNING: Random tag qwHtTk6ZE5 generated for MountingHole.
+WARNING: Missing tag on MountingHole instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:423.
+WARNING: Random tag syEKwy97zS generated for MountingHole.
+WARNING: Missing tag on MountingHole instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:423.
+WARNING: Random tag rpvfYs3HBS generated for MountingHole.
+WARNING: Missing tag on MountingHole instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:423.
+WARNING: Random tag 0IKpaXURzs generated for MountingHole.
+WARNING: Missing tag on TestPoint instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:426.
+WARNING: Random tag B_8leTD9lr generated for TestPoint.
+WARNING: Missing tag on TestPoint instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:426.
+WARNING: Random tag rDfeT0AliR generated for TestPoint.
+WARNING: Missing tag on TestPoint instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:426.
+WARNING: Random tag gMvCygsJTT generated for TestPoint.
+WARNING: Missing tag on TestPoint instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:426.
+WARNING: Random tag Kb0pHB5zqu generated for TestPoint.
+WARNING: Missing tag on TestPoint instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:426.
+WARNING: Random tag a90Wm6Aftn generated for TestPoint.
+WARNING: Missing tag on TestPoint instantiated at /home/claude/spark-gap-module/pcb/gen_base_board_revD.py:426.
+WARNING: Random tag 4bKidEQNeu generated for TestPoint.
+WARNING: Missing tag on  instantiated at /home/claude/spark-gap-module/pcb/<frozen importlib._bootstrap>:488.
+INFO: 242 warnings found while generating netlist.
+INFO: 0 errors found while generating netlist.
+

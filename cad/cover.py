@@ -3,6 +3,8 @@ File revision 1 (2026-11-29): for base board RevC (tab y -40..+40); cut-outs add
 (fibre receiver, its port over the edge); four posts; the deck label reads SEAT (the isolated side sits at the seat's
 potential; revision 0 wrongly said BUSBAR).
 File revision 2 (2026-11-30): J5's cut-out follows the board's J5, now a JST PH-8 (Danny 14:48 "Y").
+File revision 3 (2026-12-08): for base board RevD. The fibre cut-out follows D7 (IF-D91B, was U15); its nut stands
+about 10.7 mm past the board edge. Material ASA, printed by PCBWay (Danny 2026-12-07 16:36).
 
     python3 cover.py  ->  out/tab_cover.step / .stl, tab_cover_sheet.png / .pdf
 
@@ -154,9 +156,9 @@ def sheet(s, vol, ck):
     notes = [
         "SPARK GAP MODULE  build 1   TAB COVER   1 off",
         "Danny 2026-11-26 08:41: \"Cover\". Design: Claude (Recommended).",
-        "File revision 2 (2026-11-30): J5 cut-out for the JST PH-8.",
+        "File revision 3 (2026-12-08): base board RevD; D7 fibre cut-out.",
         "",
-        "Material: ASA or PETG; 0.2 mm layers, 3 perimeters, 30 % infill.",
+        "Material: ASA (PCBWay, FDM); 0.2 mm layers, 3 perimeters, 30 % infill.",
         f"  Volume {vol / 1000:.1f} cm³. Print it deck-top face DOWN: no supports.",
         "",
         "A deck 4 mm above the board covers the whole tab, the isolated",
@@ -185,7 +187,7 @@ def sheet(s, vol, ck):
         "Files: tab_cover.step / .stl from cad/cover.py; cut-outs and",
         "  posts from the board's courtyards (pcb/export_base_pockets.py),",
         "  all other numbers from frame.py. Status: Recommended",
-        "  (Claude, 2026-11-26; revisions 2026-11-29, -30); nothing measured.",
+        "  (Claude, 2026-11-26; revisions 2026-11-29, -30, 12-08); nothing measured.",
     ]
     for i, line in enumerate(notes):
         nx.text(0, 1 - i * 0.0245, line, fontsize=8.2, weight="bold" if i == 0 else "normal", va="top")

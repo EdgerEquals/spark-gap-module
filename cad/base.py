@@ -2,6 +2,9 @@
 File revision 2 (2026-11-29): for base board RevC (recess and pockets from the wider board; the tab-cover inserts move out
 to y +/-44.5). The outside of the base does not change.
 File revision 3 (2026-11-30): J5's pocket follows the board's J5, now a JST PH-8 (Danny 14:48 "Y"); nothing else changes.
+File revision 4 (2026-12-08): for base board RevD. The fibre receiver is now D7 (IF-D91B), its pocket from the RevD
+board, plus a 7 mm square pocket for its M2.5 screw's thin nut (DIN 439) under the tab hole. Material ASA, printed by
+PCBWay (Danny 2026-12-07 16:36).
 
     python3 base.py  ->  out/printed_base.step / .stl, printed_base_sheet.png / .pdf
 
@@ -152,8 +155,8 @@ def sheet(s, vol, ck):
     nx = fig.add_axes([0.65, 0.03, 0.34, 0.92]); nx.axis("off")
     notes = [
         "SPARK GAP MODULE  build 1   PRINTED BASE   1 off",
-        "File revision 3 (2026-11-30): J5 pocket for the PH-8; outside unchanged.",
-        "Material: ASA or PETG; 0.2 mm layers, 3 perimeters, 4 top and",
+        "File revision 4 (2026-12-08): base board RevD; D7 pocket, M2.5 nut pocket.",
+        "Material: ASA (PCBWay, FDM); 0.2 mm layers, 3 perimeters, 4 top and",
         f"  bottom layers, 15 % gyroid. Volume {vol / 1000:.0f} cm³ solid.",
         "Print it bottom face down; the counterbores and insert holes",
         "  then open onto the bed.",
@@ -189,7 +192,7 @@ def sheet(s, vol, ck):
         "Files: printed_base.step / .stl from cad/base.py; pockets and",
         "  holes from pcb/export_base_pockets.py (base_board_revC),",
         "  all other numbers from frame.py. Status: Recommended",
-        "  (Claude, 2026-11-26; revisions 2026-11-29, -30); nothing measured.",
+        "  (Claude, 2026-11-26; revisions 2026-11-29, -30, 12-08); nothing measured.",
     ]
     for i, line in enumerate(notes):
         nx.text(0, 1 - i * 0.0222, line, fontsize=8.0, weight="bold" if i == 0 else "normal", va="top")

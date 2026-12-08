@@ -93,7 +93,7 @@ COVER_Y = 42.0                   # +/- edges, on the base top outside the board 
 COVER_DECK = (4.0, 6.0)          # deck underside / top; CONFIRM no surface-mount part on the tab stands above 3.5 mm
 COVER_SKIRT_T = 1.6              # skirts round the edge, down to z 0 (board top = base top)
 COVER_CUT_CLR = 0.4              # cut-outs = part courtyard + 0.4 (J1, J2, J4, J5, J6, J7 and the MGJ6 come up through)
-COVER_CUT_REFS = ("J1", "J2", "J4", "J5", "J6", "J7", "J8", "J9", "U6", "U15")   # RevC adds the CT lead (J8), USB-C (J9), fibre receiver (U15)
+COVER_CUT_REFS = ("J1", "J2", "J4", "J5", "J6", "J7", "J8", "J9", "U6", "D7")   # RevC adds the CT lead (J8), USB-C (J9), fibre receiver; RevD: the receiver is D7 (IF-D91B), was U15
 COVER_TP_HOLE = 2.5              # probe holes over TP1-TP6 (2.5 mm: no finger gets in)
 COVER_POSTS = ((41.0, 11.5), (60.0, -12.0), (47.0, 34.0), (88.0, 32.0))   # 3 mm posts down to the board (RevC: U10 now sits
                                  # where RevB's (70, 11.5) post was; two more over the wider tab)

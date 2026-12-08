@@ -932,7 +932,7 @@
   "ref": "R23",
   "value": "6.8k",
   "footprint": "Resistor_SMD:R_0603_1608Metric",
-  "mpn": "Yageo RC0603FR-076.8KL",
+  "mpn": "Yageo RC0603FR-076K8L",
   "lib": "Device:R",
   "pins": {
    "1": "CT_TH",
@@ -981,8 +981,8 @@
  {
   "ref": "C26",
   "value": "1uF",
-  "footprint": "Capacitor_SMD:C_0805_2012Metric",
-  "mpn": "Samsung CL21B105KAFNNNE",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "Samsung CL10A105KB8NNNC",
   "lib": "Device:C",
   "pins": {
    "1": "+3V3_FIBRE",
@@ -1027,13 +1027,13 @@
  },
  {
   "ref": "R25",
-  "value": "56k",
+  "value": "51k",
   "footprint": "Resistor_SMD:R_0603_1608Metric",
-  "mpn": "Yageo RC0603FR-0756KL",
+  "mpn": "Yageo RC0603FR-0751KL",
   "lib": "Device:R",
   "pins": {
    "1": "+3V3_FIBRE",
-   "2": "LIGHT_REF"
+   "2": "LIGHT_TH"
   }
  },
  {
@@ -1045,6 +1045,17 @@
   "pins": {
    "1": "LIGHT_REF",
    "2": "GND"
+  }
+ },
+ {
+  "ref": "R28",
+  "value": "3.9k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "Yageo RC0603FR-073K9L",
+  "lib": "Device:R",
+  "pins": {
+   "1": "LIGHT_TH",
+   "2": "LIGHT_REF"
   }
  },
  {
@@ -1078,28 +1089,6 @@
   "pins": {
    "1": "LIGHT_IN",
    "2": "LIGHT_OUT"
-  }
- },
- {
-  "ref": "R28",
-  "value": "100k",
-  "footprint": "Resistor_SMD:R_0603_1608Metric",
-  "mpn": "Yageo RC0603FR-07100KL",
-  "lib": "Device:R",
-  "pins": {
-   "1": "+3V3_FIBRE",
-   "2": "LIGHT_TH"
-  }
- },
- {
-  "ref": "R29",
-  "value": "27k",
-  "footprint": "Resistor_SMD:R_0603_1608Metric",
-  "mpn": "Yageo RC0603FR-0727KL",
-  "lib": "Device:R",
-  "pins": {
-   "1": "LIGHT_TH",
-   "2": "GND"
   }
  },
  {
@@ -1185,7 +1174,7 @@
   "ref": "R31",
   "value": "5.1k",
   "footprint": "Resistor_SMD:R_0603_1608Metric",
-  "mpn": "Yageo RC0603FR-075.1KL",
+  "mpn": "Yageo RC0603FR-075K1L",
   "lib": "Device:R",
   "pins": {
    "1": "CC1",
@@ -1196,7 +1185,7 @@
   "ref": "R32",
   "value": "5.1k",
   "footprint": "Resistor_SMD:R_0603_1608Metric",
-  "mpn": "Yageo RC0603FR-075.1KL",
+  "mpn": "Yageo RC0603FR-075K1L",
   "lib": "Device:R",
   "pins": {
    "1": "CC2",

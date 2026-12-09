@@ -19,7 +19,7 @@ from openpyxl.utils import get_column_letter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REV = sys.argv[1] if len(sys.argv) > 1 else "revB"
-DATE = os.environ.get("PKG_DATE") or {"revB": "2026-11-26", "revC": "2026-11-29", "revD": "2026-12-04"}[REV]
+DATE = os.environ.get("PKG_DATE") or {"revB": "2026-11-26", "revC": "2026-11-29", "revD": "2026-12-04", "revE": "2026-12-09"}[REV]
 OUT = os.path.join(HERE, "..", "pkg", "SparkGap_build1_PCBWay-order_" + DATE)
 
 MAKERS = [("Samsung", "Samsung Electro-Mechanics"), ("Vishay", "Vishay"), ("Littelfuse", "Littelfuse"), ("Wurth", "Würth Elektronik"),
@@ -137,6 +137,14 @@ BOARDS["base_board_revD"]["notes"].update({
 BOARDS["base_board_revD"]["customer"] = list(BOARDS["base_board_revC"].get("customer", [])) + [
     ("D7 tab", "2.7 mm non-plated hole through D7's tab", "Customer fits an M2.5 x 10 screw and nut after assembly. Keep clear."),
 ]
+# Trigger board RevE (Claude 2026-12-09): RevD plus two NTC thermistors, RT1 at the seat (bottom face, just outside the
+# gasket) and RT2 at transformer T2, each with a 10k bias and a 100 nF filter (Danny 2026-12-09 13:13 "Y").
+# Run with PKG_DATE=2026-12-09.
+BOARDS["trigger_board_revE"] = dict(BOARDS["trigger_board_revD"], title="Trigger board RevE (top plate, 1.6 mm)", fab="fab_trigger_revE")
+BOARDS["trigger_board_revE"]["notes"] = dict(BOARDS["trigger_board_revD"]["notes"], **{
+    "RT1": "NTC thermistor, 0603, Murata NCU18XH103F60RB only (no substitute: the firmware uses its curve). RT1 is on the "
+           "BOTTOM side, RT2 on the top. Their pad 2 joins the ground pour solid, without thermal spokes, by design.",
+})
 for k in [k for k in BOARDS if not k.endswith(REV)]:
     del BOARDS[k]
 

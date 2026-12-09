@@ -55,6 +55,9 @@ def main(old, parts_json, out):
             if park_x > bb.GetRight():
                 park_x = bb.GetLeft(); park_y += pcbnew.FromMM(14)
             b.Add(fp); added.append(ref)
+        elif str(fp.GetFPID().GetUniStringLibId()) != fpid and str(fp.GetFPID().GetUniStringLibId()) == fpid.split(":")[1]:
+            # same footprint, the board's copy only lacks the library name (an earlier ECO): name it, change nothing else
+            lib, name = fpid.split(":"); fp.SetFPID(pcbnew.LIB_ID(lib, name))
         elif str(fp.GetFPID().GetUniStringLibId()) != fpid:
             new = load_fp(fpid); new.SetReference(ref); new.SetValue(p["value"])
             # keep pad 1 where it was

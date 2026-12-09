@@ -2,6 +2,7 @@
 
 One list, numbered bottom-up as the parts stand in the exploded view. `recs` names the viewer records that draw each
 item (empty = not drawn). `layer` sets the explode step the item moves with (see viewer_build.py: EXPLODE).
+File revision 3 (2026-12-09): trigger board RevE, thermistors RT1 and RT2 (item 42).
 File revision 2 (2026-12-08): base board RevD (D7 IF-D91B and U17 OPA356 for U15) and D7's tab screw (item 56).
 File revision 1 (2026-12-07): base board RevC, trigger board RevD, the printed backer and its sleeves, M3 x 71 clamp bolts on
 DIN 9021 washers, the PH-8 lead (spec file revision 19). Every value comes from the spec of record (00_SPEC_build1_rev1_2026-11-09.md), the build-1 notes,
@@ -89,8 +90,8 @@ ITEMS = [
     (40, "Alumina sleeve for the trigger pin", 1, "Alumina", "Bought; in the seat's Ø2.2 bore around the 1 mm pin. Part not chosen.", "Buy", "Open", []),
     (41, "M5 IN bolt, M5 × 10 hex", 1, "A2 stainless", "Bought; up from under the trigger board, through the board (1.68), the lug (1.0) and the nut (4.0), 3.3 mm to spare (RevD).", "Buy", "Recommended",
      ["M5 IN bolt, M5 × 10 hex"]),
-    (42, "Trigger board RevD (top plate), assembled", 1, "FR-4 about 1.7 mm (ordered 1.6), 6 layers, 2 oz outer / 1 oz inner", "PCBWay: Ø100 round, specified stack (every dielectric 0.25 mm or more), HASL lead-free, blue mask, white silkscreen (Danny 2026-12-04 16:36), tented vias, 12.1 and 5.3 mm plated holes; 14 mm Chronicles mark on the top silkscreen. Turnkey assembly, both sides: 180 SMD (79 top, 101 bottom) and 6 through-hole parts; no conformal coating at PCBWay. Inquiry to be placed.", "PCBWay", "Adopted",
-     ["Trigger board RevD (top plate), FR-4 1.68"]),
+    (42, "Trigger board RevE (top plate), assembled", 1, "FR-4 about 1.7 mm (ordered 1.6), 6 layers, 2 oz outer / 1 oz inner", "PCBWay: Ø100 round, specified stack (every dielectric 0.25 mm or more), HASL lead-free, blue mask, white silkscreen (Danny 2026-12-04 16:36), tented vias, 12.1 and 5.3 mm plated holes; 14 mm Chronicles mark on the top silkscreen. Turnkey assembly, both sides: 186 SMD (84 top, 102 bottom) and 6 through-hole parts; no conformal coating at PCBWay. RevE (2026-12-09): two NTC thermistors, RT1 on the bottom face just outside the gasket (the seat) and RT2 beside transformer T2, read by U30 (Danny 13:13 \"Y\"). Inquiry to be placed.", "PCBWay", "Adopted",
+     ["Trigger board RevE (top plate), FR-4 1.68"]),
     (43, "Trigger pin, Ø1", 1, "Tungsten", "Bought rod, cut to length (drawn 8 mm); on the axis in the alumina sleeve, its tip recessed 0.4 mm in the seat.", "Buy", "Recommended",
      ["W trigger pin Ø1"]),
     (44, "HV diodes, Dean Technology 2CL2FM", 5, "20 kV, 100 mA", "Fitted by Danny after assembly: each stands on its coil's HV pad, cathode lead in the pad's 1.2 mm hole, anode up.", "Danny fits", "Recommended", []),

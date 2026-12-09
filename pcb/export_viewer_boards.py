@@ -1,6 +1,6 @@
 """Write cad/viewer_boards.json for the 3D viewer: each board's outline (with cut-outs), large holes, and every part's
 courtyard box, side, reference, value and footprint. Frame coordinates (x = x_kicad - 100, y = 100 - y_kicad). Claude 2026-11-26; RevC boards 2026-11-29;
-base board RevC and trigger board RevD 2026-12-07 (repo-relative paths).
+base board RevC and trigger board RevD 2026-12-07 (repo-relative paths); trigger board RevE 2026-12-09.
     python3 export_viewer_boards.py   (KiCad 7 pcbnew)
 """
 import json, os, pcbnew
@@ -8,7 +8,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 fx = lambda v: round(v / 1e6 - 100.0, 3)
 fy = lambda v: round(100.0 - v / 1e6, 3)
 out = {}
-for key, path in (("base", os.path.join(HERE, "base_board_revD.kicad_pcb")), ("trigger", os.path.join(HERE, "trigger_board_revD.kicad_pcb"))):
+for key, path in (("base", os.path.join(HERE, "base_board_revD.kicad_pcb")), ("trigger", os.path.join(HERE, "trigger_board_revE.kicad_pcb"))):
     b = pcbnew.LoadBoard(path)
     poly = pcbnew.SHAPE_POLY_SET(); b.GetBoardPolygonOutlines(poly)
     outlines = []

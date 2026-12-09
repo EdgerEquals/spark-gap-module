@@ -2,6 +2,7 @@
 model file (same binary format as the Knob Module CAD viewer). Claude, 2026-11-26.
 File revision 1 (2026-11-29): item numbers, exploded offsets and balloon anchors from items_build1.py; bolts, nuts and
 inserts split so each explodes on its own.
+File revision 4 (2026-12-09): trigger board RevE (thermistors RT1 at the seat, RT2 at T2).
 File revision 3 (2026-12-08): base board RevD (D7 IF-D91B at U15's place). File revision 2 (2026-12-07): base board RevC and trigger board RevD (1.68 mm, six layers) from pcb/export_viewer_boards.py;
 the printed backer (cad/backer.py) with its six brass sleeves; clamp bolts M3 x 71 on DIN 9021 washers on the backer.
 
@@ -70,7 +71,7 @@ group("motor", "Stepper and magnets")
 group("housing", "Motor housing")
 group("cell", "Gas cell and clamp")
 group("gap", "Gap mechanism")
-group("tb", "Trigger board RevD and backer")
+group("tb", "Trigger board RevE and backer")
 group("term", "M5 terminals")
 
 # ---------------------------------------------------------------- base and cover
@@ -155,7 +156,7 @@ bbs, bbt = board_solid("base", -BOARDS["base"]["thickness"])
 add("Base board RevD, FR-4 1.6", bbs, "bb", "FR-4 1.6 mm, blue mask", "#1565c0", "pcb")
 board_parts("base", -bbt, bbt, "bb")
 tbs, tbt = board_solid("trigger", F.Z_TOP_PLATE_BOT)
-add("Trigger board RevD (top plate), FR-4 1.68", tbs, "tb", "FR-4 1.68 mm (ordered 1.6), six layers on a specified stack, blue mask", "#1565c0", "pcb")
+add("Trigger board RevE (top plate), FR-4 1.68", tbs, "tb", "FR-4 1.68 mm (ordered 1.6), six layers on a specified stack, blue mask", "#1565c0", "pcb")
 add("Printed backer (on the trigger board)", BK.solid().translate((0, 0, F.Z_BACKER_BOT)), "tb", "PC-FR (flame-retardant polycarbonate, UL 94 V-0), printed solid by PCBWay", "#9e9e9e")
 add("Backer sleeves, brass tube 5.0 × 0.45 × 10.0 (×6)",
     union_all([ring(F.BACKER_SLEEVE_OD, F.BACKER_SLEEVE_ID, F.Z_BACKER_BOT, F.BACKER_T, *polar(F.GLASS_CLAMP_R, a)) for a in F.GLASS_CLAMP_ANGLES]),
